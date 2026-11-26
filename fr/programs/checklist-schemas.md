@@ -39,7 +39,7 @@ Les clés sont des identifiants internes identiques dans les deux langues. Les r
 
 ## Importer une définition JSON
 
-L’action **Importer** accepte une définition JSON collée. L’éditeur valide la syntaxe et toutes les règles de la définition, puis remplace seulement le brouillon local. Vérifiez les questions bilingues, les réponses Sans objet et les règles avant **Enregistrer** et **Publier**. Une importation refusée conserve le brouillon; l’importation seule ne change ni les publications ni les examens en cours.
+Consultez la [création de schémas](./schema-authoring.md) pour importer un fichier JSON GCS exporté ou générer un brouillon à partir d’un fichier source.
 
 ## Politique de résultat
 

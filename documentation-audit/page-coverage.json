@@ -502,45 +502,13 @@
       "end-user",
       "administrator"
     ],
-    "en": "en/agreements/claims.md",
-    "fr": "fr/agreements/claims.md",
+    "en": "en/agreements/submissions.md",
+    "fr": "fr/agreements/submissions.md",
     "evidence": [
-      "app/pages/agreements/[id]/claims/[claimId].vue",
-      "app/composables/usePageResourceError.ts",
-      "app/utils/optional-money-input.ts",
-      "shared/types/schemas/money.ts",
-      "app/composables/useBusinessStatusState.ts",
-      "app/composables/useTableColumns.ts",
-      "app/composables/useGroupedTableExpansion.ts",
-      "app/components/Common/Completions/Section.vue",
-      "app/components/Common/Completions/WorkflowPreAction.vue",
-      "app/components/Common/SelectableTable.vue",
-      "app/components/Agreement/AgreementClaimReconciliationLinesTable.vue",
-      "app/composables/useCrudModal.ts",
-      "app/composables/useExtensionEntityTabs.ts",
-      "app/utils/route-locations.ts",
-      "shared/types/schemas/entity-assignment.ts",
-      "shared/types/agreement-claim-reconciliation-ui.ts",
-      "shared/types/funding-case-agreement-ui.ts",
-      "shared/utils/money.ts",
-      "shared/types/schemas/funding-sources.ts",
-      "server/utils/agreement-budget-funding.ts",
-      "server/utils/agreement-financial-budget-controls.ts",
-      "server/utils/agreement-claim.ts",
-      "server/utils/agreement-forecast-completion.ts",
-      "tooling/gcs-ssc/tests/unit/agreement-financial-budget-controls.test.ts",
-      "server/utils/agreement-forecast-breakdown.ts",
-      "server/api/agreements/[id]/forecasts/[forecastId]/breakdown.patch.ts",
-      "server/utils/agreement-forecast.ts",
-      "server/utils/agreement-budget-lineage.ts",
-      "server/api/agreements/[id]/forecasts-overview.get.ts",
-      "server/api/agreements/[id]/claims-overview.get.ts",
-      "app/pages/agreements/[id]/forecasts/[forecastId].vue",
-      "tooling/gcs-ssc/tests/unit/agreement-forecast-detail-page-layout.test.ts",
-      "tooling/gcs-ssc/tests/unit/agreement-claim-detail-page-layout.test.ts"
+      "app/pages/agreements/[id]/claims/[claimId].vue"
     ],
     "status": "DOCUMENTED_VERIFIED",
-    "notes": "Source/documentation review at dcbe779afa3c89adb9f0f798dd1b274e92a50939. Forecast changed-cell saves are atomic, compare expected saved identities/amounts, and apply annual validation after all edits. Unchanged cells/funding remain intact and totals recalculate. Historical forecast/claim lines remain visible and read-only after budget amendment; current stable counterparts remain editable where eligible. Scoped evidence: documentation-audit/sync-financial.json. Source and paired guides inspected. Named regression sources inspected only; no application tests executed. Existing unrelated evidence retains its prior review. Reviewed direct Forecast saves or workflow action eligibility as applicable at b7a11770a2978187468e7286531798adc76c2dd1. See documentation-audit/sync-nov19-workflow-controls.md. Reviewed the latest picker or bulk reconciliation behavior at 70048fb6b890012aefe53d5e178c577c1b921845. See documentation-audit/sync-nov19-bulk-reconciliation.md. Reviewed Stream cost visibility at 561ff6c12a482cdc082a42ca64216d7e006b4e29. See documentation-audit/sync-nov19-cost-visibility.md. Reviewed at 96a5d0a6361b1ac1890f08da284173e98985ae7d. See documentation-audit/sync-nov19-clause-groups.md for the source disposition."
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "page:app/pages/agreements/[id]/closeouts/[closeoutId].vue",
@@ -716,37 +684,13 @@
       "end-user",
       "administrator"
     ],
-    "en": "en/agreements/forecasts.md",
-    "fr": "fr/agreements/forecasts.md",
+    "en": "en/agreements/submissions.md",
+    "fr": "fr/agreements/submissions.md",
     "evidence": [
-      "app/pages/agreements/[id]/forecasts/[forecastId].vue",
-      "app/composables/usePageResourceError.ts",
-      "app/composables/useBusinessStatusState.ts",
-      "app/composables/useTableColumns.ts",
-      "app/composables/useGroupedTableExpansion.ts",
-      "app/components/Common/Completions/Panel.vue",
-      "app/utils/route-locations.ts",
-      "shared/types/schemas/entity-assignment.ts",
-      "shared/types/funding-case-agreement-ui.ts",
-      "shared/utils/money.ts",
-      "shared/types/schemas/funding-sources.ts",
-      "server/utils/agreement-budget-funding.ts",
-      "server/utils/agreement-financial-budget-controls.ts",
-      "server/utils/agreement-claim.ts",
-      "server/utils/agreement-forecast-completion.ts",
-      "tooling/gcs-ssc/tests/unit/agreement-financial-budget-controls.test.ts",
-      "server/utils/agreement-forecast-breakdown.ts",
-      "server/api/agreements/[id]/forecasts/[forecastId]/breakdown.patch.ts",
-      "server/utils/agreement-forecast.ts",
-      "server/utils/agreement-budget-lineage.ts",
-      "server/api/agreements/[id]/forecasts-overview.get.ts",
-      "server/api/agreements/[id]/claims-overview.get.ts",
-      "app/pages/agreements/[id]/claims/[claimId].vue",
-      "tooling/gcs-ssc/tests/unit/agreement-forecast-detail-page-layout.test.ts",
-      "tooling/gcs-ssc/tests/unit/agreement-claim-detail-page-layout.test.ts"
+      "app/pages/agreements/[id]/forecasts/[forecastId].vue"
     ],
     "status": "DOCUMENTED_VERIFIED",
-    "notes": "Source-to-documentation review at 51ba383408ba6cd5eab40d55c9504af50916e2b6. page:app/pages/agreements/[id]/forecasts/[forecastId].vue: Per-version financial ceilings, linked budget Proponents, individual funding editors and Amendment scope notice traced through final UI, transactions, schemas, baseline guards and inspected regressions. Evidence: documentation-audit/sync-oct23-financial.json. Application regression files inspected only where listed in that receipt; no application tests executed. Unchanged contracts retain their previous review. Reviewed direct Forecast saves or workflow action eligibility as applicable at b7a11770a2978187468e7286531798adc76c2dd1. See documentation-audit/sync-nov19-workflow-controls.md. Reviewed Stream cost visibility at 561ff6c12a482cdc082a42ca64216d7e006b4e29. See documentation-audit/sync-nov19-cost-visibility.md. Reviewed at 96a5d0a6361b1ac1890f08da284173e98985ae7d. See documentation-audit/sync-nov19-clause-groups.md for the source disposition."
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "page:app/pages/agreements/[id]/monitors/[monitorId].vue",
@@ -2257,7 +2201,7 @@
       "app/components/Admin/AuditTableFilter.vue"
     ],
     "status": "DOCUMENTED_VERIFIED",
-    "notes": "Source-to-documentation review at 51ba383408ba6cd5eab40d55c9504af50916e2b6. component:app/components/Admin/AuditTableFilter.vue: Access evidence persists independently, with lazy initialization, bounded batch attempts and process queues. Unavailable history returns 503 without business fallback; seven-day keyset browsing and shared filters preserve Audit grants. Evidence: documentation-audit/sync-oct23-access-operations.json. Application regression files inspected only where listed in that receipt; no application tests executed. Unchanged contracts retain their previous review."
+    "notes": "Selectable audit tables, restricted input capture, and owner-scoped read evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "component:app/components/AdminCommon/AdminCommonLookupField.vue",
@@ -2503,13 +2447,13 @@
       "end-user",
       "administrator"
     ],
-    "en": "en/admin/agencies.md",
-    "fr": "fr/admin/agencies.md",
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
     "evidence": [
       "app/components/Agency/AgencyClauses.vue"
     ],
     "status": "DOCUMENTED_VERIFIED",
-    "notes": "Reviewed at 96a5d0a6361b1ac1890f08da284173e98985ae7d. See documentation-audit/sync-nov19-clause-groups.md for the source disposition."
+    "notes": "Agency and Agreement Clause rule ownership and publication constraints. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "component:app/components/Agency/AgencyCommitmentTypes.vue",
@@ -2566,28 +2510,49 @@
     "notes": "Source/documentation disposition at 395a5c7e62f982ce71b4390fe33fa1dd04480d6b. Documented contract: Agency availability, reference editing, retained references, status and attachment-type setup, calculation defaults and protected deletion. Verification scope and remaining application limitations are recorded in documentation-audit/sync-review.md; no application test execution is claimed."
   },
   {
+    "id": "component:app/components/Agency/AgencyCustomFieldRepeatChild.vue",
+    "source": "app/components/Agency/AgencyCustomFieldRepeatChild.vue",
+    "audience": [
+      "end-user",
+      "administrator"
+    ],
+    "en": "en/programs/custom-fields.md",
+    "fr": "fr/programs/custom-fields.md",
+    "evidence": [
+      "app/components/Agency/AgencyCustomFieldRepeatChild.vue"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Target-scoped placement, field validation, structured rows, and immutable financial definition snapshots. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "component:app/components/Agency/AgencyCustomFieldStructure.vue",
+    "source": "app/components/Agency/AgencyCustomFieldStructure.vue",
+    "audience": [
+      "end-user",
+      "administrator"
+    ],
+    "en": "en/programs/custom-fields.md",
+    "fr": "fr/programs/custom-fields.md",
+    "evidence": [
+      "app/components/Agency/AgencyCustomFieldStructure.vue"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Target-scoped placement, field validation, structured rows, and immutable financial definition snapshots. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
     "id": "component:app/components/Agency/AgencyCustomFields.vue",
     "source": "app/components/Agency/AgencyCustomFields.vue",
     "audience": [
       "end-user",
       "administrator"
     ],
-    "en": "en/admin/agencies.md",
-    "fr": "fr/admin/agencies.md",
+    "en": "en/programs/custom-fields.md",
+    "fr": "fr/programs/custom-fields.md",
     "evidence": [
-      "app/components/Agency/AgencyCustomFields.vue",
-      "app/composables/useTableColumns.ts",
-      "shared/types/schemas/agreement-custom-fields.ts",
-      "app/utils/client-request-url.ts",
-      "app/utils/fetch-error.ts",
-      "shared/types/schemas/agency.ts",
-      "shared/types/schemas/transfer-payment.ts",
-      "server/utils/agency-credit-memo-chart.ts",
-      "server/utils/funding-source-configuration.ts",
-      "server/utils/agency-finance-catalog.ts"
+      "app/components/Agency/AgencyCustomFields.vue"
     ],
     "status": "DOCUMENTED_VERIFIED",
-    "notes": "Source/documentation review at 4ccf2f7880349aa3eb94a46c74f591c42a4bb73b; group agency in review-groups.json. Reusable published Agency catalogs, receivable-type/source/monitor rules, distinct chart kinds/currency, funding subtype links, workflow condition flags and protected historical references. Direct source and current review-group regression evidence inspected; other unchanged supporting evidence retains its prior verified review. No application tests executed; prior-run execution claims are not carried forward. Reviewed Activity custom-field targets, evidence or numeric validation as applicable at ee54af9e338162e2d0f3d717ab231f307504d354. See documentation-audit/sync-nov18-activity-fields.md. Reviewed at 96a5d0a6361b1ac1890f08da284173e98985ae7d. See documentation-audit/sync-nov19-clause-groups.md for the source disposition."
+    "notes": "Target-scoped placement, field validation, structured rows, and immutable financial definition snapshots. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "component:app/components/Agency/AgencyDataCollectionDetailPage.vue",
@@ -3275,29 +3240,10 @@
     "en": "en/concepts/workflows.md",
     "fr": "fr/concepts/workflows.md",
     "evidence": [
-      "app/components/Agency/WorkflowFlowDiagram.vue",
-      "app/utils/workflow-flow-definition.ts",
-      "shared/types/schemas/agreement-custom-fields.ts",
-      "app/composables/useStatusCatalog.ts",
-      "server/utils/workflow-risk-source.ts",
-      "server/utils/risk-readiness.ts",
-      "server/utils/agreement-risk-rating.ts",
-      "server/utils/agreement-amendment-scope-removal.ts",
-      "server/utils/agreement-approval-submission.ts",
-      "server/utils/workflow-runtime.ts",
-      "tooling/gcs-ssc/tests/unit/workflow-two-assessment-risk-outcome.test.ts",
-      "tooling/gcs-ssc/tests/unit/amendment-scope-removal-schema.test.ts",
-      "server/api/workflows/resume.post.ts",
-      "server/api/workflows/runtime.get.ts",
-      "server/utils/review-runtime-access.ts",
-      "tests/unit/review-runtime-access.test.ts",
-      "tests/unit/review-navigation.test.ts",
-      "tests/unit/workflow-recommendation-revision-ui.test.ts",
-      "server/api/recommendations/[recommendationId].get.ts",
-      "server/api/review-sets/index.get.ts"
+      "app/components/Agency/WorkflowFlowDiagram.vue"
     ],
     "status": "DOCUMENTED_VERIFIED",
-    "notes": "Source/documentation review at dcbe779afa3c89adb9f0f798dd1b274e92a50939. Runtime reads require owning-scope Viewer access; source and ordinary item assignment do not replace that access. Exact approval read remains separate. Intake requires inherited Funding Case read. Proponent review list is filtered to readable schema agencies. Scoped evidence: documentation-audit/sync-runtime.json. Paused workflow recovery requires ordinary exact-target update work authority before initiator/trigger actor or assignment-manager policy; extension replacement owners use declared eligible assignees. Assignment management alone cannot recover. Scoped evidence: documentation-audit/sync-runtime.json. Source and paired guides inspected. Named regression sources inspected only; no application tests executed. Existing unrelated evidence retains its prior review. Reviewed at aa0d4642d055166485687733e701e5020571ec49. See documentation-audit/sync-nov20-business-rules.md."
+    "notes": "Agency-enabled BPMN view and fallback in workflow publishing. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "component:app/components/Agency/WorkflowSimulationAssessment.vue",
@@ -3578,42 +3524,13 @@
       "end-user",
       "administrator"
     ],
-    "en": "en/agreements/claims.md",
-    "fr": "fr/agreements/claims.md",
+    "en": "en/agreements/submissions.md",
+    "fr": "fr/agreements/submissions.md",
     "evidence": [
-      "app/components/Agreement/AgreementClaimsTab.vue",
-      "app/composables/useCrudModal.ts",
-      "app/composables/useBusinessStatusState.ts",
-      "app/composables/useTableColumns.ts",
-      "app/composables/useAgreementOverview.ts",
-      "app/composables/useGroupedTableExpansion.ts",
-      "app/composables/useDeleteRequestToast.ts",
-      "app/composables/useJsonRequest.ts",
-      "app/composables/useBilingualValue.ts",
-      "app/composables/useTableListState.ts",
-      "app/utils/route-locations.ts",
-      "shared/types/funding-case-agreement-ui.ts",
-      "shared/types/schemas/index.ts",
-      "shared/utils/money.ts",
-      "shared/types/schemas/funding-sources.ts",
-      "server/utils/agreement-budget-funding.ts",
-      "server/utils/agreement-financial-budget-controls.ts",
-      "server/utils/agreement-claim.ts",
-      "server/utils/agreement-forecast-completion.ts",
-      "tooling/gcs-ssc/tests/unit/agreement-financial-budget-controls.test.ts",
-      "server/utils/agreement-forecast-breakdown.ts",
-      "server/api/agreements/[id]/forecasts/[forecastId]/breakdown.patch.ts",
-      "server/utils/agreement-forecast.ts",
-      "server/utils/agreement-budget-lineage.ts",
-      "server/api/agreements/[id]/forecasts-overview.get.ts",
-      "server/api/agreements/[id]/claims-overview.get.ts",
-      "app/pages/agreements/[id]/forecasts/[forecastId].vue",
-      "app/pages/agreements/[id]/claims/[claimId].vue",
-      "tooling/gcs-ssc/tests/unit/agreement-forecast-detail-page-layout.test.ts",
-      "tooling/gcs-ssc/tests/unit/agreement-claim-detail-page-layout.test.ts"
+      "app/components/Agreement/AgreementClaimsTab.vue"
     ],
     "status": "DOCUMENTED_VERIFIED",
-    "notes": "Source/documentation review at dcbe779afa3c89adb9f0f798dd1b274e92a50939. Forecast changed-cell saves are atomic, compare expected saved identities/amounts, and apply annual validation after all edits. Unchanged cells/funding remain intact and totals recalculate. Historical forecast/claim lines remain visible and read-only after budget amendment; current stable counterparts remain editable where eligible. Scoped evidence: documentation-audit/sync-financial.json. Source and paired guides inspected. Named regression sources inspected only; no application tests executed. Existing unrelated evidence retains its prior review. Reviewed the latest picker or bulk reconciliation behavior at 70048fb6b890012aefe53d5e178c577c1b921845. See documentation-audit/sync-nov19-bulk-reconciliation.md."
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "component:app/components/Agreement/AgreementClausesTab.vue",
@@ -3622,13 +3539,13 @@
       "end-user",
       "administrator"
     ],
-    "en": "en/agreements/index.md",
-    "fr": "fr/agreements/index.md",
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
     "evidence": [
       "app/components/Agreement/AgreementClausesTab.vue"
     ],
     "status": "DOCUMENTED_VERIFIED",
-    "notes": "Reviewed at 96a5d0a6361b1ac1890f08da284173e98985ae7d. See documentation-audit/sync-nov19-clause-groups.md for the source disposition."
+    "notes": "Agency and Agreement Clause rule ownership and publication constraints. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "component:app/components/Agreement/AgreementCloseoutDocuments.vue",
@@ -3871,41 +3788,13 @@
       "end-user",
       "administrator"
     ],
-    "en": "en/agreements/forecasts.md",
-    "fr": "fr/agreements/forecasts.md",
+    "en": "en/agreements/submissions.md",
+    "fr": "fr/agreements/submissions.md",
     "evidence": [
-      "app/components/Agreement/AgreementForecastsTab.vue",
-      "app/composables/useCrudModal.ts",
-      "app/composables/useBusinessStatusState.ts",
-      "app/composables/useTableColumns.ts",
-      "app/composables/useGroupedTableExpansion.ts",
-      "app/composables/useDeleteRequestToast.ts",
-      "app/composables/useJsonRequest.ts",
-      "app/composables/useTableListState.ts",
-      "app/utils/route-locations.ts",
-      "shared/types/funding-case-agreement-ui.ts",
-      "shared/types/business-record-state.ts",
-      "shared/types/schemas/index.ts",
-      "shared/utils/money.ts",
-      "shared/types/schemas/funding-sources.ts",
-      "server/utils/agreement-budget-funding.ts",
-      "server/utils/agreement-financial-budget-controls.ts",
-      "server/utils/agreement-claim.ts",
-      "server/utils/agreement-forecast-completion.ts",
-      "tooling/gcs-ssc/tests/unit/agreement-financial-budget-controls.test.ts",
-      "server/utils/agreement-forecast-breakdown.ts",
-      "server/api/agreements/[id]/forecasts/[forecastId]/breakdown.patch.ts",
-      "server/utils/agreement-forecast.ts",
-      "server/utils/agreement-budget-lineage.ts",
-      "server/api/agreements/[id]/forecasts-overview.get.ts",
-      "server/api/agreements/[id]/claims-overview.get.ts",
-      "app/pages/agreements/[id]/forecasts/[forecastId].vue",
-      "app/pages/agreements/[id]/claims/[claimId].vue",
-      "tooling/gcs-ssc/tests/unit/agreement-forecast-detail-page-layout.test.ts",
-      "tooling/gcs-ssc/tests/unit/agreement-claim-detail-page-layout.test.ts"
+      "app/components/Agreement/AgreementForecastsTab.vue"
     ],
     "status": "DOCUMENTED_VERIFIED",
-    "notes": "Source/documentation review at dcbe779afa3c89adb9f0f798dd1b274e92a50939. Forecast changed-cell saves are atomic, compare expected saved identities/amounts, and apply annual validation after all edits. Unchanged cells/funding remain intact and totals recalculate. Historical forecast/claim lines remain visible and read-only after budget amendment; current stable counterparts remain editable where eligible. Scoped evidence: documentation-audit/sync-financial.json. Source and paired guides inspected. Named regression sources inspected only; no application tests executed. Existing unrelated evidence retains its prior review."
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "component:app/components/Agreement/AgreementFundingSourcesEditor.vue",
@@ -4223,6 +4112,21 @@
     "notes": "Source-to-documentation review at af5d8a67df7c6266e1d34641a44b8a4935ac4f09: paired guides cover Agency type setup and permissions, same-Agency bilateral links, source Agreement action and assignment requirements, target read requirement on creation, uniqueness, optional 255-character description, edit identity, soft removal and recovery. List summary does not grant target access. Source inspected; no application tests executed."
   },
   {
+    "id": "component:app/components/Agreement/AgreementSubmissionsTab.vue",
+    "source": "app/components/Agreement/AgreementSubmissionsTab.vue",
+    "audience": [
+      "end-user",
+      "administrator"
+    ],
+    "en": "en/agreements/submissions.md",
+    "fr": "fr/agreements/submissions.md",
+    "evidence": [
+      "app/components/Agreement/AgreementSubmissionsTab.vue"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
     "id": "component:app/components/Agreement/CodingOptionLabel.vue",
     "source": "app/components/Agreement/CodingOptionLabel.vue",
     "audience": [
@@ -4347,6 +4251,21 @@
     "notes": "Source/documentation review at dcbe779afa3c89adb9f0f798dd1b274e92a50939. Agreement child editors and document generation check fresh assignment and status before opening and saving. Denied document generation retains draft choices. Document generation refuses changed core data or template before persistence. Failed uploads are registered for cleanup after rollback. Existing address/proponent historical selections may be retained; replacements need current eligibility. User guidance keeps practical validation and omits API-only numeric/storage mechanics. Scoped evidence: documentation-audit/sync-financial.json. Source and paired guides inspected. Named regression sources inspected only; no application tests executed. Existing unrelated evidence retains its prior review. Incremental review at f527ab30d089877809379dc8854df80c3ba13467. Reviewed optional, editable or extension-managed Financial System Number and form recovery. See documentation-audit/sync-nov18-financial-system-number.md. Incremental review at d9bc9540dcc31c699aa3e2913529cdc174b8b817. Agreement create and edit forms place unsectioned custom fields within Profile. See documentation-audit/sync-nov18-profile-placement.md. Reviewed Stream risk policy or Agency-scoped Proponent relationships at 878cfb0d326f9a1d2efa8159afaeb08833d9f062. See documentation-audit/sync-nov18-stream-risk.md."
   },
   {
+    "id": "component:app/components/Agreement/Fields/CustomField.vue",
+    "source": "app/components/Agreement/Fields/CustomField.vue",
+    "audience": [
+      "end-user",
+      "administrator"
+    ],
+    "en": "en/programs/custom-fields.md",
+    "fr": "fr/programs/custom-fields.md",
+    "evidence": [
+      "app/components/Agreement/Fields/CustomField.vue"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Target-scoped placement, field validation, structured rows, and immutable financial definition snapshots. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
     "id": "component:app/components/Agreement/Fields/CustomFields.vue",
     "source": "app/components/Agreement/Fields/CustomFields.vue",
     "audience": [
@@ -4356,13 +4275,25 @@
     "en": "en/programs/custom-fields.md",
     "fr": "fr/programs/custom-fields.md",
     "evidence": [
-      "app/components/Agreement/Fields/CustomFields.vue",
-      "app/utils/client-request-url.ts",
-      "app/utils/fetch-error.ts",
-      "shared/types/schemas/agreement-custom-fields.ts"
+      "app/components/Agreement/Fields/CustomFields.vue"
     ],
     "status": "DOCUMENTED_VERIFIED",
-    "notes": "Source/documentation disposition at 395a5c7e62f982ce71b4390fe33fa1dd04480d6b. Documented contract: typed fields/options, sparse value updates, exact IDs, AND/OR routing capture and historical reference protection. Verification scope and remaining application limitations are recorded in documentation-audit/sync-review.md; no application test execution is claimed. Reviewed Activity custom-field targets, evidence or numeric validation as applicable at ee54af9e338162e2d0f3d717ab231f307504d354. See documentation-audit/sync-nov18-activity-fields.md. Incremental review at d9bc9540dcc31c699aa3e2913529cdc174b8b817. Profile and named sections use separate placements with the same answers. See documentation-audit/sync-nov18-profile-placement.md."
+    "notes": "Target-scoped placement, field validation, structured rows, and immutable financial definition snapshots. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "component:app/components/Agreement/Fields/StructuredCustomField.vue",
+    "source": "app/components/Agreement/Fields/StructuredCustomField.vue",
+    "audience": [
+      "end-user",
+      "administrator"
+    ],
+    "en": "en/programs/custom-fields.md",
+    "fr": "fr/programs/custom-fields.md",
+    "evidence": [
+      "app/components/Agreement/Fields/StructuredCustomField.vue"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Target-scoped placement, field validation, structured rows, and immutable financial definition snapshots. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "component:app/components/Agreement/PaymentArOverrideWarning.vue",
@@ -4534,6 +4465,186 @@
     ],
     "status": "DOCUMENTED_VERIFIED",
     "notes": "Source/documentation review at 4ccf2f7880349aa3eb94a46c74f591c42a4bb73b; group payments in review-groups.json. Immutable currency, active positive commitment and shared coding pools, retained calculator evidence, signed accounting/cash distinction, offsets and positive lifecycle posting. Direct source and current review-group regression evidence inspected; other unchanged supporting evidence retains its prior verified review. No application tests executed; prior-run execution claims are not carried forward."
+  },
+  {
+    "id": "component:app/components/Agreement/Submission/Additional.vue",
+    "source": "app/components/Agreement/Submission/Additional.vue",
+    "audience": [
+      "end-user",
+      "administrator"
+    ],
+    "en": "en/agreements/submissions.md",
+    "fr": "fr/agreements/submissions.md",
+    "evidence": [
+      "app/components/Agreement/Submission/Additional.vue"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "component:app/components/Agreement/Submission/Changes.vue",
+    "source": "app/components/Agreement/Submission/Changes.vue",
+    "audience": [
+      "end-user",
+      "administrator"
+    ],
+    "en": "en/agreements/submissions.md",
+    "fr": "fr/agreements/submissions.md",
+    "evidence": [
+      "app/components/Agreement/Submission/Changes.vue"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "component:app/components/Agreement/Submission/CustomFieldEvidence.vue",
+    "source": "app/components/Agreement/Submission/CustomFieldEvidence.vue",
+    "audience": [
+      "end-user",
+      "administrator"
+    ],
+    "en": "en/programs/custom-fields.md",
+    "fr": "fr/programs/custom-fields.md",
+    "evidence": [
+      "app/components/Agreement/Submission/CustomFieldEvidence.vue"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Target-scoped placement, field validation, structured rows, and immutable financial definition snapshots. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "component:app/components/Agreement/Submission/History.vue",
+    "source": "app/components/Agreement/Submission/History.vue",
+    "audience": [
+      "end-user",
+      "administrator"
+    ],
+    "en": "en/agreements/submissions.md",
+    "fr": "fr/agreements/submissions.md",
+    "evidence": [
+      "app/components/Agreement/Submission/History.vue"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "component:app/components/Agreement/Submission/LinkedReview.vue",
+    "source": "app/components/Agreement/Submission/LinkedReview.vue",
+    "audience": [
+      "end-user",
+      "administrator"
+    ],
+    "en": "en/agreements/submissions.md",
+    "fr": "fr/agreements/submissions.md",
+    "evidence": [
+      "app/components/Agreement/Submission/LinkedReview.vue"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "component:app/components/Agreement/Submission/PreviousAnswer.vue",
+    "source": "app/components/Agreement/Submission/PreviousAnswer.vue",
+    "audience": [
+      "end-user",
+      "administrator"
+    ],
+    "en": "en/agreements/submissions.md",
+    "fr": "fr/agreements/submissions.md",
+    "evidence": [
+      "app/components/Agreement/Submission/PreviousAnswer.vue"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "component:app/components/Agreement/Submission/Requests.vue",
+    "source": "app/components/Agreement/Submission/Requests.vue",
+    "audience": [
+      "end-user",
+      "administrator"
+    ],
+    "en": "en/agreements/submissions.md",
+    "fr": "fr/agreements/submissions.md",
+    "evidence": [
+      "app/components/Agreement/Submission/Requests.vue"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "component:app/components/Agreement/Submission/ReturnDialog.vue",
+    "source": "app/components/Agreement/Submission/ReturnDialog.vue",
+    "audience": [
+      "end-user",
+      "administrator"
+    ],
+    "en": "en/agreements/submissions.md",
+    "fr": "fr/agreements/submissions.md",
+    "evidence": [
+      "app/components/Agreement/Submission/ReturnDialog.vue"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "component:app/components/Agreement/Submission/RowChangeBadge.vue",
+    "source": "app/components/Agreement/Submission/RowChangeBadge.vue",
+    "audience": [
+      "end-user",
+      "administrator"
+    ],
+    "en": "en/agreements/submissions.md",
+    "fr": "fr/agreements/submissions.md",
+    "evidence": [
+      "app/components/Agreement/Submission/RowChangeBadge.vue"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "component:app/components/Agreement/Submission/ScalarEvidence.vue",
+    "source": "app/components/Agreement/Submission/ScalarEvidence.vue",
+    "audience": [
+      "end-user",
+      "administrator"
+    ],
+    "en": "en/agreements/submissions.md",
+    "fr": "fr/agreements/submissions.md",
+    "evidence": [
+      "app/components/Agreement/Submission/ScalarEvidence.vue"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "component:app/components/Agreement/Submission/StructuredEvidence.vue",
+    "source": "app/components/Agreement/Submission/StructuredEvidence.vue",
+    "audience": [
+      "end-user",
+      "administrator"
+    ],
+    "en": "en/agreements/submissions.md",
+    "fr": "fr/agreements/submissions.md",
+    "evidence": [
+      "app/components/Agreement/Submission/StructuredEvidence.vue"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "component:app/components/Agreement/Submission/Value.vue",
+    "source": "app/components/Agreement/Submission/Value.vue",
+    "audience": [
+      "end-user",
+      "administrator"
+    ],
+    "en": "en/agreements/submissions.md",
+    "fr": "fr/agreements/submissions.md",
+    "evidence": [
+      "app/components/Agreement/Submission/Value.vue"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "component:app/components/ApplicantRecipient/ApplicantRecipientAccountBalances.vue",
@@ -6513,6 +6624,21 @@
     "notes": "Reviewed at 96a5d0a6361b1ac1890f08da284173e98985ae7d. See documentation-audit/sync-nov19-clause-groups.md for the source disposition."
   },
   {
+    "id": "component:app/components/Common/CommonAuthoringGenerationModal.vue",
+    "source": "app/components/Common/CommonAuthoringGenerationModal.vue",
+    "audience": [
+      "end-user",
+      "administrator"
+    ],
+    "en": "en/programs/schema-authoring.md",
+    "fr": "fr/programs/schema-authoring.md",
+    "evidence": [
+      "app/components/Common/CommonAuthoringGenerationModal.vue"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Agency-scoped schema library, portable import report and draft recovery, or gated file-assisted proposal. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
     "id": "component:app/components/Common/CompactTable.vue",
     "source": "app/components/Common/CompactTable.vue",
     "audience": [
@@ -6730,6 +6856,21 @@
     ],
     "status": "DOCUMENTED_VERIFIED",
     "notes": "Source/documentation review at 4ccf2f7880349aa3eb94a46c74f591c42a4bb73b; group navigation in review-groups.json. Permission-filtered global/assigned search and masked parent labels, request loading/recovery, shared detail workspace URL/focus, server table filters and exact monetary controls. Direct source and current review-group regression evidence inspected; other unchanged supporting evidence retains its prior verified review. No application tests executed; prior-run execution claims are not carried forward."
+  },
+  {
+    "id": "component:app/components/Common/Correspondence.vue",
+    "source": "app/components/Common/Correspondence.vue",
+    "audience": [
+      "end-user",
+      "administrator"
+    ],
+    "en": "en/agreements/submissions.md",
+    "fr": "fr/agreements/submissions.md",
+    "evidence": [
+      "app/components/Common/Correspondence.vue"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Thread and entry ownership, reply evidence, guarded edits, and stored attachments. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "component:app/components/Common/CurrencyInput.vue",
@@ -7202,6 +7343,21 @@
     "notes": "Source/documentation review at 4ccf2f7880349aa3eb94a46c74f591c42a4bb73b; group navigation in review-groups.json. Permission-filtered global/assigned search and masked parent labels, request loading/recovery, shared detail workspace URL/focus, server table filters and exact monetary controls. Direct source and current review-group regression evidence inspected; other unchanged supporting evidence retains its prior verified review. No application tests executed; prior-run execution claims are not carried forward."
   },
   {
+    "id": "component:app/components/Common/InformationSection.vue",
+    "source": "app/components/Common/InformationSection.vue",
+    "audience": [
+      "end-user",
+      "administrator"
+    ],
+    "en": "en/agreements/submissions.md",
+    "fr": "fr/agreements/submissions.md",
+    "evidence": [
+      "app/components/Common/InformationSection.vue"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
     "id": "component:app/components/Common/LanguageIndependentCodeCell.vue",
     "source": "app/components/Common/LanguageIndependentCodeCell.vue",
     "audience": [
@@ -7470,6 +7626,51 @@
     ],
     "status": "DOCUMENTED_VERIFIED",
     "notes": "Source/documentation review at 4ccf2f7880349aa3eb94a46c74f591c42a4bb73b; group payments in review-groups.json. Immutable currency, active positive commitment and shared coding pools, retained calculator evidence, signed accounting/cash distinction, offsets and positive lifecycle posting. Direct source and current review-group regression evidence inspected; other unchanged supporting evidence retains its prior verified review. No application tests executed; prior-run execution claims are not carried forward."
+  },
+  {
+    "id": "component:app/components/Common/PortableAuthoringActions.vue",
+    "source": "app/components/Common/PortableAuthoringActions.vue",
+    "audience": [
+      "end-user",
+      "administrator"
+    ],
+    "en": "en/programs/schema-authoring.md",
+    "fr": "fr/programs/schema-authoring.md",
+    "evidence": [
+      "app/components/Common/PortableAuthoringActions.vue"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Agency-scoped schema library, portable import report and draft recovery, or gated file-assisted proposal. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "component:app/components/Common/PortableAuthoringExport.vue",
+    "source": "app/components/Common/PortableAuthoringExport.vue",
+    "audience": [
+      "end-user",
+      "administrator"
+    ],
+    "en": "en/programs/schema-authoring.md",
+    "fr": "fr/programs/schema-authoring.md",
+    "evidence": [
+      "app/components/Common/PortableAuthoringExport.vue"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Agency-scoped schema library, portable import report and draft recovery, or gated file-assisted proposal. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "component:app/components/Common/PortableAuthoringLibrary.vue",
+    "source": "app/components/Common/PortableAuthoringLibrary.vue",
+    "audience": [
+      "end-user",
+      "administrator"
+    ],
+    "en": "en/programs/schema-authoring.md",
+    "fr": "fr/programs/schema-authoring.md",
+    "evidence": [
+      "app/components/Common/PortableAuthoringLibrary.vue"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Agency-scoped schema library, portable import report and draft recovery, or gated file-assisted proposal. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "component:app/components/Common/PreActionReport.vue",
@@ -8038,6 +8239,21 @@
     ],
     "status": "DOCUMENTED_VERIFIED",
     "notes": "Source/documentation review at 4ccf2f7880349aa3eb94a46c74f591c42a4bb73b; group workflow in review-groups.json. Version-pinned routing and exact risk assessment selection; required/optional readiness, user/group owners, schema-v3 risk proposals, retry and confirmed disposable Amendment draft scope removal. Direct source and current review-group regression evidence inspected; other unchanged supporting evidence retains its prior verified review. No application tests executed; prior-run execution claims are not carried forward."
+  },
+  {
+    "id": "component:app/components/Common/Submission/History.vue",
+    "source": "app/components/Common/Submission/History.vue",
+    "audience": [
+      "end-user",
+      "administrator"
+    ],
+    "en": "en/agreements/submissions.md",
+    "fr": "fr/agreements/submissions.md",
+    "evidence": [
+      "app/components/Common/Submission/History.vue"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "component:app/components/Common/Submitted/Answer.vue",
@@ -9576,25 +9792,10 @@
     "en": "en/programs/custom-fields.md",
     "fr": "fr/programs/custom-fields.md",
     "evidence": [
-      "app/components/TransferPayment/CustomFieldsTab.vue",
-      "app/composables/useTableColumns.ts",
-      "app/utils/client-request-url.ts",
-      "app/utils/fetch-error.ts",
-      "shared/types/schemas/agreement-custom-fields.ts",
-      "server/utils/stream-field-assignment-routes.ts",
-      "server/utils/stream-custom-field-routes.ts",
-      "server/utils/stream-definition-lookups.ts",
-      "tests/unit/transfer-payment-profile.test.ts",
-      "tests/unit/transfer-payment-stream-storage-schema.test.ts",
-      "tests/unit/transfer-payment-stream-agency-lookups.test.ts",
-      "tests/integration/program-stream-reference-lookups-review-postgres.test.ts",
-      "server/utils/stream-reference-definition-lookups.ts",
-      "app/components/TransferPayment/TransferPaymentStreamCostLineItemsTab.vue",
-      "app/components/TransferPayment/TransferPaymentReviewSetupsTab.vue",
-      "app/components/TransferPayment/TransferPaymentWorkflowSetupsTab.vue"
+      "app/components/TransferPayment/CustomFieldsTab.vue"
     ],
     "status": "DOCUMENTED_VERIFIED",
-    "notes": "Source/documentation review at dcbe779afa3c89adb9f0f798dd1b274e92a50939. Documented bilingual search for cost lines, published review sets and published workflows; published-definition pickers require Program update permission. Existing same-Agency, publication, target-entity and active-source rules retained. Search avoids assuming the initial page includes all options. Scoped evidence: documentation-audit/sync-program.json. Corrected stale Manager requirement: eligible Stream assignment and section removal require Program update, like other assignment/section writes. Documented bilingual search, exclusion of already assigned fields, immutable underlying Agency field in edit and remove/add recovery. User page now explains saved values without API payload internals. Scoped evidence: documentation-audit/sync-program.json. Source and paired guides inspected. Named regression sources inspected only; no application tests executed. Existing unrelated evidence retains its prior review. Reviewed Activity custom-field targets, evidence or numeric validation as applicable at ee54af9e338162e2d0f3d717ab231f307504d354. See documentation-audit/sync-nov18-activity-fields.md. Reviewed at 96a5d0a6361b1ac1890f08da284173e98985ae7d. See documentation-audit/sync-nov19-clause-groups.md for the source disposition."
+    "notes": "Target-scoped placement, field validation, structured rows, and immutable financial definition snapshots. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "component:app/components/TransferPayment/Fields/TransferPaymentAgreementSubtypeFields.vue",
@@ -9908,6 +10109,21 @@
     ],
     "status": "DOCUMENTED_VERIFIED",
     "notes": "Source/documentation disposition at 395a5c7e62f982ce71b4390fe33fa1dd04480d6b. Documented contract: stream ownership, wizard dependencies, budgets, eligibility references, holdback and classification guards, cost availability and setup tabs. Verification scope and remaining application limitations are recorded in documentation-audit/sync-review.md; no application test execution is claimed."
+  },
+  {
+    "id": "component:app/components/TransferPayment/StreamSubmissionPolicy.vue",
+    "source": "app/components/TransferPayment/StreamSubmissionPolicy.vue",
+    "audience": [
+      "end-user",
+      "administrator"
+    ],
+    "en": "en/agreements/submissions.md",
+    "fr": "fr/agreements/submissions.md",
+    "evidence": [
+      "app/components/TransferPayment/StreamSubmissionPolicy.vue"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "component:app/components/TransferPayment/TransferPaymentAgreementSubtypesTab.vue",
@@ -11058,6 +11274,21 @@
     ],
     "status": "DOCUMENTED_VERIFIED",
     "notes": "Source/documentation review at 4ccf2f7880349aa3eb94a46c74f591c42a4bb73b; group navigation in review-groups.json. Permission-filtered global/assigned search and masked parent labels, request loading/recovery, shared detail workspace URL/focus, server table filters and exact monetary controls. Direct source and current review-group regression evidence inspected; other unchanged supporting evidence retains its prior verified review. No application tests executed; prior-run execution claims are not carried forward."
+  },
+  {
+    "id": "component:app/components/home/HomeSubmissionWork.vue",
+    "source": "app/components/home/HomeSubmissionWork.vue",
+    "audience": [
+      "end-user",
+      "administrator"
+    ],
+    "en": "en/agreements/submissions.md",
+    "fr": "fr/agreements/submissions.md",
+    "evidence": [
+      "app/components/home/HomeSubmissionWork.vue"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "component:app/components/home/HomeWorkDashboard.vue",

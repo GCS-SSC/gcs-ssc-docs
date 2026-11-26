@@ -59,3 +59,5 @@ La route GET du fournisseur de notifications exige `agency:read` dans l'agence. 
 POST exige `egcs_fc_relatedagreement` et `egcs_fc_relationshiptype`. PATCH exige le type et conserve les deux identifiants d'entente. Les deux acceptent `egcs_fc_description` jusqu'à 255 caractères. Omettez la description dans PATCH pour la conserver, ou envoyez une chaîne vide ou la valeur null pour l'effacer. La création vérifie de nouveau l'accès en lecture à la cible. Les permissions d'écriture et l'affectation concernent l'entente du chemin. Le type et les deux ententes doivent appartenir à la même agence.
 
 `DUPLICATE_AGREEMENT_RELATIONSHIP` indique un lien actif pour la paire, quel que soit le sens. `INVALID_AGREEMENT_RELATIONSHIP` indique une cible ou un type inadmissible. DELETE marque la relation comme supprimée dans les deux listes et conserve les deux dossiers d'entente.
+
+Consultez l’[API des soumissions et de la correspondance](./submission-api.md) pour les détails d’intégration.

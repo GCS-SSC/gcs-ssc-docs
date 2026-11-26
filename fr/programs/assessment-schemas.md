@@ -30,7 +30,7 @@ Le sommaire en haut de page peut être replié. La barre latérale gauche contie
 
 ## Importer une définition JSON
 
-Dans l’éditeur, choisissez **Importer** et collez une définition JSON d’évaluation. L’éditeur vérifie sa syntaxe et sa structure avant de remplacer votre brouillon local. Vérifiez les sections, les calculs et le texte bilingue, puis utilisez séparément **Enregistrer** et **Publier**. Si le JSON ou ses champs sont invalides, corrigez-les dans la fenêtre d’importation. L’importation seule n’enregistre pas le schéma et ne change pas les examens existants.
+Consultez la [création de schémas](./schema-authoring.md) pour importer un fichier JSON GCS exporté ou générer un brouillon à partir d’un fichier source.
 
 ## États de publication
 

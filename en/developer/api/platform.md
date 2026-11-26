@@ -15,7 +15,7 @@ A dash in the names columns means the generator found no matching name. It does 
 
 `GET /api/health` checks whether the application is ready and can reach its database. A successful response is `{ "status": "ok" }`. This public check does not return funding-file data.
 
-## Handlers (111)
+## Handlers (112)
 
 | Method | Route | Authorization names | Validation names | Source |
 | --- | --- | --- | --- | --- |
@@ -130,3 +130,4 @@ A dash in the names columns means the generator found no matching name. It does 
 | GET | `/api/metadata/enums` | — | QuerySchema, getValidatedQueryI18n | `server/api/metadata/enums.get.ts` |
 | GET | `/api/search` | requireAuthContext | SearchQuerySchema, getValidatedQueryI18n | `server/api/search.get.ts` |
 | GET | `/api/statuses` | — | — | `server/api/statuses/index.get.ts` |
+| GET | `/api/submission-work` | requireAuthContext, requireFreshAuthContext | PaginationSchema, SubmissionWorkQuerySchema, getValidatedQueryI18n | `server/api/submission-work.get.ts` |

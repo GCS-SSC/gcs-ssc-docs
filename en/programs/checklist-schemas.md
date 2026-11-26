@@ -39,7 +39,7 @@ Keys are internal identifiers that stay the same in both languages. Saved answer
 
 ## Import a JSON definition
 
-The editor's **Import** action accepts a pasted JSON checklist definition. It checks the syntax and required structure, then replaces only your local draft. Inspect the bilingual questions, optional Not applicable answers, and result rules before **Save** and **Publish**. A failed import leaves the current draft intact; import alone does not alter published or runtime snapshots.
+See [schema authoring](./schema-authoring.md) to import an exported GCS JSON file or generate a draft from a source file.
 
 ## Result policy
 

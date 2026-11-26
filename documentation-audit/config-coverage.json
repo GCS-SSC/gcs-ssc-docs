@@ -25,10 +25,11 @@
       "infra/aws/src/demo-stack.ts",
       "scripts/dev.ts",
       "scripts/test-e2e-pglite-shards.ts",
-      "packages/gcs-ssc-diagrams/src/index.ts"
+      "packages/gcs-ssc-diagrams/src/index.ts",
+      "server/utils/openai-authoring.ts"
     ],
     "status": "DOCUMENTED_VERIFIED",
-    "notes": "Source-to-documentation review at 51ba383408ba6cd5eab40d55c9504af50916e2b6. config:runtime-environment: Access evidence persists independently, with lazy initialization, bounded batch attempts and process queues. Unavailable history returns 503 without business fallback; seven-day keyset browsing and shared filters preserve Audit grants. Evidence: documentation-audit/sync-oct23-access-operations.json. Application regression files inspected only where listed in that receipt; no application tests executed. Unchanged contracts retain their previous review."
+    "notes": "Source-to-documentation review at 51ba383408ba6cd5eab40d55c9504af50916e2b6. config:runtime-environment: Access evidence persists independently, with lazy initialization, bounded batch attempts and process queues. Unavailable history returns 503 without business fallback; seven-day keyset browsing and shared filters preserve Audit grants. Evidence: documentation-audit/sync-oct23-access-operations.json. Application regression files inspected only where listed in that receipt; no application tests executed. Unchanged contracts retain their previous review. November 26 source review at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. File-assisted authoring consumes the existing encrypted extension secret root key. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "config:local-setup-commands",
@@ -55,7 +56,7 @@
       "README.md"
     ],
     "status": "DOCUMENTED_VERIFIED",
-    "notes": "Source-to-documentation review at af5d8a67df7c6266e1d34641a44b8a4935ac4f09. Paired startup guides describe pinned Node.js 24.22.1 LTS and Bun 1.3.13 plus Bash and fish activation. Source inspected. Application tests were not run for this update. Unchanged contracts retain their prior review."
+    "notes": "Source-to-documentation review at af5d8a67df7c6266e1d34641a44b8a4935ac4f09. Paired startup guides describe pinned Node.js 24.22.1 LTS and Bun 1.3.13 plus Bash and fish activation. Source inspected. Application tests were not run for this update. Unchanged contracts retain their prior review. November 26 source review at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. The local reset flag is --clean. Managed development browser runs retain the supplied authentication URL. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "config:database-modes",
@@ -284,10 +285,12 @@
       "server/utils/auth.ts",
       "app/pages/agencies/[id]/workflows/[workflowSetupId]/flow.vue",
       "app/components/GuidedHelp/PublisherFlow.vue",
-      "packages/gcs-ssc-guided-help"
+      "packages/gcs-ssc-guided-help",
+      "app/components/Agency/WorkflowFlowDiagram.vue",
+      "server/utils/workflow-bpmn-tasks.ts"
     ],
     "status": "DOCUMENTED_VERIFIED",
-    "notes": "Source/documentation review at dcbe779afa3c89adb9f0f798dd1b274e92a50939; paired developer/guided-help.md, getting-started/navigation.md and admin/agencies.md. Shared diagrams support ordered and branch layouts, 25% to 200% zoom, full-window display and whole-diagram SVG/PNG export independent of current zoom. Workflow editor/Flow routes block switching during pending or unsaved edits; extension diagrams retain the read-only SDK contract. Source and paired documents inspected, no runtime/SDK tests executed."
+    "notes": "Source/documentation review at dcbe779afa3c89adb9f0f798dd1b274e92a50939; paired developer/guided-help.md, getting-started/navigation.md and admin/agencies.md. Shared diagrams support ordered and branch layouts, 25% to 200% zoom, full-window display and whole-diagram SVG/PNG export independent of current zoom. Workflow editor/Flow routes block switching during pending or unsaved edits; extension diagrams retain the read-only SDK contract. Source and paired documents inspected, no runtime/SDK tests executed. November 26 source review at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. BPMN rendering is Agency-enabled and the standard diagram handles fallback. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "config:quality-testing",
@@ -341,9 +344,12 @@
       "modules/../shared/utils/abilities.ts",
       "modules/../shared/utils/extension-sdk-aliases.ts",
       "packages/gcs-ssc-extensions/src/ui.ts",
-      "packages/gcs-ssc-extensions/package.json"
+      "packages/gcs-ssc-extensions/package.json",
+      ".gitmodules",
+      "extensions/gcs-bpmn/extension.config.ts",
+      "extensions/gcs-file-authoring/extension.config.ts"
     ],
     "status": "DOCUMENTED_VERIFIED",
-    "notes": "Source-to-documentation review at af5d8a67df7c6266e1d34641a44b8a4935ac4f09. Paired extension guides describe SDK 0.4.0 and coordinated package and UI consumer updates. Source inspected. Application tests were not run for this update. Unchanged contracts retain their prior review."
+    "notes": "Source-to-documentation review at af5d8a67df7c6266e1d34641a44b8a4935ac4f09. Paired extension guides describe SDK 0.4.0 and coordinated package and UI consumer updates. Source inspected. Application tests were not run for this update. Unchanged contracts retain their prior review. November 26 source review at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. Docker packaging pins the Agency-enabled BPMN and file-authoring workspaces alongside the host SDK. See documentation-audit/sync-nov26.md."
   }
 ]

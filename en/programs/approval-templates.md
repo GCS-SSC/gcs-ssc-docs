@@ -1,5 +1,7 @@
 # Approval templates
 
+See [schema authoring](./schema-authoring.md) to import an exported GCS JSON file or generate a draft from a source file.
+
 An approval template is a reusable list of who must approve a file, in what order, and what each person must confirm. An Agency administrator sets up the bilingual names, approvers, titles, and rules for adding extra approvals. The administrator also writes certifications, the checklist statements approvers must acknowledge. When the process starts on a file, the system copies the template into a routing slip. This is the approval record for that file. Officers and approvers work on that copy.
 
 For example, a contribution claim might need a program manager's approval followed by a finance officer's approval. A required certification could say "I have checked the claim against the eligible expenses in the agreement." Use statements that reflect your actual process; this example does not establish a required approval route.

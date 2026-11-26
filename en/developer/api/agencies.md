@@ -15,7 +15,7 @@ A dash in the names columns means the generator found no matching name. It does 
 
 An authorized request for `GET /api/agency/12` reads the profile for agency 12. It does not change the profile or its reference lists. The IDs are examples. Use existing records you are allowed to read.
 
-## Handlers (161)
+## Handlers (163)
 
 | Method | Route | Authorization names | Validation names | Source |
 | --- | --- | --- | --- | --- |
@@ -39,6 +39,8 @@ An authorized request for `GET /api/agency/12` reads the profile for agency 12. 
 | POST | `/api/agency/[agencyId]/approval-behalf-types` | — | AgencyApprovalBehalfTypeSchema, readValidatedBodyI18n | `server/api/agency/[agencyId]/approval-behalf-types.post.ts` |
 | GET | `/api/agency/[agencyId]/attachment-types` | — | PaginationSchema, PositivePostgresBigintIdSchema, QuerySchema, getValidatedQueryI18n | `server/api/agency/[agencyId]/attachment-types.get.ts` |
 | POST | `/api/agency/[agencyId]/attachment-types` | — | AgencyAttachmentTypeSchema, readValidatedBodyI18n | `server/api/agency/[agencyId]/attachment-types.post.ts` |
+| POST | `/api/agency/[agencyId]/authoring-generation/[kind]` | — | PortableAuthoringNoticeSchema | `server/api/agency/[agencyId]/authoring-generation/[kind].post.ts` |
+| GET | `/api/agency/[agencyId]/authoring-generation` | — | — | `server/api/agency/[agencyId]/authoring-generation/index.get.ts` |
 | DELETE | `/api/agency/[agencyId]/chart-of-accounts/[chartId]` | — | — | `server/api/agency/[agencyId]/chart-of-accounts/[chartId]/index.delete.ts` |
 | GET | `/api/agency/[agencyId]/chart-of-accounts/[chartId]` | — | — | `server/api/agency/[agencyId]/chart-of-accounts/[chartId]/index.get.ts` |
 | PATCH | `/api/agency/[agencyId]/chart-of-accounts/[chartId]` | — | AgencyChartOfAccountPatchSchema, readValidatedBodyI18n | `server/api/agency/[agencyId]/chart-of-accounts/[chartId]/index.patch.ts` |

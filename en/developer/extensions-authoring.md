@@ -686,3 +686,9 @@ Use `installExtensionTestUiRuntime` from `@gcs-ssc/extensions/testing` for stand
 ## System extension contributions
 
 Declare `configurationScope: 'system'` with the `system-extensions` host capability. An optional `admin.systemWorkspace.path` requires `extension-ui`. Global role-checked routes use `global: true` and `subject: 'system'` in `rbac`. A `signedInSidebarModal` contribution supplies a bilingual label, icon, and Vue path and requires `signed-in-sidebar-modal` and `extension-ui`. Forward its default trigger slot to `ExtensionModal`. The host checks enablement before exposing contributions.
+
+## Workflow viewer and file-assisted authoring
+
+The `workflow.flow` slot and `workflow-flow` UI surface allow an Agency-enabled viewer to render the host workflow graph with authorized task details. The standard host diagram remains available as a fallback. The concrete BPMN extension owns its renderer.
+
+File-assisted schema authoring checks Agency enablement and creation permission for the selected schema kind. The host resolves Agency-scoped encrypted credentials through `GCS_EXTENSION_SECRETS_KEY` and validates the provider proposal before handing it to portable import. The generation request carries one multipart `file` up to 10 MiB. The provider call creates a proposal. The import transaction creates the saved draft and records the report.

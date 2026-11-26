@@ -1,5 +1,7 @@
 # Prévisions d'entente
 
+Pour une demande de remboursement ou une prévision reçue, [examinez la soumission liée](./submissions.md) avant de lancer le flux financier.
+
 Utilisez les prévisions pour indiquer quand les dépenses de l'entente devraient avoir lieu. Ouvrez une entente et sélectionnez **Prévisions**. Chaque version numérotée est une prévision distincte avec ses montants mensuels, ses utilisateurs affectés, son achèvement et son historique d'approbation.
 
 ## Avant de commencer
@@ -15,11 +17,11 @@ Le serveur vérifie de nouveau votre accès courant et les verrous de l'entente 
 
 ## Créer et parcourir les prévisions
 
-Choisissez **Ajouter une prévision**, sélectionnez l'exercice et enregistrez. La nouvelle prévision est un brouillon inactif. Le système attribue le prochain numéro de version pour cette entente et cet exercice, à partir de 0. Les versions supprimées réservent encore leur numéro.
+Choisissez **Ajouter une prévision**, sélectionnez l’exercice et un promoteur actif lié à l’entente, puis enregistrez. La nouvelle prévision est un brouillon inactif. Le système attribue le prochain numéro de version pour cette entente et cet exercice, à partir de 0. Les versions supprimées réservent encore leur numéro.
 
 Développez un groupe d'exercice pour voir chaque version, son statut, son indicateur actif, le nombre de lignes et son total dans la devise de l'entente. Le total et le statut du groupe proviennent de la version active, ou de la dernière version si aucune n'est active. Le total du groupe représente une seule version. Il n'additionne pas les différentes estimations. La recherche porte sur l'exercice, la version, le statut, le nombre de lignes ou le total. Le filtrage et la pagination suivent le chargement du résumé.
 
-Sélectionnez **Ajouter une version** dans un groupe d'exercice pour créer et ouvrir un brouillon distinct. Normalement, il copie les montants mensuels, les coûts totaux et les allocations d'autres fonds de la prévision active. Sans prévision active, il est vide. Si la prévision active dépasse le budget annuel courant du programme, il est aussi vide afin de préparer un remplacement qui respecte le budget. Les versions précédentes gardent leur historique et leurs affectations.
+Sélectionnez **Ajouter une version** dans un groupe d'exercice pour créer et ouvrir un brouillon distinct. Vérifiez le promoteur déclarant prérempli avant d’enregistrer. Normalement, il copie les montants mensuels, les coûts totaux et les allocations d'autres fonds de la prévision active. Sans prévision active, il est vide. Si la prévision active dépasse le budget annuel courant du programme, il est aussi vide afin de préparer un remplacement qui respecte le budget. Les versions précédentes gardent leur historique et leurs affectations.
 
 Par exemple, la version active 0 prévoit 2 000 en avril et 3 000 en mai. Ajoutez la version 1, puis changez les montants copiés à 1 000 et 4 000. Les deux totalisent 5 000. La version 0 reste active pendant que la version 1 est en brouillon ou en attente d'approbation.
 

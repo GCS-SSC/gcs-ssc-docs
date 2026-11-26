@@ -1,5 +1,7 @@
 # Recommendation schemas and setups
 
+See [schema authoring](./schema-authoring.md) to import an exported GCS JSON file or generate a draft from a source file.
+
 A recommendation records whether an officer recommends proceeding with a file. An Agency administrator creates a **schema**, the bilingual form officers fill in. A **Recommendation Set** puts these forms in order and controls approvals and what happens after a Not Recommended result.
 
 For example, a set could ask a program officer for a funding recommendation, then a finance officer for a financial recommendation. Each form has one question that decides whether its result is Recommended or Not Recommended. The administrator decides whether a Not Recommended result stops the set and whether approvals are needed. This is an example to adapt to your program's process.

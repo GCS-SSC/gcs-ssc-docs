@@ -688,3 +688,9 @@ Utilisez `installExtensionTestUiRuntime` depuis `@gcs-ssc/extensions/testing` po
 ## Contributions des extensions système
 
 Déclarez `configurationScope: 'system'` avec la capacité hôte `system-extensions`. Le champ facultatif `admin.systemWorkspace.path` exige `extension-ui`. Les routes globales avec contrôle de rôle utilisent `global: true` et `subject: 'system'` dans `rbac`. Une contribution `signedInSidebarModal` fournit un libellé bilingue, une icône et un chemin Vue et exige `signed-in-sidebar-modal` et `extension-ui`. Transmettez son emplacement de déclenchement par défaut à `ExtensionModal`. L’hôte vérifie l’activation avant d’exposer les contributions.
+
+## Visionneuse de flux et création à partir de fichiers
+
+L’emplacement `workflow.flow` et la surface d’interface `workflow-flow` permettent à une visionneuse activée par l’organisme d’afficher le graphe du flux avec les détails autorisés des tâches. Le diagramme standard de l’hôte reste disponible en cas d’échec. L’extension BPMN fournit son propre moteur de rendu.
+
+La création de schémas à partir de fichiers vérifie l’activation par l’organisme et le droit de créer le type de schéma choisi. L’hôte utilise `GCS_EXTENSION_SECRETS_KEY` pour récupérer les identifiants chiffrés de l’organisme et valide la proposition du fournisseur avant de la transmettre à l’import portable. La requête de génération contient une seule partie multipart `file` de 10 Mio au maximum. L’appel au fournisseur crée une proposition. La transaction d’import enregistre le brouillon et le rapport.

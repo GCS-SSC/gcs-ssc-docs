@@ -1,5 +1,7 @@
 # Funding agreements
 
+For an incoming Claim or Forecast, [review the linked submission](./submissions.md) before beginning the financial workflow.
+
 A funding agreement is the main file for administering funding to one or more proponents. It belongs to a transfer-payment stream, which supplies the available settings and choices. Use the agreement to record who receives the funding, what work is planned, the assistance period, and the financial and approval records that support delivery.
 
 For example, an officer administering a community training contribution can create the agreement, link the recipient, describe the workshops in **Activities**, and record its budget. Payments, claims, and monitoring records are then managed from the agreement's tabs. Some tabs open separate records with their own assigned users. See [Agreement child workflows](./child-workflows.md).
@@ -129,7 +131,7 @@ If a note save fails, keep the draft text, reload the Agreement to check its cur
 
 When you save changes in **General**, the application checks the fields you changed and verifies your access again against the current agreement and extension settings. If the agreement changes agency or program while you save, the save may stop because your access has changed. Keep your draft, reload the agreement, and check your access before retrying.
 
-The stream cannot be changed after creation. Choose the correct program and stream before saving a new Agreement. You can retain a saved subtype, holdback basis, or risk rating during other edits, even if it is no longer offered for new selections. A replacement must be eligible for the current stream.
+The stream cannot be changed after creation. Choose the correct program and stream before saving a new Agreement. You can retain a saved subtype, holdback basis, or risk rating during other edits, even if it is no longer offered for new selections. A replacement must be eligible for the current stream. The holdback picker resolves a saved choice by its Stream identifier. A numeric search lists an exact identifier match first.
 
 You cannot shorten or move the assistance period if an active budget fiscal year would no longer overlap it. For example, before moving an end date earlier, check whether the agreement still has a budget for a later fiscal year. Changing the Agreement number repeats the Funding History similarity check. A successful save also runs any configured extension update handling as part of the same save.
 

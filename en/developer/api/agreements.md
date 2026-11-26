@@ -15,7 +15,7 @@ A dash in the names columns means the generator found no matching name. It does 
 
 An authorized request for `GET /api/agreements/42` reads the profile for agreement 42, including its status and program information. Reading the profile does not approve the agreement or create a payment. The IDs are examples. Use existing records you are allowed to read.
 
-## Handlers (197)
+## Handlers (208)
 
 | Method | Route | Authorization names | Validation names | Source |
 | --- | --- | --- | --- | --- |
@@ -84,7 +84,7 @@ An authorized request for `GET /api/agreements/42` reads the profile for agreeme
 | POST | `/api/agreements/[id]/budget-line-items` | resolveAgreementScopeContext | — | `server/api/agreements/[id]/budget-line-items/index.post.ts` |
 | GET | `/api/agreements/[id]/budget-line-items/lookups/organization-cost-categories` | freshAuthContext, resolveAgreementScopeContext | PaginationSchema, PositivePostgresBigintIdSchema, QuerySchema, getValidatedQueryI18n | `server/api/agreements/[id]/budget-line-items/lookups/organization-cost-categories.get.ts` |
 | GET | `/api/agreements/[id]/budget-overview` | freshAuthContext | — | `server/api/agreements/[id]/budget-overview.get.ts` |
-| DELETE | `/api/agreements/[id]/claim-line-items/[lineId]` | — | — | `server/api/agreements/[id]/claim-line-items/[lineId].delete.ts` |
+| DELETE | `/api/agreements/[id]/claim-line-items/[lineId]` | — | SubmissionEditMetadataSchema, readValidatedBodyI18n | `server/api/agreements/[id]/claim-line-items/[lineId].delete.ts` |
 | PATCH | `/api/agreements/[id]/claim-line-items/[lineId]` | — | — | `server/api/agreements/[id]/claim-line-items/[lineId].patch.ts` |
 | POST | `/api/agreements/[id]/claim-line-items` | — | FundingCaseAgreementClaimLineItemCreateSchema, readValidatedBodyI18n | `server/api/agreements/[id]/claim-line-items/index.post.ts` |
 | DELETE | `/api/agreements/[id]/claim-reconcile-line-items/[lineId]` | resolveAgreementScopeContext | — | `server/api/agreements/[id]/claim-reconcile-line-items/[lineId].delete.ts` |
@@ -139,11 +139,12 @@ An authorized request for `GET /api/agreements/42` reads the profile for agreeme
 | POST | `/api/agreements/[id]/documents/generate` | executeFreshAuthorizedAgreementWrite, requireAuthContext | AgreementDocumentGenerateSchema, readValidatedBodyI18n | `server/api/agreements/[id]/documents/generate.post.ts` |
 | GET | `/api/agreements/[id]/documents` | — | PaginationSchema, getValidatedQueryI18n | `server/api/agreements/[id]/documents/index.get.ts` |
 | GET | `/api/agreements/[id]/financial-summary` | freshAuthContext | — | `server/api/agreements/[id]/financial-summary.get.ts` |
-| DELETE | `/api/agreements/[id]/forecast-line-items/[lineId]` | resolveAgreementScopeContext | — | `server/api/agreements/[id]/forecast-line-items/[lineId].delete.ts` |
+| DELETE | `/api/agreements/[id]/forecast-line-items/[lineId]` | resolveAgreementScopeContext | SubmissionEditMetadataSchema, readValidatedBodyI18n | `server/api/agreements/[id]/forecast-line-items/[lineId].delete.ts` |
 | PATCH | `/api/agreements/[id]/forecast-line-items/[lineId]` | AgreementScopeContext, resolveAgreementScopeContext | FundingCaseAgreementForecastLineItemPatchSchema, readValidatedBodyI18n | `server/api/agreements/[id]/forecast-line-items/[lineId].patch.ts` |
 | POST | `/api/agreements/[id]/forecast-line-items` | — | FundingCaseAgreementForecastLineItemCreateSchema, readValidatedBodyI18n | `server/api/agreements/[id]/forecast-line-items/index.post.ts` |
 | GET | `/api/agreements/[id]/forecasts-overview` | — | ForecastOverviewQuerySchema, PositivePostgresBigintIdSchema, getValidatedQueryI18n | `server/api/agreements/[id]/forecasts-overview.get.ts` |
 | DELETE | `/api/agreements/[id]/forecasts/[forecastId]` | — | — | `server/api/agreements/[id]/forecasts/[forecastId].delete.ts` |
+| PATCH | `/api/agreements/[id]/forecasts/[forecastId]` | — | FundingCaseAgreementForecastPatchSchema, readValidatedBodyI18n | `server/api/agreements/[id]/forecasts/[forecastId].patch.ts` |
 | PATCH | `/api/agreements/[id]/forecasts/[forecastId]/breakdown` | resolveAgreementScopeContext | FundingCaseAgreementForecastBreakdownPatchSchema, readValidatedBodyI18n | `server/api/agreements/[id]/forecasts/[forecastId]/breakdown.patch.ts` |
 | POST | `/api/agreements/[id]/forecasts` | executeFreshAuthorizedAgreementWrite | FundingCaseAgreementForecastCreateSchema, readValidatedBodyI18n | `server/api/agreements/[id]/forecasts/index.post.ts` |
 | GET | `/api/agreements/[id]/funding-subtypes` | — | PaginationSchema, PositivePostgresBigintIdSchema, QuerySchema, getValidatedQueryI18n | `server/api/agreements/[id]/funding-subtypes.get.ts` |
@@ -197,6 +198,16 @@ An authorized request for `GET /api/agreements/42` reads the profile for agreeme
 | POST | `/api/agreements/[id]/related-agreements` | executeFreshAuthorizedAgreementWrite, resolveAgreementScopeContext | AgreementRelationshipCreateSchema, readValidatedBodyI18n | `server/api/agreements/[id]/related-agreements/index.post.ts` |
 | GET | `/api/agreements/[id]/related-agreements/lookups/agreements` | freshAuthContext, requireAuthContext | PaginationSchema, PositivePostgresBigintIdSchema, QuerySchema, getValidatedQueryI18n | `server/api/agreements/[id]/related-agreements/lookups/agreements.get.ts` |
 | GET | `/api/agreements/[id]/related-agreements/lookups/relationship-types` | freshAuthContext | PaginationSchema, PositivePostgresBigintIdSchema, QuerySchema, getValidatedQueryI18n | `server/api/agreements/[id]/related-agreements/lookups/relationship-types.get.ts` |
+| GET | `/api/agreements/[id]/requests/[entityType]/[entityId]/[threadId]/entries/[entryId]/attachments/[attachmentId]` | — | — | `server/api/agreements/[id]/requests/[entityType]/[entityId]/[threadId]/entries/[entryId]/attachments/[attachmentId].get.ts` |
+| PATCH | `/api/agreements/[id]/requests/[entityType]/[entityId]/[threadId]/entries/[entryId]` | — | AgreementRequestEntryEditSchema, readValidatedBodyI18n | `server/api/agreements/[id]/requests/[entityType]/[entityId]/[threadId]/entries/[entryId]/index.patch.ts` |
+| POST | `/api/agreements/[id]/requests/[entityType]/[entityId]/[threadId]/entries` | — | AgreementRequestEntryCreateSchema | `server/api/agreements/[id]/requests/[entityType]/[entityId]/[threadId]/entries/index.post.ts` |
+| PATCH | `/api/agreements/[id]/requests/[entityType]/[entityId]/[threadId]` | — | AgreementRequestThreadEditSchema, readValidatedBodyI18n | `server/api/agreements/[id]/requests/[entityType]/[entityId]/[threadId]/index.patch.ts` |
+| GET | `/api/agreements/[id]/requests/[entityType]/[entityId]` | — | — | `server/api/agreements/[id]/requests/[entityType]/[entityId]/index.get.ts` |
+| POST | `/api/agreements/[id]/requests/[entityType]/[entityId]` | — | AgreementRequestCreateSchema | `server/api/agreements/[id]/requests/[entityType]/[entityId]/index.post.ts` |
+| GET | `/api/agreements/[id]/submissions/[submissionId]` | — | — | `server/api/agreements/[id]/submissions/[submissionId]/index.get.ts` |
+| POST | `/api/agreements/[id]/submissions/[submissionId]` | requireAuthContext | AgreementSubmissionCommandSchema, readValidatedBodyI18n | `server/api/agreements/[id]/submissions/[submissionId]/index.post.ts` |
+| GET | `/api/agreements/[id]/submissions` | — | AgreementSubmissionListQuerySchema, getValidatedQueryI18n | `server/api/agreements/[id]/submissions/index.get.ts` |
+| POST | `/api/agreements/[id]/submissions` | requireAuthContext | AgreementSubmissionReceiptSchema, readValidatedBodyI18n | `server/api/agreements/[id]/submissions/index.post.ts` |
 | GET | `/api/agreements` | egcs_fc_authorizedassistanceenddate, egcs_fc_authorizedassistancestartdate, requireAuthContext | AgencyFilterSchema, AgreementsPaginationSchema, AssignedListViewSchema, PaginationSchema, getValidatedQueryI18n | `server/api/agreements/index.get.ts` |
 | POST | `/api/agreements` | authorizeWithFreshAuthContext, egcs_fc_authorizedassistanceenddate, egcs_fc_authorizedassistancestartdate, requireFreshAuthContext, resolveAgreementStreamScopeContext | FundingCaseAgreementCreateSchema, FundingCaseAgreementGeneratedCreateSchema, parseI18n, readValidatedBodyI18n | `server/api/agreements/index.post.ts` |
 | GET | `/api/agreements/lookups/agreement-subtypes` | — | — | `server/api/agreements/lookups/agreement-subtypes.get.ts` |

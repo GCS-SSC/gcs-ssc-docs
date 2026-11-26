@@ -1,5 +1,7 @@
 # Modeles d approbation
 
+Consultez la [création de schémas](./schema-authoring.md) pour importer un fichier JSON GCS exporté ou générer un brouillon à partir d’un fichier source.
+
 Un modèle d'approbation est une liste réutilisable des personnes qui doivent approuver un dossier, de leur ordre d'intervention et des éléments à confirmer. Un administrateur de l'agence configure les noms bilingues, les approbateurs, les titres, les règles d'ajout d'approbations et les certifications. Ces certifications sont les énoncés à cocher que les approbateurs doivent confirmer. Au démarrage du processus sur un dossier, le système copie le modèle dans une feuille d'acheminement. Celle-ci conserve les approbations de ce dossier. Les agents et les approbateurs travaillent sur cette copie.
 
 Par exemple, une réclamation de contribution pourrait nécessiter l'approbation du gestionnaire de programme, puis celle d'un agent des finances. Une certification obligatoire pourrait dire « J'ai comparé la réclamation aux dépenses admissibles de l'entente. » Utilisez des énoncés adaptés à votre processus; cet exemple n'impose aucune route d'approbation.

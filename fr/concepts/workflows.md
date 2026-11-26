@@ -165,3 +165,7 @@ Le flux vérifie les champs du dossier au démarrage et les résultats précéde
 ## Tester un parcours avant de l’exécuter
 
 Ouvrez le **Simulateur de flux de travail** du flux d’agence enregistré. Saisissez les données du dossier et les résultats des étapes, puis sélectionnez **Lancer la simulation**. Indiquez la note d’évaluation ou calculez-la à partir de réponses et de valeurs d’aide d’exemple lorsque l’option est offerte. Essayez les deux côtés d’un seuil, par exemple 65 et 72, et vérifiez les étapes exécutées, ignorées ou en attente. Si un parcours de réussite obligatoire est bloqué, corrigez la configuration enregistrée ou le scénario, puis relancez la simulation. Le simulateur ne crée aucun flux réel, aucune fiche d’acheminement ni tâche d’approbation.
+
+## Afficher le flux en BPMN
+
+Activez **Visionneuse BPMN de flux de travail** pour l’organisme, puis ouvrez **Flux** dans la page de publication du flux de travail. Sélectionnez **BPMN** à côté des commandes d’exportation. Les couloirs affichent les utilisateurs et groupes configurés. Les ensembles d’examen et d’approbation affichent leurs tâches individuelles. Vous pouvez exporter en SVG ou PNG. Si le chargement BPMN échoue, utilisez le diagramme standard et suivez l’invite pour réessayer ou recharger la page.

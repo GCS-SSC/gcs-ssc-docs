@@ -1,4 +1,4 @@
-# Champs personnalisés des ententes et des activités
+# Champs personnalisés des ententes et des dossiers financiers
 
 Les champs personnalisés recueillent les renseignements d’entente que les champs standards ne couvrent pas, comme une référence locale de projet ou un mode de réalisation. Créez les définitions de champs et options réutilisables dans **Champs personnalisés** de l’agence. L’onglet **Champs personnalisés** d’un volet affecte ces champs d’agence aux sections d’entente et contrôle l’ordre, le caractère obligatoire et l’état actif de chaque affectation. Les agents saisissent les valeurs dans l’onglet Général de l’entente. Les champs de sélection peuvent déterminer les étapes d’un flux publié.
 
@@ -6,7 +6,7 @@ Les champs personnalisés recueillent les renseignements d’entente que les cha
 
 Vous devez avoir le rôle Lecteur de l’agence pour consulter les définitions, Contributeur pour les créer ou les modifier et Gestionnaire pour les supprimer lorsque la suppression est permise. Pour ajouter, modifier ou retirer les affectations ou les sections d’un volet, vous devez avoir le rôle Contributeur pour `transfer_payment` dans le programme. Pour modifier les valeurs d’une entente, vous devez avoir le rôle Contributeur et une affectation à cette entente précise. Son état doit aussi permettre la modification.
 
-1. Ouvrez **Agences**, choisissez l’agence et créez les champs bilingues et leurs options dans **Champs personnalisés**. Choisissez texte, nombre ou sélection; préparez les options avant l’usage opérationnel.
+1. Ouvrez **Agences**, choisissez l’agence et créez les champs bilingues et leurs options dans **Champs personnalisés**. Choisissez le type et ajoutez les options avant d’utiliser un champ de sélection.
 2. Ouvrez **Champs personnalisés** du volet d’un programme. Créez les sections bilingues du volet, puis ajoutez les champs d’agence. Réglez la section, l’ordre, le caractère obligatoire et l’état actif propres au volet.
 3. Ouvrez une entente du volet et vérifiez les libellés, l’ordre et les champs obligatoires dans les deux langues.
 4. Pour l’acheminement, configurez les conditions du flux d’agence après la création des options; liez le flux publié au volet et vérifiez chaque parcours.
@@ -19,7 +19,7 @@ Les volets partagent les identifiants des champs et des options de l’agence. C
 | --- | --- |
 | Section | Emplacement appartenant au volet; déplacer un champ d’agence affecté vers une autre section du même volet conserve son identifiant et ses valeurs. |
 | Noms anglais et français | Deux libellés non vides obligatoires. Les valeurs saisies ne sont pas traduites automatiquement. |
-| Type | Texte, nombre ou sélection. Le type est immuable après la création. |
+| Type | Texte, nombre, sélection, courriel, date, montant, tableau ou groupe répétitif. Le type est immuable après la création. |
 | Présentation du texte | Une ligne ou multiligne. Une ligne interdit les sauts de ligne; multiligne conserve la mise en forme. |
 | Sélections multiples | Réservées aux champs de sélection. Une sélection unique peut devenir multiple; l’inverse est ensuite interdit. |
 | Obligatoire | Réglé sur l’affectation au volet. Les champs actifs obligatoires doivent être remplis lors de la création ou de l’enregistrement de modifications des champs personnalisés. Zéro est une valeur numérique valide. |
@@ -92,3 +92,17 @@ Avant de retirer un champ d’acheminement, examinez les définitions et publica
 | Champ ou option utilisés | Examinez les valeurs d’entente et les références de flux courants, publiés et historiques. La suppression et la désactivation ont des règles différentes. |
 | Démarrage ou nouvelle tentative refusés | Vérifiez les réponses utilisées dans les conditions et la présence des approbations obligatoires, de l’évaluation du risque et d’une fin valide. |
 | Échec après changement de permissions ou d’état | Rechargez l’entente ou le volet et vérifiez vos permissions actuelles et l’état du dossier. L’application les vérifie à nouveau lors de l’enregistrement. |
+
+## Affectations aux demandes de remboursement et aux prévisions
+
+Dans l’onglet **Champs personnalisés** du volet, configurez séparément les demandes de remboursement et les prévisions. Créez des sections propres à chaque type de dossier et affectez les champs de l’organisme nécessaires. Choisissez **Avant le formulaire principal** pour placer une section avant le formulaire financier standard. Définissez l’ordre, l’obligation et l’activation de chaque affectation.
+
+Une nouvelle demande de remboursement ou prévision conserve une copie des définitions actives, y compris les libellés des sections et des options. Les modifications aux réglages du volet s’appliquent aux futurs dossiers. Un brouillon peut contenir des champs obligatoires sans réponse. Fournissez des réponses valides avant d’accepter la soumission liée ou de finaliser le dossier. Si un champ de sélection obligatoire n’a aucune option active, corrigez sa définition dans l’organisme ou son affectation au volet avant de créer un autre dossier.
+
+## Champs structurés
+
+Les tableaux et groupes répétitifs peuvent être affectés aux demandes de remboursement et aux prévisions. Les activités d’une modification acceptent les champs de texte, de nombres et de sélection.
+
+Dans l’onglet **Champs personnalisés** de l’organisme, définissez un tableau avec des colonnes de texte, de nombres ou de dates, ou un groupe répétitif avec des champs de texte, de nombres, de dates, de courriels, de montants ou de sélection. Donnez deux libellés à chaque colonne ou sous-champ. Configurez jusqu’à 30 champs et fixez une limite de 1 à 100 lignes. Indiquez les champs obligatoires dans chaque ligne remplie. Les tableaux peuvent afficher les totaux par ligne, par colonne, les deux ou aucun. Les montants utilisent la devise de l’entente.
+
+Par exemple, configurez un groupe répétitif Contact avec un nom et un courriel obligatoires et un rôle facultatif. Ajoutez une ligne par contact. Fournissez les deux valeurs obligatoires pour chaque ligne conservée. Enregistrez le dossier pour conserver les modifications. Dans une soumission liée, comparez les lignes enregistrées et les réponses précédentes dans l’**Historique**.

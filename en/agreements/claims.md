@@ -1,5 +1,7 @@
 # Agreement claims and reconciliation
 
+For an incoming Claim or Forecast, [review the linked submission](./submissions.md) before beginning the financial workflow.
+
 Use a claim to record the costs a proponent submits for a period of an agreement. Reconcile the claim to record the amounts you accept, the amounts you sample for review, and your explanations. Each reconciliation has its own assigned reviewers. You can mark it as the final review of the claim.
 
 ## Before you begin
@@ -30,7 +32,7 @@ Edit and delete actions identify the individual claim row. Expand the fiscal-yea
 
 | Claim field | Rule |
 | --- | --- |
-| Proponent | Required active proponent linked to this agreement. The create form selects the sole eligible option automatically. The server rechecks that relationship on creation or replacement. |
+| Proponent | Required active proponent linked to this agreement. The create form selects the sole eligible option automatically. The server rechecks that relationship on creation. The saved proponent remains attached to the claim. |
 | Fiscal year | Select a year from the current agreement budget. |
 | Received date | Enter the date you received the claim. |
 | Period start and end | Select the first and last months of the claim period, within April through March. The end cannot precede the start. |

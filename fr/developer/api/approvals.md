@@ -25,7 +25,7 @@ Une requête autorisée `GET /api/agency/12/approval-templates/8` lit le modèle
 | POST | `/api/agency/[agencyId]/approval-templates/[templateId]/publish` | requireAuthContext | — | `server/api/agency/[agencyId]/approval-templates/[templateId]/publish.post.ts` |
 | POST | `/api/agency/[agencyId]/approval-templates/[templateId]/retire` | requireAuthContext | — | `server/api/agency/[agencyId]/approval-templates/[templateId]/retire.post.ts` |
 | GET | `/api/agency/[agencyId]/approval-templates` | requireAuthContext | ApprovalTemplateListQuerySchema, getValidatedQueryI18n | `server/api/agency/[agencyId]/approval-templates/index.get.ts` |
-| POST | `/api/agency/[agencyId]/approval-templates` | requireAuthContext | ApprovalTemplateCreateSchema, readValidatedBodyI18n | `server/api/agency/[agencyId]/approval-templates/index.post.ts` |
+| POST | `/api/agency/[agencyId]/approval-templates` | requireAuthContext | ApprovalTemplateCreateSchema, PortableApprovalImportSchema, parseI18n | `server/api/agency/[agencyId]/approval-templates/index.post.ts` |
 | GET | `/api/approvals/[approvalId]/attachments/[attachmentId]/download` | requireAuthContext | — | `server/api/approvals/[approvalId]/attachments/[attachmentId]/download.get.ts` |
 | DELETE | `/api/approvals/[approvalId]/attachments/[attachmentId]` | requireAuthContext | — | `server/api/approvals/[approvalId]/attachments/[attachmentId]/index.delete.ts` |
 | GET | `/api/approvals/[approvalId]/attachments` | requireAuthContext | — | `server/api/approvals/[approvalId]/attachments/index.get.ts` |

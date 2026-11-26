@@ -30,7 +30,7 @@ The summary at the top can be collapsed. The left sidebar contains save controls
 
 ## Import a JSON definition
 
-In the schema editor, choose **Import** and paste a JSON assessment definition. The editor checks its syntax and required structure before replacing your local draft. Review the imported sections, scoring, and bilingual text, then use **Save** and **Publish** as separate actions. If the JSON or its fields are invalid, correct them in the import dialog. Importing alone does not save the schema or change existing reviews.
+See [schema authoring](./schema-authoring.md) to import an exported GCS JSON file or generate a draft from a source file.
 
 ## Publication states
 

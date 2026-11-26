@@ -1296,12 +1296,10 @@
     "en": "en/developer/data-model.md",
     "fr": "fr/developer/data-model.md",
     "evidence": [
-      "server/database/migrations/0040_agency.ts",
-      "server/database/production-core-migrations.ts",
-      "shared/types/database.d.ts"
+      "server/database/migrations/0040_agency.ts"
     ],
     "status": "DOCUMENTED_VERIFIED",
-    "notes": "Baseline migration reviewed at dcbe779afa3c89adb9f0f798dd1b274e92a50939 against a50e1429bf634145a6a933f0faa3d20907a7ca6b. Paired data-model guide documents clean-database baseline rebuilds, canonical persisted identifiers, shared ownership/publication/runtime integrity and the current pool/Credit-Memo/Offset-Memo financial schema. Source declarations and exact typed database contract inspected; unchanged declarations retain prior review. No application tests executed. Reviewed Activity custom-field targets, evidence or numeric validation as applicable at ee54af9e338162e2d0f3d717ab231f307504d354. See documentation-audit/sync-nov18-activity-fields.md. Reviewed Stream risk policy or Agency-scoped Proponent relationships at 878cfb0d326f9a1d2efa8159afaeb08833d9f062. See documentation-audit/sync-nov18-stream-risk.md. Reviewed at 96a5d0a6361b1ac1890f08da284173e98985ae7d. See documentation-audit/sync-nov19-clause-groups.md for the source disposition."
+    "notes": "Reviewed net changes to field layouts, portable authoring metadata, Clause constraints, submission links, and correspondence schema. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "data:0040_agency:agency_account_receivable_type",
@@ -1937,13 +1935,10 @@
     "en": "en/developer/data-model.md",
     "fr": "fr/developer/data-model.md",
     "evidence": [
-      "server/database/migrations/0040_agency.ts",
-      "server/database/migrations/0040_agency.ts#Agency_Custom_Field",
-      "server/database/production-core-migrations.ts",
-      "shared/types/database.d.ts"
+      "server/database/migrations/0040_agency.ts#Agency_Custom_Field"
     ],
     "status": "DOCUMENTED_VERIFIED",
-    "notes": "Table Agency_Custom_Field declaration compared at dcbe779afa3c89adb9f0f798dd1b274e92a50939 with previous baseline. Changed column/constraint evidence: egcs_ay_kind, egcs_ay_kind_check, egcs_ay_presentation, egcs_ay_presentation_check. Paired data-model guide covers current persisted identifiers, clean-baseline rebuilds and this owner/financial/publication integrity family. Named constraints have individual source-backed ledger entries. No application tests executed. Reviewed Activity custom-field targets, evidence or numeric validation as applicable at ee54af9e338162e2d0f3d717ab231f307504d354. See documentation-audit/sync-nov18-activity-fields.md."
+    "notes": "Reviewed changed retained fields, targeted assignments, receipt identity and related table constraints. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "data:0040_agency:agency_custom_field_option",
@@ -2619,6 +2614,21 @@
     "notes": "Reviewed Stream risk policy or Agency-scoped Proponent relationships at 878cfb0d326f9a1d2efa8159afaeb08833d9f062. See documentation-audit/sync-nov18-stream-risk.md."
   },
   {
+    "id": "data:0040_agency:agency_review_clause_rule",
+    "source": "server/database/migrations/0040_agency.ts#Agency_Review_Clause_Rule",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0040_agency.ts#Agency_Review_Clause_Rule"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Agency and Agreement Clause rule ownership and publication constraints. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
     "id": "data:0040_agency:agency_calculation_source",
     "source": "server/database/migrations/0040_agency.ts#agency_calculation_source",
     "audience": [
@@ -2996,24 +3006,6 @@
     "notes": "Reviewed check constraint ay_chk_custom_field_option_displayorder at dcbe779afa3c89adb9f0f798dd1b274e92a50939. Exact persisted contract: CONSTRAINT \"ay_chk_custom_field_option_displayorder\" CHECK ((egcs_ay_displayorder >= 0)), Paired data-model guide covers the owning schema, current persisted names, exact financial boundaries, and ownership/integrity family. Baseline SQL declaration was inspected; no application tests were executed."
   },
   {
-    "id": "data:0040_agency:ay_chk_custom_field_presentation",
-    "source": "server/database/migrations/0040_agency.ts#ay_chk_custom_field_presentation",
-    "audience": [
-      "developer",
-      "operator"
-    ],
-    "en": "en/developer/data-model.md",
-    "fr": "fr/developer/data-model.md",
-    "evidence": [
-      "server/database/migrations/0040_agency.ts",
-      "server/database/migrations/0040_agency.ts#ay_chk_custom_field_presentation",
-      "server/database/production-core-migrations.ts",
-      "shared/types/database.d.ts"
-    ],
-    "status": "DOCUMENTED_VERIFIED",
-    "notes": "Reviewed check constraint ay_chk_custom_field_presentation at dcbe779afa3c89adb9f0f798dd1b274e92a50939. Exact persisted contract: CONSTRAINT \"ay_chk_custom_field_presentation\" CHECK ((egcs_ay_presentation = ANY (ARRAY['single_line'::text, 'multiline'::text]))), Paired data-model guide covers the owning schema, current persisted names, exact financial boundaries, and ownership/integrity family. Baseline SQL declaration was inspected; no application tests were executed."
-  },
-  {
     "id": "data:0040_agency:ay_chk_custom_field_presentation_kind",
     "source": "server/database/migrations/0040_agency.ts#ay_chk_custom_field_presentation_kind",
     "audience": [
@@ -3033,6 +3025,21 @@
     ],
     "status": "DOCUMENTED_VERIFIED",
     "notes": "Source/documentation review at 4ccf2f7880349aa3eb94a46c74f591c42a4bb73b; group database in review-groups.json. Fresh subject table/enum/function/FK/trigger baselines and post-table integrity install, raw SQL helper mechanisms, exact money/typed owners, publication/evidence locks, group-roster exceptions, storage/L1/Audit ownership. Declaration reviewed: ay_chk_custom_field_presentation_kind; documented as part of its owner/integrity family. Direct source and current review-group regression evidence inspected; other unchanged supporting evidence retains its prior verified review. No application tests executed; prior-run execution claims are not carried forward."
+  },
+  {
+    "id": "data:0040_agency:ay_chk_custom_field_structure",
+    "source": "server/database/migrations/0040_agency.ts#ay_chk_custom_field_structure",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0040_agency.ts#ay_chk_custom_field_structure"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Named ownership and integrity constraint in its owning subject migration. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "data:0040_agency:ay_chk_documenttemplate_entitytype",
@@ -3312,6 +3319,21 @@
     "notes": "Reviewed Stream risk policy or Agency-scoped Proponent relationships at 878cfb0d326f9a1d2efa8159afaeb08833d9f062. See documentation-audit/sync-nov18-stream-risk.md."
   },
   {
+    "id": "data:0040_agency:ay_chk_review_clause_rule_result",
+    "source": "server/database/migrations/0040_agency.ts#ay_chk_review_clause_rule_result",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0040_agency.ts#ay_chk_review_clause_rule_result"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Agency and Agreement Clause rule ownership and publication constraints. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
     "id": "data:0040_agency:ay_fk_agreement_relationship_type_agency",
     "source": "server/database/migrations/0040_agency.ts#ay_fk_agreement_relationship_type_agency",
     "audience": [
@@ -3442,6 +3464,21 @@
     ],
     "status": "DOCUMENTED_VERIFIED",
     "notes": "Reviewed Stream risk policy or Agency-scoped Proponent relationships at 878cfb0d326f9a1d2efa8159afaeb08833d9f062. See documentation-audit/sync-nov18-stream-risk.md."
+  },
+  {
+    "id": "data:0040_agency:ay_fk_review_clause_rule_schema",
+    "source": "server/database/migrations/0040_agency.ts#ay_fk_review_clause_rule_schema",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0040_agency.ts#ay_fk_review_clause_rule_schema"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Agency and Agreement Clause rule ownership and publication constraints. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "data:0040_agency:ay_pk_agreement_relationship_type",
@@ -4023,27 +4060,10 @@
     "en": "en/developer/data-model.md",
     "fr": "fr/developer/data-model.md",
     "evidence": [
-      "server/database/migrations/0050_common.ts",
-      "server/database/production-core-migrations.ts",
-      "shared/types/database.d.ts"
+      "server/database/migrations/0050_common.ts"
     ],
     "status": "DOCUMENTED_VERIFIED",
-    "notes": "Baseline migration reviewed at dcbe779afa3c89adb9f0f798dd1b274e92a50939 against a50e1429bf634145a6a933f0faa3d20907a7ca6b. Paired data-model guide documents clean-database baseline rebuilds, canonical persisted identifiers, shared ownership/publication/runtime integrity and the current pool/Credit-Memo/Offset-Memo financial schema. Source declarations and exact typed database contract inspected; unchanged declarations retain prior review. No application tests executed. Reviewed Stream risk policy or Agency-scoped Proponent relationships at 878cfb0d326f9a1d2efa8159afaeb08833d9f062. See documentation-audit/sync-nov18-stream-risk.md. Reviewed at 96a5d0a6361b1ac1890f08da284173e98985ae7d. See documentation-audit/sync-nov19-clause-groups.md for the source disposition. Reviewed at aa0d4642d055166485687733e701e5020571ec49. See documentation-audit/sync-nov20-business-rules.md."
-  },
-  {
-    "id": "data:0050_common:agency_review_clause_rule",
-    "source": "server/database/migrations/0050_common.ts#Agency_Review_Clause_Rule",
-    "audience": [
-      "developer",
-      "operator"
-    ],
-    "en": "en/admin/agencies.md",
-    "fr": "fr/admin/agencies.md",
-    "evidence": [
-      "server/database/migrations/0050_common.ts#Agency_Review_Clause_Rule"
-    ],
-    "status": "DOCUMENTED_VERIFIED",
-    "notes": "Reviewed baseline schema at 7a5aaa27d820460f0e340c8d36db8e03552b12c4. See documentation-audit/sync-nov19-review-and-extensions.md."
+    "notes": "Reviewed net changes to field layouts, portable authoring metadata, Clause constraints, submission links, and correspondence schema. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "data:0050_common:common_additional_reviewers",
@@ -6093,13 +6113,10 @@
     "en": "en/developer/data-model.md",
     "fr": "fr/developer/data-model.md",
     "evidence": [
-      "server/database/migrations/0050_common.ts",
-      "server/database/migrations/0050_common.ts#Common_Publication",
-      "server/database/production-core-migrations.ts",
-      "shared/types/database.d.ts"
+      "server/database/migrations/0050_common.ts#Common_Publication"
     ],
     "status": "DOCUMENTED_VERIFIED",
-    "notes": "Table Common_Publication declaration compared at dcbe779afa3c89adb9f0f798dd1b274e92a50939 with previous baseline. Changed column/constraint evidence: egcs_cn_kind. Paired data-model guide covers current persisted identifiers, clean-baseline rebuilds and this owner/financial/publication integrity family. Named constraints have individual source-backed ledger entries. No application tests executed."
+    "notes": "Reviewed changed retained fields, targeted assignments, receipt identity and related table constraints. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "data:0050_common:common_publication_transition",
@@ -17108,12 +17125,10 @@
     "en": "en/developer/data-model.md",
     "fr": "fr/developer/data-model.md",
     "evidence": [
-      "server/database/migrations/0060_transfer_payment.ts",
-      "server/database/production-core-migrations.ts",
-      "shared/types/database.d.ts"
+      "server/database/migrations/0060_transfer_payment.ts"
     ],
     "status": "DOCUMENTED_VERIFIED",
-    "notes": "Source-to-documentation review at 51ba383408ba6cd5eab40d55c9504af50916e2b6. migration:0060_transfer_payment: Per-version financial ceilings, linked budget Proponents, individual funding editors and Amendment scope notice traced through final UI, transactions, schemas, baseline guards and inspected regressions. Evidence: documentation-audit/sync-oct23-financial.json. Application regression files inspected only where listed in that receipt; no application tests executed. Unchanged contracts retain their previous review. Reviewed Activity custom-field targets, evidence or numeric validation as applicable at ee54af9e338162e2d0f3d717ab231f307504d354. See documentation-audit/sync-nov18-activity-fields.md. Reviewed Stream risk policy or Agency-scoped Proponent relationships at 878cfb0d326f9a1d2efa8159afaeb08833d9f062. See documentation-audit/sync-nov18-stream-risk.md. Reviewed at 96a5d0a6361b1ac1890f08da284173e98985ae7d. See documentation-audit/sync-nov19-clause-groups.md for the source disposition."
+    "notes": "Reviewed net changes to field layouts, portable authoring metadata, Clause constraints, submission links, and correspondence schema. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "data:0060_transfer_payment:transfer_payment_agreement_subtype",
@@ -17713,16 +17728,10 @@
     "en": "en/developer/data-model.md",
     "fr": "fr/developer/data-model.md",
     "evidence": [
-      "server/database/migrations/0060_transfer_payment.ts",
-      "server/database/production-core-migrations.ts",
-      "server/database/migrations/0130_integrity.ts",
-      "server/database/schema/account-receivable-adjustment.ts",
-      "server/database/schema/credit-memo.ts",
-      "server/database/schema/commitment-coding.ts",
       "server/database/migrations/0060_transfer_payment.ts#Transfer_Payment_Stream"
     ],
     "status": "DOCUMENTED_VERIFIED",
-    "notes": "Source/documentation review at 4ccf2f7880349aa3eb94a46c74f591c42a4bb73b; group database in review-groups.json. Fresh subject table/enum/function/FK/trigger baselines and post-table integrity install, raw SQL helper mechanisms, exact money/typed owners, publication/evidence locks, group-roster exceptions, storage/L1/Audit ownership. Declaration reviewed: Transfer_Payment_Stream; documented as part of its owner/integrity family. Direct source and current review-group regression evidence inspected; other unchanged supporting evidence retains its prior verified review. No application tests executed; prior-run execution claims are not carried forward."
+    "notes": "Reviewed changed retained fields, targeted assignments, receipt identity and related table constraints. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "data:0060_transfer_payment:transfer_payment_stream_area_of_expertise",
@@ -18040,13 +18049,10 @@
     "en": "en/developer/data-model.md",
     "fr": "fr/developer/data-model.md",
     "evidence": [
-      "server/database/migrations/0060_transfer_payment.ts",
-      "server/database/migrations/0060_transfer_payment.ts#Transfer_Payment_Stream_Field_Assignment",
-      "server/database/production-core-migrations.ts",
-      "shared/types/database.d.ts"
+      "server/database/migrations/0060_transfer_payment.ts#Transfer_Payment_Stream_Field_Assignment"
     ],
     "status": "DOCUMENTED_VERIFIED",
-    "notes": "Table Transfer_Payment_Stream_Field_Assignment declaration compared at dcbe779afa3c89adb9f0f798dd1b274e92a50939 with previous baseline. Changed column/constraint evidence: egcs_tp_displayorder, egcs_tp_displayorder_check. Paired data-model guide covers current persisted identifiers, clean-baseline rebuilds and this owner/financial/publication integrity family. Named constraints have individual source-backed ledger entries. No application tests executed. Reviewed Activity custom-field targets, evidence or numeric validation as applicable at ee54af9e338162e2d0f3d717ab231f307504d354. See documentation-audit/sync-nov18-activity-fields.md."
+    "notes": "Reviewed changed retained fields, targeted assignments, receipt identity and related table constraints. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "data:0060_transfer_payment:transfer_payment_stream_field_assignment_pkey",
@@ -18079,13 +18085,10 @@
     "en": "en/developer/data-model.md",
     "fr": "fr/developer/data-model.md",
     "evidence": [
-      "server/database/migrations/0060_transfer_payment.ts",
-      "server/database/migrations/0060_transfer_payment.ts#Transfer_Payment_Stream_Field_Section",
-      "server/database/production-core-migrations.ts",
-      "shared/types/database.d.ts"
+      "server/database/migrations/0060_transfer_payment.ts#Transfer_Payment_Stream_Field_Section"
     ],
     "status": "DOCUMENTED_VERIFIED",
-    "notes": "Table Transfer_Payment_Stream_Field_Section declaration compared at dcbe779afa3c89adb9f0f798dd1b274e92a50939 with previous baseline. Changed column/constraint evidence: egcs_tp_displayorder, egcs_tp_displayorder_check, egcs_tp_transferpaymentstr_key, egcs_tp_transferpaymentstream. Paired data-model guide covers current persisted identifiers, clean-baseline rebuilds and this owner/financial/publication integrity family. Named constraints have individual source-backed ledger entries. No application tests executed."
+    "notes": "Reviewed changed retained fields, targeted assignments, receipt identity and related table constraints. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "data:0060_transfer_payment:transfer_payment_stream_field_section_pkey",
@@ -18943,6 +18946,21 @@
     "notes": "Reviewed Activity custom-field targets, evidence or numeric validation as applicable at ee54af9e338162e2d0f3d717ab231f307504d354. See documentation-audit/sync-nov18-activity-fields.md."
   },
   {
+    "id": "data:0060_transfer_payment:tp_chk_stream_field_section_beforeentity",
+    "source": "server/database/migrations/0060_transfer_payment.ts#tp_chk_stream_field_section_beforeentity",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0060_transfer_payment.ts#tp_chk_stream_field_section_beforeentity"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Target-scoped placement, field validation, structured rows, and immutable financial definition snapshots. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
     "id": "data:0060_transfer_payment:tp_chk_stream_field_section_displayorder",
     "source": "server/database/migrations/0060_transfer_payment.ts#tp_chk_stream_field_section_displayorder",
     "audience": [
@@ -18959,6 +18977,36 @@
     ],
     "status": "DOCUMENTED_VERIFIED",
     "notes": "Reviewed check constraint tp_chk_stream_field_section_displayorder at dcbe779afa3c89adb9f0f798dd1b274e92a50939. Exact persisted contract: CONSTRAINT \"tp_chk_stream_field_section_displayorder\" CHECK ((egcs_tp_displayorder >= 0)) Paired data-model guide covers the owning schema, current persisted names, exact financial boundaries, and ownership/integrity family. Baseline SQL declaration was inspected; no application tests were executed."
+  },
+  {
+    "id": "data:0060_transfer_payment:tp_chk_stream_field_section_target",
+    "source": "server/database/migrations/0060_transfer_payment.ts#tp_chk_stream_field_section_target",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0060_transfer_payment.ts#tp_chk_stream_field_section_target"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Target-scoped placement, field validation, structured rows, and immutable financial definition snapshots. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:0060_transfer_payment:tp_chk_stream_submission_policy",
+    "source": "server/database/migrations/0060_transfer_payment.ts#tp_chk_stream_submission_policy",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0060_transfer_payment.ts#tp_chk_stream_submission_policy"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "data:0060_transfer_payment:tp_chk_streamriskratingriskscore",
@@ -19592,6 +19640,21 @@
     ],
     "status": "DOCUMENTED_VERIFIED",
     "notes": "Reviewed foreign key tp_fk_stream_workflow_stream at dcbe779afa3c89adb9f0f798dd1b274e92a50939. Exact persisted contract: ALTER TABLE \"Transfer_Payment_Stream_Workflow\" ADD CONSTRAINT \"tp_fk_stream_workflow_stream\" FOREIGN KEY (egcs_tp_transferpaymentstream) REFERENCES \"Transfer_Payment_Stream\"(id) ON DELETE RESTRICT; Paired data-model guide covers the owning schema, current persisted names, exact financial boundaries, and ownership/integrity family. Baseline SQL declaration was inspected; no application tests were executed."
+  },
+  {
+    "id": "data:0060_transfer_payment:tp_fk_streamclause_stream",
+    "source": "server/database/migrations/0060_transfer_payment.ts#tp_fk_streamclause_stream",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0060_transfer_payment.ts#tp_fk_streamclause_stream"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Agency and Agreement Clause rule ownership and publication constraints. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "data:0060_transfer_payment:tp_ref_field_assignment_section_stream",
@@ -22226,13 +22289,10 @@
     "en": "en/developer/data-model.md",
     "fr": "fr/developer/data-model.md",
     "evidence": [
-      "server/database/migrations/0090_funding_case_agreement.ts",
-      "server/database/production-core-migrations.ts",
-      "shared/types/database.d.ts",
-      "shared/types/schemas/funding-case-agreement.ts"
+      "server/database/migrations/0090_funding_case_agreement.ts"
     ],
     "status": "DOCUMENTED_VERIFIED",
-    "notes": "Source-to-documentation review at 51ba383408ba6cd5eab40d55c9504af50916e2b6. migration:0090_funding_case_agreement: Per-version financial ceilings, linked budget Proponents, individual funding editors and Amendment scope notice traced through final UI, transactions, schemas, baseline guards and inspected regressions. Evidence: documentation-audit/sync-oct23-financial.json. Application regression files inspected only where listed in that receipt; no application tests executed. Unchanged contracts retain their previous review. Incremental review at f527ab30d089877809379dc8854df80c3ba13467. Reviewed the nullable baseline Financial System Number and documented the upgrade check for existing databases. See documentation-audit/sync-nov18-financial-system-number.md. Incremental bilingual entry and display review at 70499a295a283d7810d0cd2c0ed6af26d59139d1. See documentation-audit/sync-nov18-bilingual-entry.md. Reviewed Activity custom-field targets, evidence or numeric validation as applicable at ee54af9e338162e2d0f3d717ab231f307504d354. See documentation-audit/sync-nov18-activity-fields.md. Reviewed Stream risk policy or Agency-scoped Proponent relationships at 878cfb0d326f9a1d2efa8159afaeb08833d9f062. See documentation-audit/sync-nov18-stream-risk.md. Reviewed at 96a5d0a6361b1ac1890f08da284173e98985ae7d. See documentation-audit/sync-nov19-clause-groups.md for the source disposition."
+    "notes": "Reviewed net changes to field layouts, portable authoring metadata, Clause constraints, submission links, and correspondence schema. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "data:0090_funding_case_agreement:funding_case_account_receivable_credit_memo",
@@ -23492,16 +23552,10 @@
     "en": "en/developer/data-model.md",
     "fr": "fr/developer/data-model.md",
     "evidence": [
-      "server/database/migrations/0090_funding_case_agreement.ts",
-      "server/database/schema/account-receivable-adjustment.ts",
-      "server/database/schema/credit-memo.ts",
-      "server/database/schema/commitment-coding.ts",
-      "server/database/production-core-migrations.ts",
-      "server/database/migrations/0130_integrity.ts",
       "server/database/migrations/0090_funding_case_agreement.ts#Funding_Case_Agreement_Claim"
     ],
     "status": "DOCUMENTED_VERIFIED",
-    "notes": "Source/documentation review at 4ccf2f7880349aa3eb94a46c74f591c42a4bb73b; group database in review-groups.json. Fresh subject table/enum/function/FK/trigger baselines and post-table integrity install, raw SQL helper mechanisms, exact money/typed owners, publication/evidence locks, group-roster exceptions, storage/L1/Audit ownership. Declaration reviewed: Funding_Case_Agreement_Claim; documented as part of its owner/integrity family. Direct source and current review-group regression evidence inspected; other unchanged supporting evidence retains its prior verified review. No application tests executed; prior-run execution claims are not carried forward."
+    "notes": "Reviewed changed retained fields, targeted assignments, receipt identity and related table constraints. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "data:0090_funding_case_agreement:funding_case_agreement_claim_line_item",
@@ -23513,16 +23567,10 @@
     "en": "en/developer/data-model.md",
     "fr": "fr/developer/data-model.md",
     "evidence": [
-      "server/database/migrations/0090_funding_case_agreement.ts",
-      "server/database/schema/account-receivable-adjustment.ts",
-      "server/database/schema/credit-memo.ts",
-      "server/database/schema/commitment-coding.ts",
-      "server/database/production-core-migrations.ts",
-      "server/database/migrations/0130_integrity.ts",
       "server/database/migrations/0090_funding_case_agreement.ts#Funding_Case_Agreement_Claim_Line_Item"
     ],
     "status": "DOCUMENTED_VERIFIED",
-    "notes": "Source/documentation review at 4ccf2f7880349aa3eb94a46c74f591c42a4bb73b; group database in review-groups.json. Fresh subject table/enum/function/FK/trigger baselines and post-table integrity install, raw SQL helper mechanisms, exact money/typed owners, publication/evidence locks, group-roster exceptions, storage/L1/Audit ownership. Declaration reviewed: Funding_Case_Agreement_Claim_Line_Item; documented as part of its owner/integrity family. Direct source and current review-group regression evidence inspected; other unchanged supporting evidence retains its prior verified review. No application tests executed; prior-run execution claims are not carried forward."
+    "notes": "Reviewed changed retained fields, targeted assignments, receipt identity and related table constraints. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "data:0090_funding_case_agreement:funding_case_agreement_claim_line_item_funding",
@@ -24527,16 +24575,10 @@
     "en": "en/developer/data-model.md",
     "fr": "fr/developer/data-model.md",
     "evidence": [
-      "server/database/migrations/0090_funding_case_agreement.ts",
-      "server/database/schema/account-receivable-adjustment.ts",
-      "server/database/schema/credit-memo.ts",
-      "server/database/schema/commitment-coding.ts",
-      "server/database/production-core-migrations.ts",
-      "server/database/migrations/0130_integrity.ts",
       "server/database/migrations/0090_funding_case_agreement.ts#Funding_Case_Agreement_Forecast"
     ],
     "status": "DOCUMENTED_VERIFIED",
-    "notes": "Source/documentation review at a50e1429bf634145a6a933f0faa3d20907a7ca6b; forecast-record-versions and payment-holds-and-commitment-lines groups in review-groups.json. Header owns immutable Agreement/year/version, nonnegative unique server numbering and independent lifecycle; deleted history retained. Changed declaration inspected against paired guides and net SQL diff. Application tests inspected only, not executed."
+    "notes": "Reviewed changed retained fields, targeted assignments, receipt identity and related table constraints. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "data:0090_funding_case_agreement:funding_case_agreement_forecast_line_item",
@@ -25908,6 +25950,36 @@
     "notes": "Source/documentation review at 4ccf2f7880349aa3eb94a46c74f591c42a4bb73b; group database in review-groups.json. Fresh subject table/enum/function/FK/trigger baselines and post-table integrity install, raw SQL helper mechanisms, exact money/typed owners, publication/evidence locks, group-roster exceptions, storage/L1/Audit ownership. Declaration reviewed: Funding_Case_Agreement_Revision_pkey; documented as part of its owner/integrity family. Direct source and current review-group regression evidence inspected; other unchanged supporting evidence retains its prior verified review. No application tests executed; prior-run execution claims are not carried forward."
   },
   {
+    "id": "data:0090_funding_case_agreement:funding_case_agreement_submission",
+    "source": "server/database/migrations/0090_funding_case_agreement.ts#Funding_Case_Agreement_Submission",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0090_funding_case_agreement.ts#Funding_Case_Agreement_Submission"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:0090_funding_case_agreement:funding_case_agreement_submission_event",
+    "source": "server/database/migrations/0090_funding_case_agreement.ts#Funding_Case_Agreement_Submission_Event",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0090_funding_case_agreement.ts#Funding_Case_Agreement_Submission_Event"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
     "id": "data:0090_funding_case_agreement:ar_has_lifecycle_evidence",
     "source": "server/database/migrations/0090_funding_case_agreement.ts#ar_has_lifecycle_evidence",
     "audience": [
@@ -26139,6 +26211,36 @@
     ],
     "status": "DOCUMENTED_VERIFIED",
     "notes": "Reviewed check constraint fc_chk_agreement_claim_lineitem_funding_amount at dcbe779afa3c89adb9f0f798dd1b274e92a50939. Exact persisted contract: CONSTRAINT \"fc_chk_agreement_claim_lineitem_funding_amount\" CHECK ((egcs_fc_amount >= (0)::numeric)) Paired data-model guide covers the owning schema, current persisted names, exact financial boundaries, and ownership/integrity family. Baseline SQL declaration was inspected; no application tests were executed."
+  },
+  {
+    "id": "data:0090_funding_case_agreement:fc_chk_agreement_clause_publicationkind",
+    "source": "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_agreement_clause_publicationkind",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_agreement_clause_publicationkind"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Agency and Agreement Clause rule ownership and publication constraints. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:0090_funding_case_agreement:fc_chk_agreement_clause_review_result",
+    "source": "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_agreement_clause_review_result",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_agreement_clause_review_result"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Agency and Agreement Clause rule ownership and publication constraints. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "data:0090_funding_case_agreement:fc_chk_agreement_commitment_totalamount",
@@ -27075,6 +27177,36 @@
     "notes": "Source/documentation review at 4ccf2f7880349aa3eb94a46c74f591c42a4bb73b; group database in review-groups.json. Fresh subject table/enum/function/FK/trigger baselines and post-table integrity install, raw SQL helper mechanisms, exact money/typed owners, publication/evidence locks, group-roster exceptions, storage/L1/Audit ownership. Declaration reviewed: fc_chk_budgetversionownership; documented as part of its owner/integrity family. Direct source and current review-group regression evidence inspected; other unchanged supporting evidence retains its prior verified review. No application tests executed; prior-run execution claims are not carried forward."
   },
   {
+    "id": "data:0090_funding_case_agreement:fc_chk_claim_customfielddefinitions_array",
+    "source": "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_claim_customfielddefinitions_array",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_claim_customfielddefinitions_array"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Target-scoped placement, field validation, structured rows, and immutable financial definition snapshots. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:0090_funding_case_agreement:fc_chk_claim_customfields_object",
+    "source": "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_claim_customfields_object",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_claim_customfields_object"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Target-scoped placement, field validation, structured rows, and immutable financial definition snapshots. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
     "id": "data:0090_funding_case_agreement:fc_chk_claimperiodend",
     "source": "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_claimperiodend",
     "audience": [
@@ -27298,6 +27430,51 @@
     ],
     "status": "DOCUMENTED_VERIFIED",
     "notes": "Source/documentation review at 4ccf2f7880349aa3eb94a46c74f591c42a4bb73b; group database in review-groups.json. Fresh subject table/enum/function/FK/trigger baselines and post-table integrity install, raw SQL helper mechanisms, exact money/typed owners, publication/evidence locks, group-roster exceptions, storage/L1/Audit ownership. Declaration reviewed: fc_chk_customfields_object; documented as part of its owner/integrity family. Direct source and current review-group regression evidence inspected; other unchanged supporting evidence retains its prior verified review. No application tests executed; prior-run execution claims are not carried forward."
+  },
+  {
+    "id": "data:0090_funding_case_agreement:fc_chk_forecast_customfielddefinitions_array",
+    "source": "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_forecast_customfielddefinitions_array",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_forecast_customfielddefinitions_array"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Target-scoped placement, field validation, structured rows, and immutable financial definition snapshots. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:0090_funding_case_agreement:fc_chk_forecast_customfields_object",
+    "source": "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_forecast_customfields_object",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_forecast_customfields_object"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Target-scoped placement, field validation, structured rows, and immutable financial definition snapshots. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:0090_funding_case_agreement:fc_chk_forecastcreateoperation",
+    "source": "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_forecastcreateoperation",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_forecastcreateoperation"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "data:0090_funding_case_agreement:fc_chk_forecastlineitemmonth",
@@ -28116,6 +28293,306 @@
     "notes": "Source/documentation review at 4ccf2f7880349aa3eb94a46c74f591c42a4bb73b; group database in review-groups.json. Fresh subject table/enum/function/FK/trigger baselines and post-table integrity install, raw SQL helper mechanisms, exact money/typed owners, publication/evidence locks, group-roster exceptions, storage/L1/Audit ownership. Declaration reviewed: fc_chk_revisionnumber; documented as part of its owner/integrity family. Direct source and current review-group regression evidence inspected; other unchanged supporting evidence retains its prior verified review. No application tests executed; prior-run execution claims are not carried forward."
   },
   {
+    "id": "data:0090_funding_case_agreement:fc_chk_submission_event_claimcustomfields_array",
+    "source": "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_submission_event_claimcustomfields_array",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_submission_event_claimcustomfields_array"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Target-scoped placement, field validation, structured rows, and immutable financial definition snapshots. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:0090_funding_case_agreement:fc_chk_submission_event_claimreferences_object",
+    "source": "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_submission_event_claimreferences_object",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_submission_event_claimreferences_object"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:0090_funding_case_agreement:fc_chk_submission_event_editsection",
+    "source": "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_submission_event_editsection",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_submission_event_editsection"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:0090_funding_case_agreement:fc_chk_submission_event_forecastcustomfields_array",
+    "source": "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_submission_event_forecastcustomfields_array",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_submission_event_forecastcustomfields_array"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Target-scoped placement, field validation, structured rows, and immutable financial definition snapshots. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:0090_funding_case_agreement:fc_chk_submission_event_formatversion",
+    "source": "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_submission_event_formatversion",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_submission_event_formatversion"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:0090_funding_case_agreement:fc_chk_submission_event_kind",
+    "source": "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_submission_event_kind",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_submission_event_kind"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:0090_funding_case_agreement:fc_chk_submission_event_payload_object",
+    "source": "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_submission_event_payload_object",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_submission_event_payload_object"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:0090_funding_case_agreement:fc_chk_submission_event_payload_required",
+    "source": "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_submission_event_payload_required",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_submission_event_payload_required"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:0090_funding_case_agreement:fc_chk_submission_event_return_description",
+    "source": "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_submission_event_return_description",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_submission_event_return_description"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:0090_funding_case_agreement:fc_chk_submission_event_sourcerevision",
+    "source": "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_submission_event_sourcerevision",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_submission_event_sourcerevision"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:0090_funding_case_agreement:fc_chk_submission_formatversion",
+    "source": "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_submission_formatversion",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_submission_formatversion"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:0090_funding_case_agreement:fc_chk_submission_mode",
+    "source": "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_submission_mode",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_submission_mode"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:0090_funding_case_agreement:fc_chk_submission_payload_object",
+    "source": "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_submission_payload_object",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_submission_payload_object"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:0090_funding_case_agreement:fc_chk_submission_result_required",
+    "source": "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_submission_result_required",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_submission_result_required"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:0090_funding_case_agreement:fc_chk_submission_revision",
+    "source": "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_submission_revision",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_submission_revision"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:0090_funding_case_agreement:fc_chk_submission_sourceid",
+    "source": "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_submission_sourceid",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_submission_sourceid"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:0090_funding_case_agreement:fc_chk_submission_sourcerevision",
+    "source": "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_submission_sourcerevision",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_submission_sourcerevision"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:0090_funding_case_agreement:fc_chk_submission_sourcesystem",
+    "source": "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_submission_sourcesystem",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_submission_sourcesystem"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:0090_funding_case_agreement:fc_chk_submission_state",
+    "source": "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_submission_state",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_submission_state"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:0090_funding_case_agreement:fc_chk_submission_target",
+    "source": "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_submission_target",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0090_funding_case_agreement.ts#fc_chk_submission_target"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
     "id": "data:0090_funding_case_agreement:fc_fk_agreement_activity_version_",
     "source": "server/database/migrations/0090_funding_case_agreement.ts#fc_fk_agreement_activity_version_",
     "audience": [
@@ -28525,6 +29002,21 @@
     ],
     "status": "DOCUMENTED_VERIFIED",
     "notes": "Reviewed at 96a5d0a6361b1ac1890f08da284173e98985ae7d. See documentation-audit/sync-nov19-clause-groups.md for the source disposition."
+  },
+  {
+    "id": "data:0090_funding_case_agreement:fc_fk_agreement_clause_publicationversion",
+    "source": "server/database/migrations/0090_funding_case_agreement.ts#fc_fk_agreement_clause_publicationversion",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0090_funding_case_agreement.ts#fc_fk_agreement_clause_publicationversion"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Agency and Agreement Clause rule ownership and publication constraints. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "data:0090_funding_case_agreement:fc_fk_agreement_closeout_snapshot_",
@@ -30022,6 +30514,21 @@
     "notes": "Source/documentation review at 4ccf2f7880349aa3eb94a46c74f591c42a4bb73b; group database in review-groups.json. Fresh subject table/enum/function/FK/trigger baselines and post-table integrity install, raw SQL helper mechanisms, exact money/typed owners, publication/evidence locks, group-roster exceptions, storage/L1/Audit ownership. Declaration reviewed: fc_fk_credit_line_receivable; documented as part of its owner/integrity family. Direct source and current review-group regression evidence inspected; other unchanged supporting evidence retains its prior verified review. No application tests executed; prior-run execution claims are not carried forward."
   },
   {
+    "id": "data:0090_funding_case_agreement:fc_fk_forecast_applicant_recipient",
+    "source": "server/database/migrations/0090_funding_case_agreement.ts#fc_fk_forecast_applicant_recipient",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0090_funding_case_agreement.ts#fc_fk_forecast_applicant_recipient"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
     "id": "data:0090_funding_case_agreement:fc_fk_jv_line_root",
     "source": "server/database/migrations/0090_funding_case_agreement.ts#fc_fk_jv_line_root",
     "audience": [
@@ -30455,6 +30962,111 @@
     ],
     "status": "DOCUMENTED_VERIFIED",
     "notes": "Reviewed foreign key fc_fk_receivable_recovery_postingruntime at dcbe779afa3c89adb9f0f798dd1b274e92a50939. Exact persisted contract: ALTER TABLE \"Funding_Case_Account_Receivable_Recovery\" ADD CONSTRAINT \"fc_fk_receivable_recovery_postingruntime\" FOREIGN KEY (egcs_fc_postingruntime) REFERENCES \"Common_Runtime\"(id) ON DELETE RESTRICT; Paired data-model guide covers the owning schema, current persisted names, exact financial boundaries, and ownership/integrity family. Baseline SQL declaration was inspected; no application tests were executed."
+  },
+  {
+    "id": "data:0090_funding_case_agreement:fc_fk_submission_agreement",
+    "source": "server/database/migrations/0090_funding_case_agreement.ts#fc_fk_submission_agreement",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0090_funding_case_agreement.ts#fc_fk_submission_agreement"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:0090_funding_case_agreement:fc_fk_submission_event_actor",
+    "source": "server/database/migrations/0090_funding_case_agreement.ts#fc_fk_submission_event_actor",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0090_funding_case_agreement.ts#fc_fk_submission_event_actor"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:0090_funding_case_agreement:fc_fk_submission_event_submission",
+    "source": "server/database/migrations/0090_funding_case_agreement.ts#fc_fk_submission_event_submission",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0090_funding_case_agreement.ts#fc_fk_submission_event_submission"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:0090_funding_case_agreement:fc_fk_submission_result",
+    "source": "server/database/migrations/0090_funding_case_agreement.ts#fc_fk_submission_result",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0090_funding_case_agreement.ts#fc_fk_submission_result"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:0090_funding_case_agreement:fc_fk_submission_result_claim",
+    "source": "server/database/migrations/0090_funding_case_agreement.ts#fc_fk_submission_result_claim",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0090_funding_case_agreement.ts#fc_fk_submission_result_claim"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:0090_funding_case_agreement:fc_fk_submission_result_forecast",
+    "source": "server/database/migrations/0090_funding_case_agreement.ts#fc_fk_submission_result_forecast",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0090_funding_case_agreement.ts#fc_fk_submission_result_forecast"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:0090_funding_case_agreement:fc_fk_submission_updatedby",
+    "source": "server/database/migrations/0090_funding_case_agreement.ts#fc_fk_submission_updatedby",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0090_funding_case_agreement.ts#fc_fk_submission_updatedby"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "data:0090_funding_case_agreement:fc_pk_agreement_relationship",
@@ -31459,6 +32071,21 @@
     "notes": "Source/documentation review at 4ccf2f7880349aa3eb94a46c74f591c42a4bb73b; group database in review-groups.json. Fresh subject table/enum/function/FK/trigger baselines and post-table integrity install, raw SQL helper mechanisms, exact money/typed owners, publication/evidence locks, group-roster exceptions, storage/L1/Audit ownership. Declaration reviewed: fc_unq_commitmentlineidcommitment; documented as part of its owner/integrity family. Direct source and current review-group regression evidence inspected; other unchanged supporting evidence retains its prior verified review. No application tests executed; prior-run execution claims are not carried forward."
   },
   {
+    "id": "data:0090_funding_case_agreement:fc_unq_forecastcreateoperation",
+    "source": "server/database/migrations/0090_funding_case_agreement.ts#fc_unq_forecastcreateoperation",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0090_funding_case_agreement.ts#fc_unq_forecastcreateoperation"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
     "id": "data:0090_funding_case_agreement:fc_unq_forecastidfundingagreement",
     "source": "server/database/migrations/0090_funding_case_agreement.ts#fc_unq_forecastidfundingagreement",
     "audience": [
@@ -31553,6 +32180,21 @@
     ],
     "status": "DOCUMENTED_VERIFIED",
     "notes": "Reviewed unique constraint fc_uq_agreement_approval_submission_workflowrun at dcbe779afa3c89adb9f0f798dd1b274e92a50939. Exact persisted contract: CONSTRAINT \"fc_uq_agreement_approval_submission_workflowrun\" UNIQUE (egcs_fc_workflowrun), Paired data-model guide covers the owning schema, current persisted names, exact financial boundaries, and ownership/integrity family. Baseline SQL declaration was inspected; no application tests were executed."
+  },
+  {
+    "id": "data:0090_funding_case_agreement:fc_uq_agreement_clause_review_rule",
+    "source": "server/database/migrations/0090_funding_case_agreement.ts#fc_uq_agreement_clause_review_rule",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0090_funding_case_agreement.ts#fc_uq_agreement_clause_review_rule"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Agency and Agreement Clause rule ownership and publication constraints. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "data:0090_funding_case_agreement:fc_uq_agreement_closeout_snapshot_workflowrun",
@@ -32014,6 +32656,21 @@
     "notes": "Source/documentation review at 4ccf2f7880349aa3eb94a46c74f591c42a4bb73b; group database in review-groups.json. Fresh subject table/enum/function/FK/trigger baselines and post-table integrity install, raw SQL helper mechanisms, exact money/typed owners, publication/evidence locks, group-roster exceptions, storage/L1/Audit ownership. Declaration reviewed: fc_uq_payment_agreement; documented as part of its owner/integrity family. Direct source and current review-group regression evidence inspected; other unchanged supporting evidence retains its prior verified review. No application tests executed; prior-run execution claims are not carried forward."
   },
   {
+    "id": "data:0090_funding_case_agreement:fc_uq_submission_source",
+    "source": "server/database/migrations/0090_funding_case_agreement.ts#fc_uq_submission_source",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0090_funding_case_agreement.ts#fc_uq_submission_source"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
     "id": "data:0090_funding_case_agreement:guard_agreement_currency_immutable",
     "source": "server/database/migrations/0090_funding_case_agreement.ts#guard_agreement_currency_immutable",
     "audience": [
@@ -32151,6 +32808,36 @@
     "notes": "Prevents relationship removal or replacement while any active budget line references it. Source-to-documentation review at 51ba383408ba6cd5eab40d55c9504af50916e2b6. guard_budget_proponent_reference: Per-version financial ceilings, linked budget Proponents, individual funding editors and Amendment scope notice traced through final UI, transactions, schemas, baseline guards and inspected regressions. Evidence: documentation-audit/sync-oct23-financial.json. Application regression files inspected only where listed in that receipt; no application tests executed. Unchanged contracts retain their previous review."
   },
   {
+    "id": "data:0090_funding_case_agreement:guard_claim_custom_field_definitions_immutable",
+    "source": "server/database/migrations/0090_funding_case_agreement.ts#guard_claim_custom_field_definitions_immutable",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0090_funding_case_agreement.ts#guard_claim_custom_field_definitions_immutable"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:0090_funding_case_agreement:guard_forecast_custom_field_definitions_immutable",
+    "source": "server/database/migrations/0090_funding_case_agreement.ts#guard_forecast_custom_field_definitions_immutable",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0090_funding_case_agreement.ts#guard_forecast_custom_field_definitions_immutable"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
     "id": "data:0090_funding_case_agreement:guard_future_agreement_proponent_types",
     "source": "server/database/migrations/0090_funding_case_agreement.ts#guard_future_agreement_proponent_types",
     "audience": [
@@ -32258,6 +32945,21 @@
     ],
     "status": "DOCUMENTED_VERIFIED",
     "notes": "Source/documentation review at 4ccf2f7880349aa3eb94a46c74f591c42a4bb73b; group database in review-groups.json. Fresh subject table/enum/function/FK/trigger baselines and post-table integrity install, raw SQL helper mechanisms, exact money/typed owners, publication/evidence locks, group-roster exceptions, storage/L1/Audit ownership. Declaration reviewed: protect_agreement_stream; documented as part of its owner/integrity family. Direct source and current review-group regression evidence inspected; other unchanged supporting evidence retains its prior verified review. No application tests executed; prior-run execution claims are not carried forward."
+  },
+  {
+    "id": "data:0090_funding_case_agreement:protect_agreement_submission_evidence",
+    "source": "server/database/migrations/0090_funding_case_agreement.ts#protect_agreement_submission_evidence",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0090_funding_case_agreement.ts#protect_agreement_submission_evidence"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "data:0090_funding_case_agreement:trg_ar_monitor_followup",
@@ -33536,27 +34238,6 @@
     "notes": "Source function reviewed at dcbe779afa3c89adb9f0f798dd1b274e92a50939. Credit Memo roots use current pool validation without a legacy ledger-kind branch; immutable owner/source and lifecycle protections remain. Paired data-model guide covers the persisted contract; relevant access, approval, receivable and Payment task guides cover the user workflow. No application tests executed."
   },
   {
-    "id": "data:0090_funding_case_agreement:trg_fn_validate_claim_submitting_proponent",
-    "source": "server/database/migrations/0090_funding_case_agreement.ts#trg_fn_validate_claim_submitting_proponent",
-    "audience": [
-      "developer",
-      "operator"
-    ],
-    "en": "en/developer/data-model.md",
-    "fr": "fr/developer/data-model.md",
-    "evidence": [
-      "server/database/migrations/0090_funding_case_agreement.ts",
-      "server/database/schema/account-receivable-adjustment.ts",
-      "server/database/schema/credit-memo.ts",
-      "server/database/schema/commitment-coding.ts",
-      "server/database/production-core-migrations.ts",
-      "server/database/migrations/0130_integrity.ts",
-      "server/database/migrations/0090_funding_case_agreement.ts#trg_fn_validate_claim_submitting_proponent"
-    ],
-    "status": "DOCUMENTED_VERIFIED",
-    "notes": "Source/documentation review at 4ccf2f7880349aa3eb94a46c74f591c42a4bb73b; group database in review-groups.json. Fresh subject table/enum/function/FK/trigger baselines and post-table integrity install, raw SQL helper mechanisms, exact money/typed owners, publication/evidence locks, group-roster exceptions, storage/L1/Audit ownership. Declaration reviewed: trg_fn_validate_claim_submitting_proponent; documented as part of its owner/integrity family. Direct source and current review-group regression evidence inspected; other unchanged supporting evidence retains its prior verified review. No application tests executed; prior-run execution claims are not carried forward."
-  },
-  {
     "id": "data:0090_funding_case_agreement:trg_fn_validate_correction",
     "source": "server/database/migrations/0090_funding_case_agreement.ts#trg_fn_validate_correction",
     "audience": [
@@ -33593,6 +34274,21 @@
     ],
     "status": "DOCUMENTED_VERIFIED",
     "notes": "Source function reviewed at dcbe779afa3c89adb9f0f798dd1b274e92a50939. Correction status/outcome exceptions now identify fc_chk_correction_status_outcome. Open Corrections require nonterminal Agency status and terminal outcomes require terminal status; posting still requires retained successful runtime evidence. Paired data-model and Correction guides cover these lifecycle rules. Source inspected only; no application tests executed."
+  },
+  {
+    "id": "data:0090_funding_case_agreement:trg_fn_validate_financial_submitting_proponent",
+    "source": "server/database/migrations/0090_funding_case_agreement.ts#trg_fn_validate_financial_submitting_proponent",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0090_funding_case_agreement.ts#trg_fn_validate_financial_submitting_proponent"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Named ownership and integrity constraint in its owning subject migration. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "data:0090_funding_case_agreement:trg_fn_validate_funding_status_agency",
@@ -33713,6 +34409,21 @@
     ],
     "status": "DOCUMENTED_VERIFIED",
     "notes": "Source/documentation review at 4ccf2f7880349aa3eb94a46c74f591c42a4bb73b; group database in review-groups.json. Fresh subject table/enum/function/FK/trigger baselines and post-table integrity install, raw SQL helper mechanisms, exact money/typed owners, publication/evidence locks, group-roster exceptions, storage/L1/Audit ownership. Declaration reviewed: trg_immutable_agreement_closeout_snapshot; documented as part of its owner/integrity family. Direct source and current review-group regression evidence inspected; other unchanged supporting evidence retains its prior verified review. No application tests executed; prior-run execution claims are not carried forward."
+  },
+  {
+    "id": "data:0090_funding_case_agreement:trg_protect_agreement_submission_evidence",
+    "source": "server/database/migrations/0090_funding_case_agreement.ts#trg_protect_agreement_submission_evidence",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0090_funding_case_agreement.ts#trg_protect_agreement_submission_evidence"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "data:0090_funding_case_agreement:trg_protect_ar_pool",
@@ -35099,6 +35810,21 @@
     ],
     "status": "DOCUMENTED_VERIFIED",
     "notes": "Source/documentation review at 4ccf2f7880349aa3eb94a46c74f591c42a4bb73b; group database in review-groups.json. Fresh subject table/enum/function/FK/trigger baselines and post-table integrity install, raw SQL helper mechanisms, exact money/typed owners, publication/evidence locks, group-roster exceptions, storage/L1/Audit ownership. Declaration reviewed: trg_validate_correction_posting; documented as part of its owner/integrity family. Direct source and current review-group regression evidence inspected; other unchanged supporting evidence retains its prior verified review. No application tests executed; prior-run execution claims are not carried forward."
+  },
+  {
+    "id": "data:0090_funding_case_agreement:trg_validate_forecast_submitting_proponent",
+    "source": "server/database/migrations/0090_funding_case_agreement.ts#trg_validate_forecast_submitting_proponent",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/migrations/0090_funding_case_agreement.ts#trg_validate_forecast_submitting_proponent"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "data:0090_funding_case_agreement:trg_validate_fundingcaseagreement_status_agency",
@@ -37426,6 +38152,351 @@
     ],
     "status": "DOCUMENTED_VERIFIED",
     "notes": "Source/documentation review at 4ccf2f7880349aa3eb94a46c74f591c42a4bb73b; group database in review-groups.json. Fresh subject table/enum/function/FK/trigger baselines and post-table integrity install, raw SQL helper mechanisms, exact money/typed owners, publication/evidence locks, group-roster exceptions, storage/L1/Audit ownership. Declaration reviewed: trg_validate_ar_claim_reduction; documented as part of its owner/integrity family. Direct source and current review-group regression evidence inspected; other unchanged supporting evidence retains its prior verified review. No application tests executed; prior-run execution claims are not carried forward."
+  },
+  {
+    "id": "schema:agreement-requests",
+    "source": "server/database/schema/agreement-requests.ts",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/schema/agreement-requests.ts"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Thread and entry ownership, reply evidence, guarded edits, and stored attachments. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:schema/agreement-requests:funding_case_agreement_request_attachment",
+    "source": "server/database/schema/agreement-requests.ts#Funding_Case_Agreement_Request_Attachment",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/schema/agreement-requests.ts#Funding_Case_Agreement_Request_Attachment"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Thread and entry ownership, reply evidence, guarded edits, and stored attachments. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:schema/agreement-requests:funding_case_agreement_request_entry",
+    "source": "server/database/schema/agreement-requests.ts#Funding_Case_Agreement_Request_Entry",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/schema/agreement-requests.ts#Funding_Case_Agreement_Request_Entry"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Thread and entry ownership, reply evidence, guarded edits, and stored attachments. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:schema/agreement-requests:funding_case_agreement_request_thread",
+    "source": "server/database/schema/agreement-requests.ts#Funding_Case_Agreement_Request_Thread",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/schema/agreement-requests.ts#Funding_Case_Agreement_Request_Thread"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Thread and entry ownership, reply evidence, guarded edits, and stored attachments. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:schema/agreement-requests:fc_chk_request_entry_body",
+    "source": "server/database/schema/agreement-requests.ts#fc_chk_request_entry_body",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/schema/agreement-requests.ts#fc_chk_request_entry_body"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Thread and entry ownership, reply evidence, guarded edits, and stored attachments. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:schema/agreement-requests:fc_chk_request_entry_details",
+    "source": "server/database/schema/agreement-requests.ts#fc_chk_request_entry_details",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/schema/agreement-requests.ts#fc_chk_request_entry_details"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Thread and entry ownership, reply evidence, guarded edits, and stored attachments. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:schema/agreement-requests:fc_chk_request_entry_kind",
+    "source": "server/database/schema/agreement-requests.ts#fc_chk_request_entry_kind",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/schema/agreement-requests.ts#fc_chk_request_entry_kind"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Thread and entry ownership, reply evidence, guarded edits, and stored attachments. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:schema/agreement-requests:fc_chk_request_entry_opening",
+    "source": "server/database/schema/agreement-requests.ts#fc_chk_request_entry_opening",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/schema/agreement-requests.ts#fc_chk_request_entry_opening"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Thread and entry ownership, reply evidence, guarded edits, and stored attachments. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:schema/agreement-requests:fc_chk_request_thread_status",
+    "source": "server/database/schema/agreement-requests.ts#fc_chk_request_thread_status",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/schema/agreement-requests.ts#fc_chk_request_thread_status"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Thread and entry ownership, reply evidence, guarded edits, and stored attachments. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:schema/agreement-requests:fc_chk_request_thread_subject",
+    "source": "server/database/schema/agreement-requests.ts#fc_chk_request_thread_subject",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/schema/agreement-requests.ts#fc_chk_request_thread_subject"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Thread and entry ownership, reply evidence, guarded edits, and stored attachments. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:schema/agreement-requests:fc_chk_request_thread_type",
+    "source": "server/database/schema/agreement-requests.ts#fc_chk_request_thread_type",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/schema/agreement-requests.ts#fc_chk_request_thread_type"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Thread and entry ownership, reply evidence, guarded edits, and stored attachments. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:schema/agreement-requests:fc_fk_request_attachment_entry",
+    "source": "server/database/schema/agreement-requests.ts#fc_fk_request_attachment_entry",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/schema/agreement-requests.ts#fc_fk_request_attachment_entry"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Thread and entry ownership, reply evidence, guarded edits, and stored attachments. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:schema/agreement-requests:fc_fk_request_attachment_file",
+    "source": "server/database/schema/agreement-requests.ts#fc_fk_request_attachment_file",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/schema/agreement-requests.ts#fc_fk_request_attachment_file"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Thread and entry ownership, reply evidence, guarded edits, and stored attachments. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:schema/agreement-requests:fc_fk_request_entry_actor",
+    "source": "server/database/schema/agreement-requests.ts#fc_fk_request_entry_actor",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/schema/agreement-requests.ts#fc_fk_request_entry_actor"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Thread and entry ownership, reply evidence, guarded edits, and stored attachments. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:schema/agreement-requests:fc_fk_request_entry_question",
+    "source": "server/database/schema/agreement-requests.ts#fc_fk_request_entry_question",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/schema/agreement-requests.ts#fc_fk_request_entry_question"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Thread and entry ownership, reply evidence, guarded edits, and stored attachments. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:schema/agreement-requests:fc_fk_request_entry_thread",
+    "source": "server/database/schema/agreement-requests.ts#fc_fk_request_entry_thread",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/schema/agreement-requests.ts#fc_fk_request_entry_thread"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Thread and entry ownership, reply evidence, guarded edits, and stored attachments. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:schema/agreement-requests:fc_fk_request_thread_target",
+    "source": "server/database/schema/agreement-requests.ts#fc_fk_request_thread_target",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/schema/agreement-requests.ts#fc_fk_request_thread_target"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Thread and entry ownership, reply evidence, guarded edits, and stored attachments. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:schema/agreement-requests:fc_pk_request_attachment",
+    "source": "server/database/schema/agreement-requests.ts#fc_pk_request_attachment",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/schema/agreement-requests.ts#fc_pk_request_attachment"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Thread and entry ownership, reply evidence, guarded edits, and stored attachments. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:schema/agreement-requests:fc_pk_request_entry",
+    "source": "server/database/schema/agreement-requests.ts#fc_pk_request_entry",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/schema/agreement-requests.ts#fc_pk_request_entry"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Thread and entry ownership, reply evidence, guarded edits, and stored attachments. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:schema/agreement-requests:fc_pk_request_thread",
+    "source": "server/database/schema/agreement-requests.ts#fc_pk_request_thread",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/schema/agreement-requests.ts#fc_pk_request_thread"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Thread and entry ownership, reply evidence, guarded edits, and stored attachments. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:schema/agreement-requests:fc_uq_request_attachment_file",
+    "source": "server/database/schema/agreement-requests.ts#fc_uq_request_attachment_file",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/schema/agreement-requests.ts#fc_uq_request_attachment_file"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Thread and entry ownership, reply evidence, guarded edits, and stored attachments. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:schema/agreement-requests:fc_uq_request_entry_command",
+    "source": "server/database/schema/agreement-requests.ts#fc_uq_request_entry_command",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/schema/agreement-requests.ts#fc_uq_request_entry_command"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Thread and entry ownership, reply evidence, guarded edits, and stored attachments. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "data:schema/agreement-requests:fc_uq_request_entry_question_target",
+    "source": "server/database/schema/agreement-requests.ts#fc_uq_request_entry_question_target",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/data-model.md",
+    "fr": "fr/developer/data-model.md",
+    "evidence": [
+      "server/database/schema/agreement-requests.ts#fc_uq_request_entry_question_target"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Thread and entry ownership, reply evidence, guarded edits, and stored attachments. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "schema:amendment-catalog-integrity",

@@ -59,3 +59,5 @@ The Agency notification provider GET route requires `agency:read`. It returns `s
 POST requires `egcs_fc_relatedagreement` and `egcs_fc_relationshiptype`. PATCH requires the type and keeps both agreement IDs fixed. Both accept `egcs_fc_description` up to 255 characters. Omit the description on PATCH to preserve it, or send an empty string or null to clear it. Create rechecks target read access. Write authorization and assignment apply to the agreement in the path. The type and both agreements must belong to the same Agency.
 
 `DUPLICATE_AGREEMENT_RELATIONSHIP` indicates an existing active link for the pair, regardless of direction. `INVALID_AGREEMENT_RELATIONSHIP` covers an ineligible target or type. DELETE marks the relationship deleted from both lists and preserves both agreement records.
+
+See the [submission and correspondence API](./submission-api.md) for integration details.

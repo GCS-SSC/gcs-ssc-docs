@@ -165,3 +165,7 @@ The workflow checks record fields at start and checks earlier results when it re
 ## Test a route before running it
 
 Open **Workflow simulator** on the saved Agency workflow. Enter the record inputs and step results, then select **Run simulation**. You can supply an Assessment score or calculate it from sample answers and helper values when that option is available. Try both sides of a threshold, such as 65 and 72, and check which steps run, skip, or wait for input. If a required success path is blocked, correct the saved setup or scenario and run it again. The simulator creates no live workflow, routing slip, or approval task.
+
+## View the workflow in BPMN
+
+Enable **Workflow BPMN viewer** for the Agency, then open **Flow** on the workflow publishing page. Select **BPMN** beside the export controls. Swimlanes show configured users and groups. Review and approval sets show their individual tasks. You can export SVG or PNG. If BPMN fails to load, use the standard diagram and follow the retry or reload prompt.

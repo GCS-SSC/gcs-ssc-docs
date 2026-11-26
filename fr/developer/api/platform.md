@@ -15,7 +15,7 @@ Un tiret dans les colonnes de noms signifie que le générateur ne trouve aucun 
 
 `GET /api/health` vérifie si l’application est prête et peut joindre sa base de données. Une réponse réussie est `{ "status": "ok" }`. Cette vérification publique ne renvoie pas les données des dossiers de financement.
 
-## Gestionnaires (111)
+## Gestionnaires (112)
 
 | Méthode | Route | Noms d'autorisation | Noms de validation | Source |
 | --- | --- | --- | --- | --- |
@@ -130,3 +130,4 @@ Un tiret dans les colonnes de noms signifie que le générateur ne trouve aucun 
 | GET | `/api/metadata/enums` | — | QuerySchema, getValidatedQueryI18n | `server/api/metadata/enums.get.ts` |
 | GET | `/api/search` | requireAuthContext | SearchQuerySchema, getValidatedQueryI18n | `server/api/search.get.ts` |
 | GET | `/api/statuses` | — | — | `server/api/statuses/index.get.ts` |
+| GET | `/api/submission-work` | requireAuthContext, requireFreshAuthContext | PaginationSchema, SubmissionWorkQuerySchema, getValidatedQueryI18n | `server/api/submission-work.get.ts` |

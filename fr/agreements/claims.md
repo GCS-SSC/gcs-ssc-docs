@@ -1,5 +1,7 @@
 # Réclamations et rapprochement d’entente
 
+Pour une demande de remboursement ou une prévision reçue, [examinez la soumission liée](./submissions.md) avant de lancer le flux financier.
+
 Utilisez une réclamation pour consigner les coûts soumis par un promoteur pour une période de l’entente. Rapprochez la réclamation pour consigner les montants acceptés, les montants échantillonnés pour examen et vos explications. Chaque rapprochement a ses propres examinateurs affectés. Vous pouvez le désigner comme examen final de la réclamation.
 
 ## Avant de commencer
@@ -30,7 +32,7 @@ Les actions de modification et suppression visent la réclamation individuelle. 
 
 | Champ de la réclamation | Règle |
 | --- | --- |
-| Promoteur | Promoteur actif obligatoire lié à cette entente. Le formulaire de création sélectionne automatiquement l’unique option admissible. Le serveur revérifie ce lien à la création ou au remplacement. |
+| Promoteur | Promoteur actif obligatoire lié à cette entente. Le formulaire de création sélectionne automatiquement l’unique option admissible. Le serveur revérifie ce lien à la création. Le promoteur enregistré reste associé à la réclamation. |
 | Exercice | Choisissez un exercice du budget courant de l’entente. |
 | Date de réception | Saisissez la date de réception de la réclamation. |
 | Début et fin de la période | Choisissez le premier et le dernier mois de la période, entre avril et mars. La fin ne peut précéder le début. |

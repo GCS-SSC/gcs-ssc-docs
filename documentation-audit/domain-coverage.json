@@ -130,10 +130,12 @@
       "server/utils/stream-definition-lookups.ts",
       "server/utils/stream-reference-definition-lookups.ts",
       "server/utils/stream-field-assignment-routes.ts",
-      "server/utils/stream-custom-field-routes.ts"
+      "server/utils/stream-custom-field-routes.ts",
+      "server/database/stream-custom-field-definitions.ts",
+      "shared/types/schemas/stream-submission-policy.ts"
     ],
     "status": "DOCUMENTED_VERIFIED",
-    "notes": "Source-to-documentation review at 51ba383408ba6cd5eab40d55c9504af50916e2b6. domain:transfer-payment-design: Per-version financial ceilings, linked budget Proponents, individual funding editors and Amendment scope notice traced through final UI, transactions, schemas, baseline guards and inspected regressions. Evidence: documentation-audit/sync-oct23-financial.json. Application regression files inspected only where listed in that receipt; no application tests executed. Unchanged contracts retain their previous review."
+    "notes": "Source-to-documentation review at 51ba383408ba6cd5eab40d55c9504af50916e2b6. domain:transfer-payment-design: Per-version financial ceilings, linked budget Proponents, individual funding editors and Amendment scope notice traced through final UI, transactions, schemas, baseline guards and inspected regressions. Evidence: documentation-audit/sync-oct23-financial.json. Application regression files inspected only where listed in that receipt; no application tests executed. Unchanged contracts retain their previous review. November 26 source review at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. Stream configuration independently controls Claim and Forecast field assignment and return policy. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "domain:applicant-recipients",
@@ -190,10 +192,13 @@
       "server/utils/agreement-approval-submission.ts",
       "server/utils/agreement-claim.ts",
       "tooling/gcs-ssc/tests/e2e/agreement-payments.spec.ts",
-      "tooling/gcs-ssc/tests/integration/financial-create-boundaries-postgres.test.ts"
+      "tooling/gcs-ssc/tests/integration/financial-create-boundaries-postgres.test.ts",
+      "server/utils/agreement-submissions.ts",
+      "server/utils/agreement-linked-submission-targets.ts",
+      "server/utils/agreement-requests.ts"
     ],
     "status": "DOCUMENTED_VERIFIED",
-    "notes": "Source-to-documentation review at 51ba383408ba6cd5eab40d55c9504af50916e2b6. domain:agreements-financial-lifecycle: Per-version financial ceilings, linked budget Proponents, individual funding editors and Amendment scope notice traced through final UI, transactions, schemas, baseline guards and inspected regressions. Evidence: documentation-audit/sync-oct23-financial.json. Application regression files inspected only where listed in that receipt; no application tests executed. Unchanged contracts retain their previous review. Incremental source review at 9252d8fbe5b947161b7ecd3345c08a67d391151e. The Claims and Payments guides cover successful initial Agreement approval as a creation prerequisite and explain how to retry. See documentation-audit/sync-nov18-financial-creation.md."
+    "notes": "Source-to-documentation review at 51ba383408ba6cd5eab40d55c9504af50916e2b6. domain:agreements-financial-lifecycle: Per-version financial ceilings, linked budget Proponents, individual funding editors and Amendment scope notice traced through final UI, transactions, schemas, baseline guards and inspected regressions. Evidence: documentation-audit/sync-oct23-financial.json. Application regression files inspected only where listed in that receipt; no application tests executed. Unchanged contracts retain their previous review. Incremental source review at 9252d8fbe5b947161b7ecd3345c08a67d391151e. The Claims and Payments guides cover successful initial Agreement approval as a creation prerequisite and explain how to retry. See documentation-audit/sync-nov18-financial-creation.md. November 26 source review at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. Native Claim and Forecast review uses revision evidence and acceptance gates, with separately guarded correspondence. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "domain:reviews-assessments-checklists",
@@ -220,10 +225,12 @@
       "server/utils/review-runtime-access.ts",
       "server/utils/additional-reviewer-runtime.ts",
       "server/utils/assessment-runtime-schema.ts",
-      "server/utils/assessment-runtime-persistence.ts"
+      "server/utils/assessment-runtime-persistence.ts",
+      "server/utils/portable-authoring-import.ts",
+      "server/utils/portable-authoring-references.ts"
     ],
     "status": "DOCUMENTED_VERIFIED",
-    "notes": "Source/documentation review at dcbe779afa3c89adb9f0f798dd1b274e92a50939; evidence receipts sync-runtime.json; sync-program-schemas.json. Owning-scope Viewer access is required for ordinary runtime reads. Additional reviewer lookup distinguishes general save authority from eligible own-row reassignment. Stored Assessment definitions fail explicitly rather than being repaired silently. Unchanged supporting contracts retain prior baseline evidence. Application tests were inspected where listed in receipts, not executed."
+    "notes": "Source/documentation review at dcbe779afa3c89adb9f0f798dd1b274e92a50939; evidence receipts sync-runtime.json; sync-program-schemas.json. Owning-scope Viewer access is required for ordinary runtime reads. Additional reviewer lookup distinguishes general save authority from eligible own-row reassignment. Stored Assessment definitions fail explicitly rather than being repaired silently. Unchanged supporting contracts retain prior baseline evidence. Application tests were inspected where listed in receipts, not executed. November 26 source review at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. Portable schema import recovers committed results and requires confirmation of missing reference removals. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "domain:approvals-recommendations-completions-workflows",
@@ -305,10 +312,12 @@
       "server/database/audit-ownership-capture.ts",
       "server/database/audit-ownership-registry.ts",
       "server/utils/audit-browser.ts",
-      "shared/types/schemas/audit.ts"
+      "shared/types/schemas/audit.ts",
+      "shared/utils/audit-table-options.ts",
+      "server/utils/audit-request.ts"
     ],
     "status": "DOCUMENTED_VERIFIED",
-    "notes": "Source-to-documentation review at 51ba383408ba6cd5eab40d55c9504af50916e2b6. domain:audit-evidence: Access evidence persists independently, with lazy initialization, bounded batch attempts and process queues. Unavailable history returns 503 without business fallback; seven-day keyset browsing and shared filters preserve Audit grants. Evidence: documentation-audit/sync-oct23-access-operations.json. Application regression files inspected only where listed in that receipt; no application tests executed. Unchanged contracts retain their previous review."
+    "notes": "Source-to-documentation review at 51ba383408ba6cd5eab40d55c9504af50916e2b6. domain:audit-evidence: Access evidence persists independently, with lazy initialization, bounded batch attempts and process queues. Unavailable history returns 503 without business fallback; seven-day keyset browsing and shared filters preserve Audit grants. Evidence: documentation-audit/sync-oct23-access-operations.json. Application regression files inspected only where listed in that receipt; no application tests executed. Unchanged contracts retain their previous review. November 26 source review at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. The audit filter includes financial submission and request evidence, and correspondence content capture is restricted. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "domain:database-integrity-concurrency",

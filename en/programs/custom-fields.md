@@ -1,4 +1,4 @@
-# Agreement and Activity custom fields
+# Agreement and financial custom fields
 
 Custom fields collect Agreement information that the standard fields do not cover, such as a local project reference or delivery model. Create reusable field definitions and selection options on the Agency's **Custom Fields** tab. A Program Stream's **Custom Fields** tab assigns those Agency fields to Agreement sections and controls each assignment's order, required flag, and active flag. Caseworkers enter values on the Agreement's General tab. Selection fields can determine which published workflow steps apply.
 
@@ -6,7 +6,7 @@ Custom fields collect Agreement information that the standard fields do not cove
 
 You need Agency Viewer to read definitions, Agency Contributor to create or edit them, and Agency Manager to delete them when deletion is allowed. To add, edit, or remove Stream assignments or sections, you need `transfer_payment` Contributor for the Program. To edit Agreement values, you need Contributor and an assignment to that specific Agreement. Its current status must also allow editing.
 
-1. Open **Agencies**, select the Agency, and create bilingual fields and options under **Custom Fields**. Choose text, number, or selection; selection options must exist before caseworkers use them.
+1. Open **Agencies**, select the Agency, and create bilingual fields and options under **Custom Fields**. Choose the field type and add options before using a selection field.
 2. Open a Program Stream's **Custom Fields** tab. Create bilingual Stream sections, then add Agency fields. Set section, display order, required, and active separately for this Stream.
 3. Open an Agreement in the Stream and check labels, order, and required fields in both languages.
 4. For routing fields, configure Agency Workflow conditions after creating options; link a published workflow to the Stream and verify each route.
@@ -19,7 +19,7 @@ Assigned Streams share the Agency's field and option identifiers. Each Stream ha
 | --- | --- |
 | Section | Stream-owned placement; moving an assigned Agency field to another section in the same Stream preserves its field ID and saved values. |
 | English and French name | Both are required nonblank labels. Values entered by caseworkers are not automatically translated. |
-| Type | Text, number, or selection. The type cannot be changed after creation. |
+| Type | Text, number, selection, email, date, currency, table, or repeating group. The type cannot be changed after creation. |
 | Text presentation | Single line or multiline. Single-line values reject line breaks; multiline values preserve their formatting. |
 | Multiple selections | Available only for selection fields. Single selection can become multiple; multiple cannot become single again. |
 | Required | Set on the Stream assignment. Active required fields must be populated when creating an Agreement or saving custom-field changes. Numeric zero is a value. |
@@ -92,3 +92,15 @@ Before retiring a routing field, review current workflow definitions and publica
 | A field or option is in use | Inspect saved Agreement values and working, published, and historical workflow references. Deletion and deactivation have different reference rules. |
 | Workflow start or retry is rejected | Check the answers used in conditions and that the selected steps include required approvals, risk assessment, and a valid ending. |
 | A save fails after permissions or state change | Reload the Agreement or Stream and check your current permissions and the record's status. The application checks both again when saving. |
+
+## Claim and Forecast assignments
+
+On the Stream’s **Custom Fields** tab, configure Claims and Forecasts independently. Create target-specific sections and assign the Agency fields you need. Use **Before entity** to put a section before the standard financial form. Set the display order, required flag, and active flag for each assignment.
+
+A new Claim or Forecast captures its active field definitions, including the section and option labels. Changes to Stream settings apply to future records. A draft can have unanswered required fields. Supply valid answers before accepting the linked submission or completing the record. If a required selection has no active options, repair the Agency definition or Stream assignment before creating another record.
+
+## Structured fields
+
+Tables and repeating groups can be assigned to Claims and Forecasts. Amendment Activities support text, number, and selection fields. On the Agency’s **Custom Fields** tab, define a table with text, number, or date columns, or a repeating group with text, number, date, email, currency, or selection fields. Give each column or child field both labels. Configure up to 30 fields and set a row limit from 1 to 100. Mark fields required within each populated row. Tables can display row totals, column totals, both, or neither. Currency fields use the Agreement currency.
+
+For example, configure a repeating Contact group with a required name and email and an optional role. Add one row per contact. Supply both required values in every row you keep. Save the record to keep row changes. In a linked submission, compare saved rows and earlier answers in **History**.

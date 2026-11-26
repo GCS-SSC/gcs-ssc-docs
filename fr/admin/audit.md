@@ -87,3 +87,7 @@ L'historique des accès utilise une base distincte. Une panne peut retarder la c
 | API indisponible au démarrage | L'audit fait partie de la disponibilité. L'opérateur doit rétablir le démarrage plutôt que poursuivre sans capture initialisée. |
 
 Les opérations ordinaires de base de données ne peuvent ni modifier, ni supprimer, ni vider les preuves Audit. Seul le processus d'expiration restreint retire les preuves expirées. Le propriétaire de la base peut néanmoins changer les règles qui les protègent. La capture d'accès applicative ne couvre ni les lectures directes de la base ni le contenu des fichiers du stockage objet. Consultez la [configuration d'exploitation](../operator/configuration.md) pour les paramètres de déploiement et le [modèle de données](../developer/data-model.md) pour le stockage.
+
+## Trouver les preuves de soumission et de correspondance
+
+Utilisez le filtre de table pour trouver les soumissions d’entente, leurs événements, les fils de demandes, leurs entrées et leurs pièces jointes. Le filtre inclut aussi les tables des clauses d’organisme et d’entente, les tables des pièces jointes et l’activation des extensions au niveau du système. La capture des données de requête est restreinte pour l’écriture du contenu de correspondance et les fichiers source envoyés pour générer un schéma.

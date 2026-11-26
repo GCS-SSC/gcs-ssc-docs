@@ -18,8 +18,8 @@ A failed check or non-terminal coverage entry is work to resolve in the current 
 - Application repository: `https://github.com/GCS-SSC/gcs-ssc.git`
 - Branch: `main`
 - Ignored reference clone: `.reference-repos/gcs-ssc`
-- Baseline commit: `aa0d4642d055166485687733e701e5020571ec49`
-- Baseline committer datetime: `2026-11-19T23:42:27-05:00`
+- Baseline commit: `f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79`
+- Baseline committer datetime: `2026-11-26T09:17:29-05:00`
 - Authoritative marker: this skill’s Source and baseline record.
 - Verification receipt: `documentation-audit/source-baseline.md`.
 

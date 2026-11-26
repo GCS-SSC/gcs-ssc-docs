@@ -1,5 +1,7 @@
 # Ententes de financement
 
+Pour une demande de remboursement ou une prévision reçue, [examinez la soumission liée](./submissions.md) avant de lancer le flux financier.
+
 Une entente de financement est le dossier principal pour administrer le financement d'un ou de plusieurs promoteurs. Elle appartient à un volet de paiements de transfert qui fournit les paramètres et choix disponibles. Utilisez l'entente pour indiquer qui reçoit le financement, les travaux prévus, la période d'aide et les dossiers financiers et d'approbation qui appuient la réalisation.
 
 Par exemple, un agent administrant une contribution pour de la formation communautaire peut créer l'entente, lier le bénéficiaire, décrire les ateliers dans **Activités** et inscrire le budget. Les paiements, réclamations et dossiers de surveillance sont ensuite gérés à partir des onglets de l'entente. Certains onglets ouvrent des dossiers distincts avec leurs propres utilisateurs affectés; consultez [Flux enfants d'entente](./child-workflows.md).
@@ -129,7 +131,7 @@ Si l'enregistrement échoue, conservez le brouillon, rechargez l'entente pour v�
 
 Quand vous enregistrez des changements dans **Général**, l'application vérifie les champs modifiés et votre accès selon l'entente et les paramètres d'extension courants. Si l'entente change d'organisme ou de programme pendant l'enregistrement, celui-ci peut s'arrêter parce que votre accès a changé. Conservez votre brouillon, rechargez l'entente et vérifiez votre accès avant de réessayer.
 
-Le volet ne peut pas changer après la création. Choisissez le bon programme et volet avant d'enregistrer une nouvelle entente. Vous pouvez conserver un sous-type, une base de retenue ou une cote de risque déjà enregistré pendant d'autres modifications, même si ce choix n'est plus proposé. Un remplacement doit être admissible pour le volet actuel.
+Le volet ne peut pas changer après la création. Choisissez le bon programme et volet avant d'enregistrer une nouvelle entente. Vous pouvez conserver un sous-type, une base de retenue ou une cote de risque déjà enregistré pendant d'autres modifications, même si ce choix n'est plus proposé. Un remplacement doit être admissible pour le volet actuel. Le sélecteur de retenue retrouve le choix enregistré par son identifiant de volet. Une recherche numérique affiche d’abord l’identifiant exact.
 
 Vous ne pouvez pas réduire ou déplacer la période d'aide si un exercice budgétaire actif ne la chevaucherait plus. Par exemple, avant d'avancer la date de fin, vérifiez si l'entente a encore un budget pour un exercice ultérieur. Changer le numéro d'entente relance la vérification de similarité avec l'Historique du financement. Un enregistrement réussi exécute aussi le traitement de mise à jour des extensions configurées dans le même enregistrement.
 

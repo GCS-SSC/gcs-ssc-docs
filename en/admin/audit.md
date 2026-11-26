@@ -87,3 +87,7 @@ Access history uses a separate database. Its outage can delay capture or make Ac
 | APIs return service unavailable during startup | Audit readiness is part of startup. Operators must restore startup health rather than continue business operations without initialized capture. |
 
 Ordinary database operations cannot update, delete, or clear Audit evidence. Only the restricted expiry process removes expired evidence. A database owner can still change the rules that protect it. Application access capture does not include direct database reads or file contents in object storage. See [operator configuration](../operator/configuration.md) for deployment settings and the [data model](../developer/data-model.md) for storage details.
+
+## Find submission and correspondence evidence
+
+Use the table filter to find Agreement submission, event, request thread, request entry, and request attachment records. The filter also includes Agency and Agreement Clause tables, attachment tables, and extension system enablement. Correspondence content writes and source files sent for schema generation have restricted request-input capture.

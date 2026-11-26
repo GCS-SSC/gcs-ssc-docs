@@ -15,7 +15,7 @@ Un tiret dans les colonnes de noms signifie que le générateur ne trouve aucun 
 
 Une requête autorisée `GET /api/transfer-payments/6` lit le profil du programme de financement 6. Elle ne verse pas de paiement à un bénéficiaire. Les identifiants sont des exemples. Utilisez des dossiers existants que vous avez le droit de consulter.
 
-## Gestionnaires (127)
+## Gestionnaires (137)
 
 | Méthode | Route | Noms d'autorisation | Noms de validation | Source |
 | --- | --- | --- | --- | --- |
@@ -71,6 +71,10 @@ Une requête autorisée `GET /api/transfer-payments/6` lit le profil du programm
 | PATCH | `/api/transfer-payments/[id]/streams/[streamId]/chart-of-accounts/[chartOfAccountId]` | createTransferPaymentScopedAuthorizeHandler | — | `server/api/transfer-payments/[id]/streams/[streamId]/chart-of-accounts/[chartOfAccountId].patch.ts` |
 | GET | `/api/transfer-payments/[id]/streams/[streamId]/chart-of-accounts` | createTransferPaymentScopedAuthorizeHandler | PaginationSchema, getValidatedQueryI18n | `server/api/transfer-payments/[id]/streams/[streamId]/chart-of-accounts/index.get.ts` |
 | POST | `/api/transfer-payments/[id]/streams/[streamId]/chart-of-accounts` | createTransferPaymentScopedAuthorizeHandler, executeFreshAuthorizedTransferPaymentStreamWrite | TransferPaymentStreamChartOfAccountSchema, readValidatedBodyI18n | `server/api/transfer-payments/[id]/streams/[streamId]/chart-of-accounts/index.post.ts` |
+| DELETE | `/api/transfer-payments/[id]/streams/[streamId]/claim-custom-fields/[assignmentId]` | — | — | `server/api/transfer-payments/[id]/streams/[streamId]/claim-custom-fields/[assignmentId].delete.ts` |
+| PATCH | `/api/transfer-payments/[id]/streams/[streamId]/claim-custom-fields/[assignmentId]` | — | — | `server/api/transfer-payments/[id]/streams/[streamId]/claim-custom-fields/[assignmentId].patch.ts` |
+| GET | `/api/transfer-payments/[id]/streams/[streamId]/claim-custom-fields` | — | — | `server/api/transfer-payments/[id]/streams/[streamId]/claim-custom-fields/index.get.ts` |
+| POST | `/api/transfer-payments/[id]/streams/[streamId]/claim-custom-fields` | — | — | `server/api/transfer-payments/[id]/streams/[streamId]/claim-custom-fields/index.post.ts` |
 | DELETE | `/api/transfer-payments/[id]/streams/[streamId]/clauses/[linkId]` | — | — | `server/api/transfer-payments/[id]/streams/[streamId]/clauses/[linkId].delete.ts` |
 | GET | `/api/transfer-payments/[id]/streams/[streamId]/clauses` | — | — | `server/api/transfer-payments/[id]/streams/[streamId]/clauses/index.get.ts` |
 | POST | `/api/transfer-payments/[id]/streams/[streamId]/clauses` | — | — | `server/api/transfer-payments/[id]/streams/[streamId]/clauses/index.post.ts` |
@@ -101,6 +105,10 @@ Une requête autorisée `GET /api/transfer-payments/6` lit le profil du programm
 | PATCH | `/api/transfer-payments/[id]/streams/[streamId]/financial-limits/[financialLimitId]` | createTransferPaymentScopedAuthorizeHandler, executeFreshAuthorizedTransferPaymentStreamWrite | TransferPaymentFinancialLimitsPatchSchema, readValidatedBodyI18n | `server/api/transfer-payments/[id]/streams/[streamId]/financial-limits/[financialLimitId].patch.ts` |
 | GET | `/api/transfer-payments/[id]/streams/[streamId]/financial-limits` | createTransferPaymentScopedAuthorizeHandler | PaginationSchema, getValidatedQueryI18n | `server/api/transfer-payments/[id]/streams/[streamId]/financial-limits/index.get.ts` |
 | POST | `/api/transfer-payments/[id]/streams/[streamId]/financial-limits` | createTransferPaymentScopedAuthorizeHandler, executeFreshAuthorizedTransferPaymentStreamWrite | TransferPaymentFinancialLimitsSchema, readValidatedBodyI18n | `server/api/transfer-payments/[id]/streams/[streamId]/financial-limits/index.post.ts` |
+| DELETE | `/api/transfer-payments/[id]/streams/[streamId]/forecast-custom-fields/[assignmentId]` | — | — | `server/api/transfer-payments/[id]/streams/[streamId]/forecast-custom-fields/[assignmentId].delete.ts` |
+| PATCH | `/api/transfer-payments/[id]/streams/[streamId]/forecast-custom-fields/[assignmentId]` | — | — | `server/api/transfer-payments/[id]/streams/[streamId]/forecast-custom-fields/[assignmentId].patch.ts` |
+| GET | `/api/transfer-payments/[id]/streams/[streamId]/forecast-custom-fields` | — | — | `server/api/transfer-payments/[id]/streams/[streamId]/forecast-custom-fields/index.get.ts` |
+| POST | `/api/transfer-payments/[id]/streams/[streamId]/forecast-custom-fields` | — | — | `server/api/transfer-payments/[id]/streams/[streamId]/forecast-custom-fields/index.post.ts` |
 | DELETE | `/api/transfer-payments/[id]/streams/[streamId]/funding-subtypes/[linkId]` | executeFreshAuthorizedTransferPaymentStreamWrite | — | `server/api/transfer-payments/[id]/streams/[streamId]/funding-subtypes/[linkId].delete.ts` |
 | GET | `/api/transfer-payments/[id]/streams/[streamId]/funding-subtypes` | — | — | `server/api/transfer-payments/[id]/streams/[streamId]/funding-subtypes/index.get.ts` |
 | POST | `/api/transfer-payments/[id]/streams/[streamId]/funding-subtypes` | executeFreshAuthorizedTransferPaymentStreamWrite | StreamFundingSubtypeSchema, readValidatedBodyI18n | `server/api/transfer-payments/[id]/streams/[streamId]/funding-subtypes/index.post.ts` |
@@ -132,6 +140,8 @@ Une requête autorisée `GET /api/transfer-payments/6` lit le profil du programm
 | PATCH | `/api/transfer-payments/[id]/streams/[streamId]/risk-ratings/[riskRatingId]` | createTransferPaymentScopedAuthorizeHandler, executeFreshAuthorizedTransferPaymentStreamWrite | TransferPaymentStreamRiskRatingSchema | `server/api/transfer-payments/[id]/streams/[streamId]/risk-ratings/[riskRatingId]/index.patch.ts` |
 | GET | `/api/transfer-payments/[id]/streams/[streamId]/risk-ratings` | createTransferPaymentScopedAuthorizeHandler | PaginationSchema, getValidatedQueryI18n | `server/api/transfer-payments/[id]/streams/[streamId]/risk-ratings/index.get.ts` |
 | POST | `/api/transfer-payments/[id]/streams/[streamId]/risk-ratings` | createTransferPaymentScopedAuthorizeHandler, executeFreshAuthorizedTransferPaymentStreamWrite | TransferPaymentStreamRiskRatingSchema, readValidatedBodyI18n | `server/api/transfer-payments/[id]/streams/[streamId]/risk-ratings/index.post.ts` |
+| GET | `/api/transfer-payments/[id]/streams/[streamId]/submission-policy` | executeFreshAuthorizedTransferPaymentStreamRead | — | `server/api/transfer-payments/[id]/streams/[streamId]/submission-policy.get.ts` |
+| PATCH | `/api/transfer-payments/[id]/streams/[streamId]/submission-policy` | executeFreshAuthorizedTransferPaymentStreamWrite | StreamSubmissionPolicyPatchSchema, readValidatedBodyI18n | `server/api/transfer-payments/[id]/streams/[streamId]/submission-policy.patch.ts` |
 | DELETE | `/api/transfer-payments/[id]/streams/[streamId]/workflows/[linkId]` | — | — | `server/api/transfer-payments/[id]/streams/[streamId]/workflows/[linkId].delete.ts` |
 | GET | `/api/transfer-payments/[id]/streams/[streamId]/workflows` | — | — | `server/api/transfer-payments/[id]/streams/[streamId]/workflows/index.get.ts` |
 | POST | `/api/transfer-payments/[id]/streams/[streamId]/workflows` | — | — | `server/api/transfer-payments/[id]/streams/[streamId]/workflows/index.post.ts` |

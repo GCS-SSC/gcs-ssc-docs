@@ -1471,6 +1471,36 @@
     "notes": "Source/documentation disposition at c02d847de7078a2110f54c298ed3ef7f3e1b620b. Current route server/api/agency/[agencyId]/attachment-types.post.ts and its direct local imports are indexed as evidence. Route auth/delegation landmarks: authorize(, withActiveAgencyMutationTransaction(; schema landmarks: AgencyAttachmentTypeSchema. Agency profile and Agency-owned reference/catalog CRUD, exact Agency authorization, active ownership and bounded list/write validation are covered in paired Agency and Agency catalog guides. No application test execution is claimed."
   },
   {
+    "id": "api:server/api/agency/[agencyId]/authoring-generation/[kind].post.ts",
+    "source": "server/api/agency/[agencyId]/authoring-generation/[kind].post.ts",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/programs/schema-authoring.md",
+    "fr": "fr/programs/schema-authoring.md",
+    "evidence": [
+      "server/api/agency/[agencyId]/authoring-generation/[kind].post.ts"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Agency-scoped schema library, portable import report and draft recovery, or gated file-assisted proposal. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "api:server/api/agency/[agencyId]/authoring-generation/index.get.ts",
+    "source": "server/api/agency/[agencyId]/authoring-generation/index.get.ts",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/programs/schema-authoring.md",
+    "fr": "fr/programs/schema-authoring.md",
+    "evidence": [
+      "server/api/agency/[agencyId]/authoring-generation/index.get.ts"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Agency-scoped schema library, portable import report and draft recovery, or gated file-assisted proposal. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
     "id": "api:server/api/agency/[agencyId]/chart-of-accounts/[chartId]/index.delete.ts",
     "source": "server/api/agency/[agencyId]/chart-of-accounts/[chartId]/index.delete.ts",
     "audience": [
@@ -1942,19 +1972,13 @@
       "developer",
       "operator"
     ],
-    "en": "en/developer/api/agencies.md",
-    "fr": "fr/developer/api/agencies.md",
+    "en": "en/programs/custom-fields.md",
+    "fr": "fr/programs/custom-fields.md",
     "evidence": [
-      "server/api/agency/[agencyId]/custom-fields/[fieldId].patch.ts",
-      "server/utils/authorize.ts",
-      "server/utils/agency-auth.ts",
-      "server/utils/api-validate.ts",
-      "server/utils/api-errors.ts",
-      "shared/types/schemas/agreement-custom-fields.ts",
-      "shared/utils/database-id.ts"
+      "server/api/agency/[agencyId]/custom-fields/[fieldId].patch.ts"
     ],
     "status": "DOCUMENTED_VERIFIED",
-    "notes": "Source/documentation disposition at c02d847de7078a2110f54c298ed3ef7f3e1b620b. Current route server/api/agency/[agencyId]/custom-fields/[fieldId].patch.ts and its direct local imports are indexed as evidence. Route auth/delegation landmarks: authorize(, withActiveAgencyMutationTransaction(; schema landmarks: AgencyCustomFieldCreateSchema, AgencyCustomFieldPatchSchema. Agency profile and Agency-owned reference/catalog CRUD, exact Agency authorization, active ownership and bounded list/write validation are covered in paired Agency and Agency catalog guides. No application test execution is claimed. Reviewed Activity custom-field targets, evidence or numeric validation as applicable at ee54af9e338162e2d0f3d717ab231f307504d354. See documentation-audit/sync-nov18-activity-fields.md."
+    "notes": "Target-scoped placement, field validation, structured rows, and immutable financial definition snapshots. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "api:server/api/agency/[agencyId]/custom-fields/[fieldId]/options/[optionId].delete.ts",
@@ -5326,14 +5350,13 @@
       "developer",
       "operator"
     ],
-    "en": "en/agreements/activities.md",
-    "fr": "fr/agreements/activities.md",
+    "en": "en/programs/custom-fields.md",
+    "fr": "fr/programs/custom-fields.md",
     "evidence": [
-      "server/api/agreements/[id]/activities/lookups/custom-fields.get.ts",
-      "server/utils/agreement-custom-fields.ts"
+      "server/api/agreements/[id]/activities/lookups/custom-fields.get.ts"
     ],
     "status": "DOCUMENTED_VERIFIED",
-    "notes": "Reviewed Activity custom-field targets, evidence or numeric validation as applicable at ee54af9e338162e2d0f3d717ab231f307504d354. See documentation-audit/sync-nov18-activity-fields.md."
+    "notes": "Target-scoped placement, field validation, structured rows, and immutable financial definition snapshots. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "api:server/api/agreements/[id]/activities/lookups/outcomes.get.ts",
@@ -6645,13 +6668,10 @@
     "en": "en/developer/api/agreements.md",
     "fr": "fr/developer/api/agreements.md",
     "evidence": [
-      "server/api/agreements/[id]/claim-line-items/[lineId].delete.ts",
-      "server/utils/api-errors.ts",
-      "server/utils/agreement-assignment-target.ts",
-      "server/utils/agreement-claim.ts"
+      "server/api/agreements/[id]/claim-line-items/[lineId].delete.ts"
     ],
     "status": "DOCUMENTED_VERIFIED",
-    "notes": "Source/documentation disposition at 395a5c7e62f982ce71b4390fe33fa1dd04480d6b. Route declaration and directly delegated contracts are indexed in the paired API reference. Landmarks: . User/domain contract: claim allocations, partial submission saves, atomic reconciliation grid, finality and optional completion approval. Verification scope and remaining application limitations are recorded in documentation-audit/sync-review.md; no application test execution is claimed."
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "api:server/api/agreements/[id]/claim-line-items/[lineId].patch.ts",
@@ -6678,24 +6698,13 @@
       "developer",
       "operator"
     ],
-    "en": "en/agreements/budget.md",
-    "fr": "fr/agreements/budget.md",
+    "en": "en/developer/api/agreements.md",
+    "fr": "fr/developer/api/agreements.md",
     "evidence": [
-      "server/api/agreements/[id]/claim-line-items/index.post.ts",
-      "server/utils/agreement-currency.ts",
-      "shared/types/schemas/index.ts",
-      "server/utils/agreement-claim.ts",
-      "server/utils/agreement-unique-constraint-errors.ts",
-      "server/utils/database-money.ts",
-      "server/utils/agreement-funding-breakdown.ts",
-      "server/utils/agreement-financial-budget-controls.ts",
-      "shared/types/schemas/funding-sources.ts",
-      "server/utils/agreement-budget-funding.ts",
-      "server/utils/agreement-forecast-completion.ts",
-      "tooling/gcs-ssc/tests/unit/agreement-financial-budget-controls.test.ts"
+      "server/api/agreements/[id]/claim-line-items/index.post.ts"
     ],
     "status": "DOCUMENTED_VERIFIED",
-    "notes": "Source/documentation review at 4ccf2f7880349aa3eb94a46c74f591c42a4bb73b; group budget in review-groups.json. Agency-defined funding types/subtypes and exact annual current-budget consumption, protected stable identities, save/completion/promotion revalidation and grid partial-save recovery. Direct source and current review-group regression evidence inspected; other unchanged supporting evidence retains its prior verified review. No application tests executed; prior-run execution claims are not carried forward."
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "api:server/api/agreements/[id]/claim-reconcile-line-items/[lineId].delete.ts",
@@ -6880,35 +6889,13 @@
       "developer",
       "operator"
     ],
-    "en": "en/agreements/claims.md",
-    "fr": "fr/agreements/claims.md",
+    "en": "en/developer/api/agreements.md",
+    "fr": "fr/developer/api/agreements.md",
     "evidence": [
-      "server/api/agreements/[id]/claims-overview.get.ts",
-      "server/utils/agreement-budget-lineage.ts",
-      "server/utils/agreement-claim.ts",
-      "server/utils/entity-assignment.ts",
-      "server/utils/business-record-state.ts",
-      "server/utils/completion-terminus.ts",
-      "server/utils/api-validate.ts",
-      "server/utils/api-errors.ts",
-      "shared/types/schemas/index.ts",
-      "server/utils/database-money.ts",
-      "server/utils/agreement-budget-funding.ts",
-      "shared/types/schemas/funding-sources.ts",
-      "server/utils/agreement-financial-budget-controls.ts",
-      "server/utils/agreement-forecast-completion.ts",
-      "tooling/gcs-ssc/tests/unit/agreement-financial-budget-controls.test.ts",
-      "server/utils/agreement-forecast-breakdown.ts",
-      "server/api/agreements/[id]/forecasts/[forecastId]/breakdown.patch.ts",
-      "server/utils/agreement-forecast.ts",
-      "server/api/agreements/[id]/forecasts-overview.get.ts",
-      "app/pages/agreements/[id]/forecasts/[forecastId].vue",
-      "app/pages/agreements/[id]/claims/[claimId].vue",
-      "tooling/gcs-ssc/tests/unit/agreement-forecast-detail-page-layout.test.ts",
-      "tooling/gcs-ssc/tests/unit/agreement-claim-detail-page-layout.test.ts"
+      "server/api/agreements/[id]/claims-overview.get.ts"
     ],
     "status": "DOCUMENTED_VERIFIED",
-    "notes": "Source/documentation review at dcbe779afa3c89adb9f0f798dd1b274e92a50939. Forecast changed-cell saves are atomic, compare expected saved identities/amounts, and apply annual validation after all edits. Unchanged cells/funding remain intact and totals recalculate. Historical forecast/claim lines remain visible and read-only after budget amendment; current stable counterparts remain editable where eligible. Scoped evidence: documentation-audit/sync-financial.json. Source and paired guides inspected. Named regression sources inspected only; no application tests executed. Existing unrelated evidence retains its prior review. Incremental bilingual entry and display review at 70499a295a283d7810d0cd2c0ed6af26d59139d1. See documentation-audit/sync-nov18-bilingual-entry.md."
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "api:server/api/agreements/[id]/claims/[claimId].delete.ts",
@@ -6917,15 +6904,13 @@
       "developer",
       "operator"
     ],
-    "en": "en/agreements/claims.md",
-    "fr": "fr/agreements/claims.md",
+    "en": "en/developer/api/agreements.md",
+    "fr": "fr/developer/api/agreements.md",
     "evidence": [
-      "server/api/agreements/[id]/claims/[claimId].delete.ts",
-      "server/utils/api-errors.ts",
-      "server/utils/agreement-claim.ts"
+      "server/api/agreements/[id]/claims/[claimId].delete.ts"
     ],
     "status": "DOCUMENTED_VERIFIED",
-    "notes": "Source/documentation disposition at 395a5c7e62f982ce71b4390fe33fa1dd04480d6b. Route declaration and directly delegated contracts are indexed in the paired API reference. Landmarks: . User/domain contract: claim allocations, partial submission saves, atomic reconciliation grid, finality and optional completion approval. Verification scope and remaining application limitations are recorded in documentation-audit/sync-review.md; no application test execution is claimed."
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "api:server/api/agreements/[id]/claims/[claimId].patch.ts",
@@ -6985,27 +6970,13 @@
       "developer",
       "operator"
     ],
-    "en": "en/agreements/claims.md",
-    "fr": "fr/agreements/claims.md",
+    "en": "en/developer/api/agreements.md",
+    "fr": "fr/developer/api/agreements.md",
     "evidence": [
-      "server/api/agreements/[id]/claims/index.post.ts",
-      "shared/types/schemas/index.ts",
-      "server/utils/agreement-claim.ts",
-      "server/utils/agreement-write-transaction.ts",
-      "server/utils/entity-assignment.ts",
-      "server/utils/api-errors.ts",
-      "server/utils/business-status-runtime.ts",
-      "shared/types/schemas/funding-sources.ts",
-      "server/utils/agreement-budget-funding.ts",
-      "server/utils/agreement-financial-budget-controls.ts",
-      "server/utils/agreement-forecast-completion.ts",
-      "tooling/gcs-ssc/tests/unit/agreement-financial-budget-controls.test.ts",
-      "server/utils/agreement-approval-submission.ts",
-      "tooling/gcs-ssc/tests/e2e/agreement-payments.spec.ts",
-      "tooling/gcs-ssc/tests/integration/financial-create-boundaries-postgres.test.ts"
+      "server/api/agreements/[id]/claims/index.post.ts"
     ],
     "status": "DOCUMENTED_VERIFIED",
-    "notes": "Source/documentation review at 4ccf2f7880349aa3eb94a46c74f591c42a4bb73b; group budget in review-groups.json. Agency-defined funding types/subtypes and exact annual current-budget consumption, protected stable identities, save/completion/promotion revalidation and grid partial-save recovery. Direct source and current review-group regression evidence inspected; other unchanged supporting evidence retains its prior verified review. No application tests executed; prior-run execution claims are not carried forward. Incremental source review at 9252d8fbe5b947161b7ecd3345c08a67d391151e. Creation checks revision zero and its successful approval workflow. Missing evidence returns HTTP 409 before creation. See documentation-audit/sync-nov18-financial-creation.md."
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "api:server/api/agreements/[id]/claims/lookups/proponents.get.ts",
@@ -7014,31 +6985,13 @@
       "developer",
       "operator"
     ],
-    "en": "en/agreements/claims.md",
-    "fr": "fr/agreements/claims.md",
+    "en": "en/developer/api/agreements.md",
+    "fr": "fr/developer/api/agreements.md",
     "evidence": [
-      "server/api/agreements/[id]/claims/lookups/proponents.get.ts",
-      "shared/types/schemas/common.ts",
-      "server/utils/agreement-claim.ts",
-      "server/utils/sql-like.ts",
-      "shared/types/schemas/funding-sources.ts",
-      "server/utils/agreement-budget-funding.ts",
-      "server/utils/agreement-financial-budget-controls.ts",
-      "server/utils/agreement-forecast-completion.ts",
-      "tooling/gcs-ssc/tests/unit/agreement-financial-budget-controls.test.ts",
-      "server/utils/agreement-forecast-breakdown.ts",
-      "server/api/agreements/[id]/forecasts/[forecastId]/breakdown.patch.ts",
-      "server/utils/agreement-forecast.ts",
-      "server/utils/agreement-budget-lineage.ts",
-      "server/api/agreements/[id]/forecasts-overview.get.ts",
-      "server/api/agreements/[id]/claims-overview.get.ts",
-      "app/pages/agreements/[id]/forecasts/[forecastId].vue",
-      "app/pages/agreements/[id]/claims/[claimId].vue",
-      "tooling/gcs-ssc/tests/unit/agreement-forecast-detail-page-layout.test.ts",
-      "tooling/gcs-ssc/tests/unit/agreement-claim-detail-page-layout.test.ts"
+      "server/api/agreements/[id]/claims/lookups/proponents.get.ts"
     ],
     "status": "DOCUMENTED_VERIFIED",
-    "notes": "Source/documentation review at dcbe779afa3c89adb9f0f798dd1b274e92a50939. Forecast changed-cell saves are atomic, compare expected saved identities/amounts, and apply annual validation after all edits. Unchanged cells/funding remain intact and totals recalculate. Historical forecast/claim lines remain visible and read-only after budget amendment; current stable counterparts remain editable where eligible. Scoped evidence: documentation-audit/sync-financial.json. Source and paired guides inspected. Named regression sources inspected only; no application tests executed. Existing unrelated evidence retains its prior review."
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "api:server/api/agreements/[id]/clauses/[selectionId].delete.ts",
@@ -8057,32 +8010,13 @@
       "developer",
       "operator"
     ],
-    "en": "en/agreements/forecasts.md",
-    "fr": "fr/agreements/forecasts.md",
+    "en": "en/developer/api/agreements.md",
+    "fr": "fr/developer/api/agreements.md",
     "evidence": [
-      "server/api/agreements/[id]/forecast-line-items/[lineId].delete.ts",
-      "server/utils/api-errors.ts",
-      "server/utils/agreement-forecast.ts",
-      "server/utils/agreement-assignment-target.ts",
-      "shared/utils/database-id.ts",
-      "server/utils/agreement-financial-budget-controls.ts",
-      "shared/types/schemas/funding-sources.ts",
-      "server/utils/agreement-budget-funding.ts",
-      "server/utils/agreement-claim.ts",
-      "server/utils/agreement-forecast-completion.ts",
-      "tooling/gcs-ssc/tests/unit/agreement-financial-budget-controls.test.ts",
-      "server/utils/agreement-forecast-breakdown.ts",
-      "server/api/agreements/[id]/forecasts/[forecastId]/breakdown.patch.ts",
-      "server/utils/agreement-budget-lineage.ts",
-      "server/api/agreements/[id]/forecasts-overview.get.ts",
-      "server/api/agreements/[id]/claims-overview.get.ts",
-      "app/pages/agreements/[id]/forecasts/[forecastId].vue",
-      "app/pages/agreements/[id]/claims/[claimId].vue",
-      "tooling/gcs-ssc/tests/unit/agreement-forecast-detail-page-layout.test.ts",
-      "tooling/gcs-ssc/tests/unit/agreement-claim-detail-page-layout.test.ts"
+      "server/api/agreements/[id]/forecast-line-items/[lineId].delete.ts"
     ],
     "status": "DOCUMENTED_VERIFIED",
-    "notes": "Source/documentation review at dcbe779afa3c89adb9f0f798dd1b274e92a50939. Forecast changed-cell saves are atomic, compare expected saved identities/amounts, and apply annual validation after all edits. Unchanged cells/funding remain intact and totals recalculate. Historical forecast/claim lines remain visible and read-only after budget amendment; current stable counterparts remain editable where eligible. Scoped evidence: documentation-audit/sync-financial.json. Source and paired guides inspected. Named regression sources inspected only; no application tests executed. Existing unrelated evidence retains its prior review."
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "api:server/api/agreements/[id]/forecast-line-items/[lineId].patch.ts",
@@ -8091,37 +8025,13 @@
       "developer",
       "operator"
     ],
-    "en": "en/agreements/forecasts.md",
-    "fr": "fr/agreements/forecasts.md",
+    "en": "en/developer/api/agreements.md",
+    "fr": "fr/developer/api/agreements.md",
     "evidence": [
-      "server/api/agreements/[id]/forecast-line-items/[lineId].patch.ts",
-      "server/utils/agreement-currency.ts",
-      "server/utils/agreement.ts",
-      "shared/types/schemas/index.ts",
-      "shared/utils/database-id.ts",
-      "server/utils/api-errors.ts",
-      "server/utils/agreement-assignment-target.ts",
-      "server/utils/agreement-forecast.ts",
-      "server/utils/database-money.ts",
-      "server/utils/agreement-funding-breakdown.ts",
-      "server/utils/agreement-financial-budget-controls.ts",
-      "shared/types/schemas/funding-sources.ts",
-      "server/utils/agreement-budget-funding.ts",
-      "server/utils/agreement-claim.ts",
-      "server/utils/agreement-forecast-completion.ts",
-      "tooling/gcs-ssc/tests/unit/agreement-financial-budget-controls.test.ts",
-      "server/utils/agreement-forecast-breakdown.ts",
-      "server/api/agreements/[id]/forecasts/[forecastId]/breakdown.patch.ts",
-      "server/utils/agreement-budget-lineage.ts",
-      "server/api/agreements/[id]/forecasts-overview.get.ts",
-      "server/api/agreements/[id]/claims-overview.get.ts",
-      "app/pages/agreements/[id]/forecasts/[forecastId].vue",
-      "app/pages/agreements/[id]/claims/[claimId].vue",
-      "tooling/gcs-ssc/tests/unit/agreement-forecast-detail-page-layout.test.ts",
-      "tooling/gcs-ssc/tests/unit/agreement-claim-detail-page-layout.test.ts"
+      "server/api/agreements/[id]/forecast-line-items/[lineId].patch.ts"
     ],
     "status": "DOCUMENTED_VERIFIED",
-    "notes": "Source/documentation review at dcbe779afa3c89adb9f0f798dd1b274e92a50939. Forecast changed-cell saves are atomic, compare expected saved identities/amounts, and apply annual validation after all edits. Unchanged cells/funding remain intact and totals recalculate. Historical forecast/claim lines remain visible and read-only after budget amendment; current stable counterparts remain editable where eligible. Scoped evidence: documentation-audit/sync-financial.json. Source and paired guides inspected. Named regression sources inspected only; no application tests executed. Existing unrelated evidence retains its prior review."
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "api:server/api/agreements/[id]/forecast-line-items/index.post.ts",
@@ -8130,33 +8040,13 @@
       "developer",
       "operator"
     ],
-    "en": "en/agreements/forecasts.md",
-    "fr": "fr/agreements/forecasts.md",
+    "en": "en/developer/api/agreements.md",
+    "fr": "fr/developer/api/agreements.md",
     "evidence": [
-      "server/api/agreements/[id]/forecast-line-items/index.post.ts",
-      "server/utils/agreement-currency.ts",
-      "shared/types/schemas/index.ts",
-      "server/utils/agreement-forecast.ts",
-      "server/utils/database-money.ts",
-      "server/utils/agreement-funding-breakdown.ts",
-      "server/utils/agreement-financial-budget-controls.ts",
-      "shared/types/schemas/funding-sources.ts",
-      "server/utils/agreement-budget-funding.ts",
-      "server/utils/agreement-claim.ts",
-      "server/utils/agreement-forecast-completion.ts",
-      "tooling/gcs-ssc/tests/unit/agreement-financial-budget-controls.test.ts",
-      "server/utils/agreement-forecast-breakdown.ts",
-      "server/api/agreements/[id]/forecasts/[forecastId]/breakdown.patch.ts",
-      "server/utils/agreement-budget-lineage.ts",
-      "server/api/agreements/[id]/forecasts-overview.get.ts",
-      "server/api/agreements/[id]/claims-overview.get.ts",
-      "app/pages/agreements/[id]/forecasts/[forecastId].vue",
-      "app/pages/agreements/[id]/claims/[claimId].vue",
-      "tooling/gcs-ssc/tests/unit/agreement-forecast-detail-page-layout.test.ts",
-      "tooling/gcs-ssc/tests/unit/agreement-claim-detail-page-layout.test.ts"
+      "server/api/agreements/[id]/forecast-line-items/index.post.ts"
     ],
     "status": "DOCUMENTED_VERIFIED",
-    "notes": "Source/documentation review at dcbe779afa3c89adb9f0f798dd1b274e92a50939. Forecast changed-cell saves are atomic, compare expected saved identities/amounts, and apply annual validation after all edits. Unchanged cells/funding remain intact and totals recalculate. Historical forecast/claim lines remain visible and read-only after budget amendment; current stable counterparts remain editable where eligible. Scoped evidence: documentation-audit/sync-financial.json. Source and paired guides inspected. Named regression sources inspected only; no application tests executed. Existing unrelated evidence retains its prior review."
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "api:server/api/agreements/[id]/forecasts-overview.get.ts",
@@ -8165,33 +8055,13 @@
       "developer",
       "operator"
     ],
-    "en": "en/agreements/forecasts.md",
-    "fr": "fr/agreements/forecasts.md",
+    "en": "en/developer/api/agreements.md",
+    "fr": "fr/developer/api/agreements.md",
     "evidence": [
-      "server/api/agreements/[id]/forecasts-overview.get.ts",
-      "server/utils/agreement-forecast.ts",
-      "server/utils/agreement-budget-lineage.ts",
-      "server/utils/business-record-state.ts",
-      "server/utils/api-validate.ts",
-      "server/utils/database-money.ts",
-      "shared/types/schemas/index.ts",
-      "server/utils/fresh-read-snapshot.ts",
-      "server/utils/agreement-budget-funding.ts",
-      "shared/types/schemas/funding-sources.ts",
-      "server/utils/agreement-financial-budget-controls.ts",
-      "server/utils/agreement-claim.ts",
-      "server/utils/agreement-forecast-completion.ts",
-      "tooling/gcs-ssc/tests/unit/agreement-financial-budget-controls.test.ts",
-      "server/utils/agreement-forecast-breakdown.ts",
-      "server/api/agreements/[id]/forecasts/[forecastId]/breakdown.patch.ts",
-      "server/api/agreements/[id]/claims-overview.get.ts",
-      "app/pages/agreements/[id]/forecasts/[forecastId].vue",
-      "app/pages/agreements/[id]/claims/[claimId].vue",
-      "tooling/gcs-ssc/tests/unit/agreement-forecast-detail-page-layout.test.ts",
-      "tooling/gcs-ssc/tests/unit/agreement-claim-detail-page-layout.test.ts"
+      "server/api/agreements/[id]/forecasts-overview.get.ts"
     ],
     "status": "DOCUMENTED_VERIFIED",
-    "notes": "Source/documentation review at dcbe779afa3c89adb9f0f798dd1b274e92a50939. Forecast changed-cell saves are atomic, compare expected saved identities/amounts, and apply annual validation after all edits. Unchanged cells/funding remain intact and totals recalculate. Historical forecast/claim lines remain visible and read-only after budget amendment; current stable counterparts remain editable where eligible. Scoped evidence: documentation-audit/sync-financial.json. Source and paired guides inspected. Named regression sources inspected only; no application tests executed. Existing unrelated evidence retains its prior review. Incremental bilingual entry and display review at 70499a295a283d7810d0cd2c0ed6af26d59139d1. See documentation-audit/sync-nov18-bilingual-entry.md."
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "api:server/api/agreements/[id]/forecasts/[forecastId].delete.ts",
@@ -8200,16 +8070,28 @@
       "developer",
       "operator"
     ],
-    "en": "en/agreements/forecasts.md",
-    "fr": "fr/agreements/forecasts.md",
+    "en": "en/developer/api/agreements.md",
+    "fr": "fr/developer/api/agreements.md",
     "evidence": [
-      "server/api/agreements/[id]/forecasts/[forecastId].delete.ts",
-      "server/utils/api-errors.ts",
-      "shared/utils/database-id.ts",
-      "server/utils/agreement-forecast.ts"
+      "server/api/agreements/[id]/forecasts/[forecastId].delete.ts"
     ],
     "status": "DOCUMENTED_VERIFIED",
-    "notes": "Source/documentation review at a50e1429bf634145a6a933f0faa3d20907a7ca6b; groups forecast-record-versions in review-groups.json. Final contracts traced against paired guides; unchanged supporting evidence retains prior baseline review. Tests listed in review groups were inspected, not executed; no prior-run execution claim is carried forward."
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "api:server/api/agreements/[id]/forecasts/[forecastId].patch.ts",
+    "source": "server/api/agreements/[id]/forecasts/[forecastId].patch.ts",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/submission-api.md",
+    "fr": "fr/developer/submission-api.md",
+    "evidence": [
+      "server/api/agreements/[id]/forecasts/[forecastId].patch.ts"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "api:server/api/agreements/[id]/forecasts/[forecastId]/breakdown.patch.ts",
@@ -8218,23 +8100,13 @@
       "developer",
       "operator"
     ],
-    "en": "en/agreements/forecasts.md",
-    "fr": "fr/agreements/forecasts.md",
+    "en": "en/developer/api/agreements.md",
+    "fr": "fr/developer/api/agreements.md",
     "evidence": [
-      "server/api/agreements/[id]/forecasts/[forecastId]/breakdown.patch.ts",
-      "server/utils/agreement-forecast-breakdown.ts",
-      "server/utils/agreement-forecast.ts",
-      "server/utils/agreement-budget-lineage.ts",
-      "server/utils/agreement-claim.ts",
-      "server/api/agreements/[id]/forecasts-overview.get.ts",
-      "server/api/agreements/[id]/claims-overview.get.ts",
-      "app/pages/agreements/[id]/forecasts/[forecastId].vue",
-      "app/pages/agreements/[id]/claims/[claimId].vue",
-      "tooling/gcs-ssc/tests/unit/agreement-forecast-detail-page-layout.test.ts",
-      "tooling/gcs-ssc/tests/unit/agreement-claim-detail-page-layout.test.ts"
+      "server/api/agreements/[id]/forecasts/[forecastId]/breakdown.patch.ts"
     ],
     "status": "DOCUMENTED_VERIFIED",
-    "notes": "Source/documentation review at dcbe779afa3c89adb9f0f798dd1b274e92a50939. Forecast changed-cell saves are atomic, compare expected saved identities/amounts, and apply annual validation after all edits. Unchanged cells/funding remain intact and totals recalculate. Historical forecast/claim lines remain visible and read-only after budget amendment; current stable counterparts remain editable where eligible. Scoped evidence: documentation-audit/sync-financial.json. Source and paired guides inspected. Named regression sources inspected only; no application tests executed. Existing unrelated evidence retains its prior review."
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "api:server/api/agreements/[id]/forecasts/index.post.ts",
@@ -8243,19 +8115,13 @@
       "developer",
       "operator"
     ],
-    "en": "en/agreements/forecasts.md",
-    "fr": "fr/agreements/forecasts.md",
+    "en": "en/developer/api/agreements.md",
+    "fr": "fr/developer/api/agreements.md",
     "evidence": [
-      "server/api/agreements/[id]/forecasts/index.post.ts",
-      "shared/types/schemas/index.ts",
-      "server/utils/agreement-forecast.ts",
-      "server/utils/agreement-write-transaction.ts",
-      "server/utils/entity-assignment.ts",
-      "server/utils/api-errors.ts",
-      "server/utils/business-status-runtime.ts"
+      "server/api/agreements/[id]/forecasts/index.post.ts"
     ],
     "status": "DOCUMENTED_VERIFIED",
-    "notes": "Source/documentation review at a50e1429bf634145a6a933f0faa3d20907a7ca6b; groups forecast-record-versions in review-groups.json. Final contracts traced against paired guides; unchanged supporting evidence retains prior baseline review. Tests listed in review groups were inspected, not executed; no prior-run execution claim is carried forward."
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "api:server/api/agreements/[id]/funding-subtypes.get.ts",
@@ -9582,6 +9448,156 @@
     "notes": "Source-to-documentation review at af5d8a67df7c6266e1d34641a44b8a4935ac4f09: paired guides cover Agency type setup and permissions, same-Agency bilateral links, source Agreement action and assignment requirements, target read requirement on creation, uniqueness, optional 255-character description, edit identity, soft removal and recovery. List summary does not grant target access. Source inspected; no application tests executed."
   },
   {
+    "id": "api:server/api/agreements/[id]/requests/[entityType]/[entityId]/[threadId]/entries/[entryId]/attachments/[attachmentId].get.ts",
+    "source": "server/api/agreements/[id]/requests/[entityType]/[entityId]/[threadId]/entries/[entryId]/attachments/[attachmentId].get.ts",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/submission-api.md",
+    "fr": "fr/developer/submission-api.md",
+    "evidence": [
+      "server/api/agreements/[id]/requests/[entityType]/[entityId]/[threadId]/entries/[entryId]/attachments/[attachmentId].get.ts"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Thread and entry ownership, reply evidence, guarded edits, and stored attachments. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "api:server/api/agreements/[id]/requests/[entityType]/[entityId]/[threadId]/entries/[entryId]/index.patch.ts",
+    "source": "server/api/agreements/[id]/requests/[entityType]/[entityId]/[threadId]/entries/[entryId]/index.patch.ts",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/submission-api.md",
+    "fr": "fr/developer/submission-api.md",
+    "evidence": [
+      "server/api/agreements/[id]/requests/[entityType]/[entityId]/[threadId]/entries/[entryId]/index.patch.ts"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Thread and entry ownership, reply evidence, guarded edits, and stored attachments. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "api:server/api/agreements/[id]/requests/[entityType]/[entityId]/[threadId]/entries/index.post.ts",
+    "source": "server/api/agreements/[id]/requests/[entityType]/[entityId]/[threadId]/entries/index.post.ts",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/submission-api.md",
+    "fr": "fr/developer/submission-api.md",
+    "evidence": [
+      "server/api/agreements/[id]/requests/[entityType]/[entityId]/[threadId]/entries/index.post.ts"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Thread and entry ownership, reply evidence, guarded edits, and stored attachments. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "api:server/api/agreements/[id]/requests/[entityType]/[entityId]/[threadId]/index.patch.ts",
+    "source": "server/api/agreements/[id]/requests/[entityType]/[entityId]/[threadId]/index.patch.ts",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/submission-api.md",
+    "fr": "fr/developer/submission-api.md",
+    "evidence": [
+      "server/api/agreements/[id]/requests/[entityType]/[entityId]/[threadId]/index.patch.ts"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Thread and entry ownership, reply evidence, guarded edits, and stored attachments. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "api:server/api/agreements/[id]/requests/[entityType]/[entityId]/index.get.ts",
+    "source": "server/api/agreements/[id]/requests/[entityType]/[entityId]/index.get.ts",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/submission-api.md",
+    "fr": "fr/developer/submission-api.md",
+    "evidence": [
+      "server/api/agreements/[id]/requests/[entityType]/[entityId]/index.get.ts"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Thread and entry ownership, reply evidence, guarded edits, and stored attachments. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "api:server/api/agreements/[id]/requests/[entityType]/[entityId]/index.post.ts",
+    "source": "server/api/agreements/[id]/requests/[entityType]/[entityId]/index.post.ts",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/submission-api.md",
+    "fr": "fr/developer/submission-api.md",
+    "evidence": [
+      "server/api/agreements/[id]/requests/[entityType]/[entityId]/index.post.ts"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Thread and entry ownership, reply evidence, guarded edits, and stored attachments. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "api:server/api/agreements/[id]/submissions/[submissionId]/index.get.ts",
+    "source": "server/api/agreements/[id]/submissions/[submissionId]/index.get.ts",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/submission-api.md",
+    "fr": "fr/developer/submission-api.md",
+    "evidence": [
+      "server/api/agreements/[id]/submissions/[submissionId]/index.get.ts"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "api:server/api/agreements/[id]/submissions/[submissionId]/index.post.ts",
+    "source": "server/api/agreements/[id]/submissions/[submissionId]/index.post.ts",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/submission-api.md",
+    "fr": "fr/developer/submission-api.md",
+    "evidence": [
+      "server/api/agreements/[id]/submissions/[submissionId]/index.post.ts"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "api:server/api/agreements/[id]/submissions/index.get.ts",
+    "source": "server/api/agreements/[id]/submissions/index.get.ts",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/submission-api.md",
+    "fr": "fr/developer/submission-api.md",
+    "evidence": [
+      "server/api/agreements/[id]/submissions/index.get.ts"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "api:server/api/agreements/[id]/submissions/index.post.ts",
+    "source": "server/api/agreements/[id]/submissions/index.post.ts",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/submission-api.md",
+    "fr": "fr/developer/submission-api.md",
+    "evidence": [
+      "server/api/agreements/[id]/submissions/index.post.ts"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
     "id": "api:server/api/agreements/index.get.ts",
     "source": "server/api/agreements/index.get.ts",
     "audience": [
@@ -9703,16 +9719,13 @@
       "developer",
       "operator"
     ],
-    "en": "en/developer/api/agreements.md",
-    "fr": "fr/developer/api/agreements.md",
+    "en": "en/programs/custom-fields.md",
+    "fr": "fr/programs/custom-fields.md",
     "evidence": [
-      "server/api/agreements/lookups/custom-fields.get.ts",
-      "server/utils/authorize.ts",
-      "server/utils/agreement-stream-lookup-routes.ts",
-      "server/utils/agreement-custom-fields.ts"
+      "server/api/agreements/lookups/custom-fields.get.ts"
     ],
     "status": "DOCUMENTED_VERIFIED",
-    "notes": "Source/documentation disposition at 395a5c7e62f982ce71b4390fe33fa1dd04480d6b. Route declaration and directly delegated contracts are indexed in the paired API reference. Landmarks: . Verification scope and remaining application limitations are recorded in documentation-audit/sync-review.md; no application test execution is claimed."
+    "notes": "Target-scoped placement, field validation, structured rows, and immutable financial definition snapshots. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "api:server/api/agreements/lookups/financial-ids.get.ts",
@@ -9748,16 +9761,13 @@
       "developer",
       "operator"
     ],
-    "en": "en/developer/api/agreements.md",
-    "fr": "fr/developer/api/agreements.md",
+    "en": "en/agreements/index.md",
+    "fr": "fr/agreements/index.md",
     "evidence": [
-      "server/api/agreements/lookups/holdback-bases.get.ts",
-      "server/utils/authorize.ts",
-      "server/utils/agreement-stream-lookup-routes.ts",
-      "server/utils/list-route-response.ts"
+      "server/api/agreements/lookups/holdback-bases.get.ts"
     ],
     "status": "DOCUMENTED_VERIFIED",
-    "notes": "Source/documentation disposition at 395a5c7e62f982ce71b4390fe33fa1dd04480d6b. Route declaration and directly delegated contracts are indexed in the paired API reference. Landmarks: . User/domain contract: program-first creation, independent eligible Proponents, numbering provider, similarity confirmations, custom values and risk workflows. Verification scope and remaining application limitations are recorded in documentation-audit/sync-review.md; no application test execution is claimed."
+    "notes": "Stream holdback lookup resolves the exact saved identifier before label matches. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "api:server/api/agreements/lookups/proponent-types.get.ts",
@@ -14496,6 +14506,21 @@
     "notes": "Source/documentation disposition at 395a5c7e62f982ce71b4390fe33fa1dd04480d6b. Route declaration and directly delegated contracts are indexed in the paired API reference. Landmarks: . Verification scope and remaining application limitations are recorded in documentation-audit/sync-review.md; no application test execution is claimed."
   },
   {
+    "id": "api:server/api/submission-work.get.ts",
+    "source": "server/api/submission-work.get.ts",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/submission-api.md",
+    "fr": "fr/developer/submission-api.md",
+    "evidence": [
+      "server/api/submission-work.get.ts"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
     "id": "api:server/api/transfer-payments/[id].delete.ts",
     "source": "server/api/transfer-payments/[id].delete.ts",
     "audience": [
@@ -15567,6 +15592,66 @@
     "notes": "Source/documentation disposition at 395a5c7e62f982ce71b4390fe33fa1dd04480d6b. Route declaration and directly delegated contracts are indexed in the paired API reference. Landmarks: createTransferPaymentScopedAuthorizeHandler, executeFreshAuthorizedTransferPaymentStreamWrite, TransferPaymentStreamChartOfAccountSchema. Verification scope and remaining application limitations are recorded in documentation-audit/sync-review.md; no application test execution is claimed."
   },
   {
+    "id": "api:server/api/transfer-payments/[id]/streams/[streamId]/claim-custom-fields/[assignmentId].delete.ts",
+    "source": "server/api/transfer-payments/[id]/streams/[streamId]/claim-custom-fields/[assignmentId].delete.ts",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/programs/custom-fields.md",
+    "fr": "fr/programs/custom-fields.md",
+    "evidence": [
+      "server/api/transfer-payments/[id]/streams/[streamId]/claim-custom-fields/[assignmentId].delete.ts"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Target-scoped placement, field validation, structured rows, and immutable financial definition snapshots. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "api:server/api/transfer-payments/[id]/streams/[streamId]/claim-custom-fields/[assignmentId].patch.ts",
+    "source": "server/api/transfer-payments/[id]/streams/[streamId]/claim-custom-fields/[assignmentId].patch.ts",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/programs/custom-fields.md",
+    "fr": "fr/programs/custom-fields.md",
+    "evidence": [
+      "server/api/transfer-payments/[id]/streams/[streamId]/claim-custom-fields/[assignmentId].patch.ts"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Target-scoped placement, field validation, structured rows, and immutable financial definition snapshots. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "api:server/api/transfer-payments/[id]/streams/[streamId]/claim-custom-fields/index.get.ts",
+    "source": "server/api/transfer-payments/[id]/streams/[streamId]/claim-custom-fields/index.get.ts",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/programs/custom-fields.md",
+    "fr": "fr/programs/custom-fields.md",
+    "evidence": [
+      "server/api/transfer-payments/[id]/streams/[streamId]/claim-custom-fields/index.get.ts"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Target-scoped placement, field validation, structured rows, and immutable financial definition snapshots. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "api:server/api/transfer-payments/[id]/streams/[streamId]/claim-custom-fields/index.post.ts",
+    "source": "server/api/transfer-payments/[id]/streams/[streamId]/claim-custom-fields/index.post.ts",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/programs/custom-fields.md",
+    "fr": "fr/programs/custom-fields.md",
+    "evidence": [
+      "server/api/transfer-payments/[id]/streams/[streamId]/claim-custom-fields/index.post.ts"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Target-scoped placement, field validation, structured rows, and immutable financial definition snapshots. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
     "id": "api:server/api/transfer-payments/[id]/streams/[streamId]/clauses/[linkId].delete.ts",
     "source": "server/api/transfer-payments/[id]/streams/[streamId]/clauses/[linkId].delete.ts",
     "audience": [
@@ -16140,6 +16225,66 @@
     ],
     "status": "DOCUMENTED_VERIFIED",
     "notes": "Source-to-documentation review at 51ba383408ba6cd5eab40d55c9504af50916e2b6. api:server/api/transfer-payments/[id]/streams/[streamId]/financial-limits/index.post.ts: Per-version financial ceilings, linked budget Proponents, individual funding editors and Amendment scope notice traced through final UI, transactions, schemas, baseline guards and inspected regressions. Evidence: documentation-audit/sync-oct23-financial.json. Application regression files inspected only where listed in that receipt; no application tests executed. Unchanged contracts retain their previous review."
+  },
+  {
+    "id": "api:server/api/transfer-payments/[id]/streams/[streamId]/forecast-custom-fields/[assignmentId].delete.ts",
+    "source": "server/api/transfer-payments/[id]/streams/[streamId]/forecast-custom-fields/[assignmentId].delete.ts",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/programs/custom-fields.md",
+    "fr": "fr/programs/custom-fields.md",
+    "evidence": [
+      "server/api/transfer-payments/[id]/streams/[streamId]/forecast-custom-fields/[assignmentId].delete.ts"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Target-scoped placement, field validation, structured rows, and immutable financial definition snapshots. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "api:server/api/transfer-payments/[id]/streams/[streamId]/forecast-custom-fields/[assignmentId].patch.ts",
+    "source": "server/api/transfer-payments/[id]/streams/[streamId]/forecast-custom-fields/[assignmentId].patch.ts",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/programs/custom-fields.md",
+    "fr": "fr/programs/custom-fields.md",
+    "evidence": [
+      "server/api/transfer-payments/[id]/streams/[streamId]/forecast-custom-fields/[assignmentId].patch.ts"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Target-scoped placement, field validation, structured rows, and immutable financial definition snapshots. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "api:server/api/transfer-payments/[id]/streams/[streamId]/forecast-custom-fields/index.get.ts",
+    "source": "server/api/transfer-payments/[id]/streams/[streamId]/forecast-custom-fields/index.get.ts",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/programs/custom-fields.md",
+    "fr": "fr/programs/custom-fields.md",
+    "evidence": [
+      "server/api/transfer-payments/[id]/streams/[streamId]/forecast-custom-fields/index.get.ts"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Target-scoped placement, field validation, structured rows, and immutable financial definition snapshots. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "api:server/api/transfer-payments/[id]/streams/[streamId]/forecast-custom-fields/index.post.ts",
+    "source": "server/api/transfer-payments/[id]/streams/[streamId]/forecast-custom-fields/index.post.ts",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/programs/custom-fields.md",
+    "fr": "fr/programs/custom-fields.md",
+    "evidence": [
+      "server/api/transfer-payments/[id]/streams/[streamId]/forecast-custom-fields/index.post.ts"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Target-scoped placement, field validation, structured rows, and immutable financial definition snapshots. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "api:server/api/transfer-payments/[id]/streams/[streamId]/funding-subtypes/[linkId].delete.ts",
@@ -16836,6 +16981,36 @@
     ],
     "status": "DOCUMENTED_VERIFIED",
     "notes": "Source/documentation disposition at 395a5c7e62f982ce71b4390fe33fa1dd04480d6b. Route declaration and directly delegated contracts are indexed in the paired API reference. Landmarks: TransferPaymentStreamRiskRatingSchema, createTransferPaymentScopedAuthorizeHandler, executeFreshAuthorizedTransferPaymentStreamWrite. Verification scope and remaining application limitations are recorded in documentation-audit/sync-review.md; no application test execution is claimed."
+  },
+  {
+    "id": "api:server/api/transfer-payments/[id]/streams/[streamId]/submission-policy.get.ts",
+    "source": "server/api/transfer-payments/[id]/streams/[streamId]/submission-policy.get.ts",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/api/agreements.md",
+    "fr": "fr/developer/api/agreements.md",
+    "evidence": [
+      "server/api/transfer-payments/[id]/streams/[streamId]/submission-policy.get.ts"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
+  },
+  {
+    "id": "api:server/api/transfer-payments/[id]/streams/[streamId]/submission-policy.patch.ts",
+    "source": "server/api/transfer-payments/[id]/streams/[streamId]/submission-policy.patch.ts",
+    "audience": [
+      "developer",
+      "operator"
+    ],
+    "en": "en/developer/api/agreements.md",
+    "fr": "fr/developer/api/agreements.md",
+    "evidence": [
+      "server/api/transfer-payments/[id]/streams/[streamId]/submission-policy.patch.ts"
+    ],
+    "status": "DOCUMENTED_VERIFIED",
+    "notes": "Native financial review and decision admission, source revisions, linked destination and retained evidence. Reviewed at f9c8c6e1d525beb742b0cbf4bb3f8544a62aff79. See documentation-audit/sync-nov26.md."
   },
   {
     "id": "api:server/api/transfer-payments/[id]/streams/[streamId]/workflows/[linkId].delete.ts",

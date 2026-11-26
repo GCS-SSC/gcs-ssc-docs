@@ -1,5 +1,7 @@
 # Schémas et configurations de recommandation
 
+Consultez la [création de schémas](./schema-authoring.md) pour importer un fichier JSON GCS exporté ou générer un brouillon à partir d’un fichier source.
+
 Une recommandation indique si un agent recommande de poursuivre le traitement d'un dossier. Un administrateur de l'agence crée un **schéma**, le formulaire bilingue que les agents remplissent. Un **ensemble de recommandations** ordonne ces formulaires et détermine les approbations et la suite à donner au résultat Non recommandé.
 
 Par exemple, un ensemble pourrait demander une recommandation de financement à un agent de programme, puis une recommandation financière à un agent des finances. Chaque formulaire comporte une question qui détermine le résultat Recommandé ou Non recommandé. L'administrateur décide si un résultat Non recommandé arrête l'ensemble et si des approbations sont nécessaires. Adaptez cet exemple au processus de votre programme.

@@ -1,5 +1,7 @@
 # Agreement forecasts
 
+For an incoming Claim or Forecast, [review the linked submission](./submissions.md) before beginning the financial workflow.
+
 Use forecasts to show when you expect Agreement spending to occur. Open an agreement and select **Forecasts**. Each numbered version is a separate forecast with its own monthly amounts, assigned users, Completion and approval history.
 
 ## Before you begin
@@ -15,11 +17,11 @@ The server checks your current access and the Agreement's locks again when you s
 
 ## Create and browse forecasts
 
-Choose **Add forecast**, select the fiscal year and save. The new forecast is an inactive draft. The system assigns the next version number for that Agreement and year, starting at 0. Deleted versions still reserve their numbers.
+Choose **Add forecast**, select the fiscal year and an active proponent linked to the Agreement, then save. The new forecast is an inactive draft. The system assigns the next version number for that Agreement and year, starting at 0. Deleted versions still reserve their numbers.
 
 Expand a fiscal-year group to see each version, its status, active badge, line count and total in the Agreement currency. The group's total and status come from the active version, or the latest version when none is active. The group total represents one version, so it does not add together alternative estimates. Search matches the year, version, status, line count or total. Filtering and pagination happen after the overview loads.
 
-Select **Add version** on a year group to create and open a separate draft. Normally it copies the active forecast's monthly amounts, total costs and other-funding allocations. If no active forecast exists, it starts empty. If the active forecast exceeds the current annual program budget, it also starts empty so you can enter an affordable replacement. Earlier versions keep their own history and assignments.
+Select **Add version** on a year group to create and open a separate draft. Check the prefilled submitting proponent before saving. Normally it copies the active forecast's monthly amounts, total costs and other-funding allocations. If no active forecast exists, it starts empty. If the active forecast exceeds the current annual program budget, it also starts empty so you can enter an affordable replacement. Earlier versions keep their own history and assignments.
 
 For example, active version 0 has 2,000 in April and 3,000 in May. Add version 1, then change those copied amounts to 1,000 and 4,000. Both total 5,000. Version 0 remains active while version 1 is a draft or awaiting approval.
 

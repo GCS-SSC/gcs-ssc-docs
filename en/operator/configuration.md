@@ -82,6 +82,8 @@ Run an extension’s implementation tests in that extension’s workspace; the r
 
 The Docker build validates `ENVIRONMENT_TYPE`, copies the repository-owned authorization, diagram, and guided-help workspaces before the frozen install, builds the application, and copies `.output`, the verified build dependencies and the vendored survey package into Node 24. Remote contexts that omit submodules fetch the SDK and registered extension workspaces at Dockerfile-pinned gitlink commits; local contents overlay them. Keep these pinned commits aligned with the repository’s gitlinks, which record the required submodule commits.
 
+The Docker pins include **Workflow BPMN viewer** and **Author from files**. Enable each extension for the Agency that uses it. File-assisted authoring needs the encrypted extension secret root key and the Agency’s OpenAI credentials.
+
 The authorization, `@gcs-ssc/diagrams`, and `@gcs-ssc/guided-help` packages are repository-owned workspaces and must remain in the build context. Extension Agency workspaces must declare a navigation category of `management` or `administration` and a safe integer order. Invalid declarations stop extension validation during the build. Update the extension and SDK together rather than removing validation. The Portal connector’s vendored survey workspace must also be included.
 
 Runtime installation excludes incompatible musl binaries and empty Nitro stubs; the final image resolves Bun-store packages and includes Puppeteer’s WebSocket dependency.
